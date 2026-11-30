@@ -1,0 +1,306 @@
+{
+  "date": "1921-09-10",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 243,
+    "price": "15 öre",
+    "tidningar_id": "m5z2t14z5hmlxr2",
+    "dark_id": "dark-76707"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "🏥 Stockholm county's new central hospital at Mörby nears completion",
+      "dateline": "Stockholm",
+      "text": "🏥 After four years of building, the Mörby hospital is expected to be ready by 1 January. Chief physician Dr K. H. Giertz shows Svenska Dagbladet round its 118 beds, with room to double.",
+      "hindsight": {
+        "text": "The hospital at Mörby opened as the county's central hospital and is today Danderyd Hospital, one of Stockholm's major emergency hospitals.",
+        "wiki": "https://en.wikipedia.org/wiki/Danderyd_Hospital"
+      },
+      "page": 3,
+      "position": "left, top to bottom",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "🎤 PM von Sydow's farewell speech: parliamentary government after the election",
+      "dateline": "Gothenburg",
+      "text": "🎤 At the Chapman banquet, Prime Minister von Sydow says the Riksdag did not take the consequences of its stance. He warns that governing by doctrines is impossible and that thrift is needed.",
+      "hindsight": {
+        "text": "Branting was sworn in for a third term as prime minister in 1924, after the Social Democrats won that year's general election.",
+        "wiki": "https://en.wikipedia.org/wiki/Hjalmar_Branting"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p3-3",
+      "headline": "🌾 Soviets reject Allied offer of famine help",
+      "dateline": "London",
+      "text": "🌾 The Soviet reply calls the Noulens committee's proposal \"only a gesture of unscrupulous malice\". Meanwhile, Estonia sends the first food train from abroad, arriving at Nikolajevsk.",
+      "hindsight": {
+        "text": "The Russian famine of 1921–1922 went on to kill millions, despite a large international relief effort.",
+        "wiki": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p6-2",
+      "headline": "⚓ Gothenburg honours shipbuilder Chapman 200 years after his birth",
+      "dateline": "Gothenburg",
+      "text": "⚓ A bust of Fredrik Henrik af Chapman by Rafael Rådberg is unveiled in the Gamla varvet park. Director Hugo Hammar lectures on Chapman's influence on ship construction.",
+      "photo": {
+        "file": "img/post4.jpg",
+        "alt": "Photograph of Rafael Rådberg's bust of Chapman, a sculpted head and shoulders in a wig."
+      },
+      "page": 6,
+      "position": "centre left",
+      "hot": false
+    },
+    {
+      "id": "p6-3",
+      "headline": "🌍 Editorial: Swedish criticism of the League of Nations",
+      "dateline": "Editorial",
+      "text": "🌍 With Branting's Geneva speech now published in Swedish, the leader says criticism of the League should not be dismissed out of hand. Most of it is aimed at the Council, and the great powers must show the League real respect.",
+      "hindsight": {
+        "text": "The League of Nations was dissolved in 1946 and succeeded by the United Nations.",
+        "wiki": "https://en.wikipedia.org/wiki/League_of_Nations"
+      },
+      "page": 6,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 8,
+    "items": [
+      {
+        "lead": "Prohibition quiz.",
+        "text": "Of 43 Riksdag candidates in Stockholm county, only 15 answer prohibitionists' four questions, and only the communists are fully reliable.",
+        "page": 8
+      },
+      {
+        "lead": "Film mogul insured.",
+        "text": "Adolf Zukor's life is insured for £1,250,000.",
+        "page": 8
+      },
+      {
+        "lead": "Shoe polish psychology.",
+        "text": "\"The feet betray the character,\" says an ad for Viking shoe polish, as well-kept shoes show energy and intelligence.",
+        "page": 6
+      },
+      {
+        "lead": "Congo lieutenant dies.",
+        "text": "Walter Lindstedt, a lieutenant in the Belgian Congo army, dies suddenly of heart failure in Lidköping.",
+        "page": 12
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T20:14:09+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      8,
+      10,
+      12,
+      6,
+      2
+    ],
+    "tokens": {
+      "input": 187917,
+      "output": 17552,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 13893,
+          "output_tokens": 721
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 1844
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2385
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1949
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 1486
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2318
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2358
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 16969,
+          "output_tokens": 3654
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1968,
+          "output_tokens": 228
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2671,
+          "output_tokens": 220
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6112,
+          "output_tokens": 144
+        },
+        {
+          "step": "5-photo-post4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2149,
+          "output_tokens": 85
+        },
+        {
+          "step": "4-guard-p6-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19536,
+          "output_tokens": 160
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "The hospital at Mörby opened as the county's central hospital and is today Danderyd Hospital, one of Stockholm's major emergency hospitals.",
+        "wiki": "https://en.wikipedia.org/wiki/Danderyd_Hospital",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The hospital was founded in 1922 as Stockholm County's central hospital in Mörby and was renamed in 1964 to Danderyd Hospital.",
+        "reason": "The article says the hospital at Mörby was founded in 1922 as Stockholm County's central hospital and was renamed Danderyd Hospital in 1964. It also calls Danderyd Hospital one of Sweden's largest emergency hospitals. This matches the claim that it opened as the county's central hospital and is now Danderyd Hospital, a major emergency hospital. The opening in 1922 is after the 1921 newspaper date.",
+        "claim_year": 1922,
+        "text": "The hospital at Mörby opened as the county's central hospital and is today Danderyd Hospital, one of Stockholm's major emergency hospitals."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "After the September 1921 election, Hjalmar Branting formed a Social Democratic government in October.",
+        "wiki": "https://en.wikipedia.org/wiki/Hjalmar_Branting",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Branting died in Stockholm at the age of 64 on 24 February 1925, four months after being sworn in for a third term as prime minister following the SAP's victory in the 1924 general election.",
+        "reason": "The article says Branting served as prime minister three times between 1920 and 1925 and was sworn in for a third term after the 1924 election. It does not say he formed a Social Democratic government in October 1921 after the September 1921 election.",
+        "claim_year": 1921,
+        "text": "Branting was sworn in for a third term as prime minister in 1924, after the Social Democrats won that year's general election.",
+        "year": 1924
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "The Russian famine of 1921–1922 went on to kill millions, despite a large international relief effort.",
+        "wiki": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The famine killed an estimated five million people and primarily affected the Volga and Ural River regions.",
+        "reason": "The article states the famine killed an estimated five million people, and describes a large international relief effort (ARA, ICRR, Save the Children) feeding over 10 million people daily. Both parts of the claim are stated, and these events occurred after September 1921.",
+        "claim_year": 1922,
+        "text": "The Russian famine of 1921–1922 went on to kill millions, despite a large international relief effort."
+      },
+      {
+        "story_id": "p6-2",
+        "claim": "The sailing ship af Chapman, named after him, has been a youth hostel in Stockholm since 1949.",
+        "wiki": "https://en.wikipedia.org/wiki/AF_Chapman",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p6-3",
+        "claim": "The League of Nations was dissolved in 1946 and succeeded by the United Nations.",
+        "wiki": "https://en.wikipedia.org/wiki/League_of_Nations",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The League lasted for 26 years; the United Nations effectively replaced it in 1945, inheriting several agencies and organisations founded by the League, with the League itself formally dissolving the following year.",
+        "reason": "The article states the League formally dissolved in 1946 (the year after the UN effectively replaced it in 1945), and that it was the precursor to the UN. This happened after the 1921 newspaper date.",
+        "claim_year": 1946,
+        "text": "The League of Nations was dissolved in 1946 and succeeded by the United Nations."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post4",
+        "story_id": "p6-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 10,
+        "y": 40.5,
+        "w": 74.5,
+        "h": 122.5,
+        "reason": "Halftone photograph of the bust, bounded by the dotted edge; excludes caption below and text columns."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post1",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:0,15.1,18.82,20.14/!1034,1400/0/default.jpg"
+      },
+      {
+        "what": "photo post2",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:80.06,15.49,19.71,20.14/!1083,1400/0/default.jpg"
+      },
+      {
+        "what": "photo post3",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:39.59,18.24,18.82,20.14/!1034,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-76707 nr 243, 16 pages, viewer id m5z2t14z5hmlxr2",
+      "map: read pages [3, 8, 10, 12, 6, 2]",
+      "read p3: 8 items, 5 with photo",
+      "read p8: 14 items, 4 with photo",
+      "read p10: 12 items, 1 with photo",
+      "read p12: 9 items, 1 with photo",
+      "read p6: 15 items, 2 with photo",
+      "read p2: 17 items, 0 with photo",
+      "photo post1: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:0,15.1,18.82,20.14/!1034,1400/0/default.jpg)",
+      "post 1: 🏥 Stockholm county's new central hospital at Mörby nears completion | photo no | hindsight kept",
+      "photo post2: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:80.06,15.49,19.71,20.14/!1083,1400/0/default.jpg)",
+      "post 2: 🎤 PM von Sydow's farewell speech: parliamentary government after the election | photo no | hindsight rewritten from article",
+      "photo post3: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76707%2Fbib13434192_19210910_10979_243_0003.jp2/pct:39.59,18.24,18.82,20.14/!1034,1400/0/default.jpg)",
+      "post 3: 🌾 Soviets reject Allied offer of famine help | photo no | hindsight kept",
+      "post 4: ⚓ Gothenburg honours shipbuilder Chapman 200 years after his birth | photo yes | hindsight DROPPED (article not found)",
+      "post 5: 🌍 Editorial: Swedish criticism of the League of Nations | photo no | hindsight kept"
+    ]
+  }
+}
