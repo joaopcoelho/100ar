@@ -1,0 +1,294 @@
+{
+  "date": "1921-09-12",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 245,
+    "price": "15 öre",
+    "tidningar_id": "dxqtlswq2r0c924",
+    "dark_id": "dark-76700"
+  },
+  "lead_page": 5,
+  "posts": [
+    {
+      "id": "p5-1",
+      "headline": "🚒 Stockholm's fire brigade marks five years of motor engines",
+      "dateline": "Stockholm",
+      "text": "🚒 Captain Axel Svinhufvud says the brigade is now \"fully modern\", with engines doing about 40 km/h. He also shows off the new Magirus ladder from Ulm.",
+      "hindsight": {
+        "text": "Magirus, the Ulm maker of the ladder, became part of Iveco when that company was formed in 1975.",
+        "wiki": "https://en.wikipedia.org/wiki/Magirus"
+      },
+      "page": 5,
+      "position": "top centre, across columns",
+      "hot": false
+    },
+    {
+      "id": "p3-1",
+      "headline": "🗳️ First big election Sunday for the second chamber",
+      "dateline": "Sweden",
+      "text": "🗳️ Many county constituencies vote, and women take part \"everywhere quite lively\". The turnout percentage looks lower than last year's.",
+      "hindsight": {
+        "text": "It was the first Swedish general election in which women could vote.",
+        "wiki": "https://en.wikipedia.org/wiki/1921_Swedish_general_election"
+      },
+      "page": 3,
+      "position": "top left, continuing down left columns",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "🏛️ Bavarian government falls as von Kahr and Roth resign",
+      "dateline": "Berlin",
+      "text": "🏛️ The Landtag committee rejects the government's addition to the compromise plan on lifting the state of siege. Knilling is named as von Kahr's successor.",
+      "hindsight": {
+        "text": "Gustav von Kahr was murdered in 1934 during the Night of the Long Knives.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_von_Kahr"
+      },
+      "page": 3,
+      "position": "top centre-left",
+      "hot": true
+    },
+    {
+      "id": "p3-3",
+      "headline": "🌾 Hunger riots spread in the Samara governorate",
+      "dateline": "Helsingfors",
+      "text": "🌾 Starving peasants plunder all goods held by Soviet organisations, especially around Novouzensk. Large troop masses are sent to the rebellious areas.",
+      "hindsight": {
+        "text": "The Russian famine of 1921–22 is estimated to have killed around five million people.",
+        "wiki": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922"
+      },
+      "page": 3,
+      "position": "top, centre-right",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "📢 Editorial: \"Fram till valet!\" – no slackness on the right",
+      "dateline": "Editorial",
+      "text": "📢 The Social Democrats claim big gains in working-class districts after the franchise extension. SvD cautions against reading too much into the percentages and tells the right: \"Slackness and indifference have no place.\"",
+      "hindsight": {
+        "text": "Branting was sworn in for a third term as prime minister in 1924 after the Social Democrats won the general election, and died in February 1925.",
+        "wiki": "https://en.wikipedia.org/wiki/Hjalmar_Branting"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Baron killed in crash.",
+        "text": "Baron Åkerhielm of Mälsåker dies at Turinge when his car makes \"two somersaults in the air\"; the three passengers walk away.",
+        "page": 3
+      },
+      {
+        "lead": "Dynamite under the bed.",
+        "text": "A night blast wrecks a villa under construction in Örby; the charge was placed under the owner's bed and police suspect an attempt on his life.",
+        "page": 3
+      },
+      {
+        "lead": "11,500 pairs galoshes.",
+        "text": "A lot of prime American galoshes for ladies, men and children is offered in one go; bids go to a Gothenburg advertising bureau.",
+        "page": 2
+      },
+      {
+        "lead": "Fly to Reval.",
+        "text": "Svenska Luftrafik flies Stockholm–Reval on Tuesdays and Fridays, three hours in the air.",
+        "page": 2
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T20:38:53+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      6,
+      12,
+      2,
+      5
+    ],
+    "tokens": {
+      "input": 181938,
+      "output": 24081,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 13917,
+          "output_tokens": 695
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2488
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2160
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3339
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2005
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 4003
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2924
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22893,
+          "output_tokens": 3511
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3510,
+          "output_tokens": 176
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1772,
+          "output_tokens": 800
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1772,
+          "output_tokens": 1085
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 5449,
+          "output_tokens": 130
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6070,
+          "output_tokens": 124
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2631,
+          "output_tokens": 641
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p5-1",
+        "claim": "Magirus, the Ulm maker of the ladder, became part of Iveco when that company was formed in 1975.",
+        "wiki": "https://en.wikipedia.org/wiki/Magirus",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1975, Magirus became part of Iveco, which continued producing some Magirus trucks for a short while under the name \"IVECO Magirus\" before abandoning it completely in most countries.",
+        "reason": "The article states that Magirus became part of Iveco in 1975. This is after the 1921 newspaper date. The article does not say outright that 1975 was when Iveco was formed, but the claim's core is the 1975 merger, which the sentence states.",
+        "claim_year": 1975,
+        "text": "Magirus, the Ulm maker of the ladder, became part of Iveco when that company was formed in 1975."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "It was the first Swedish general election in which women could vote.",
+        "wiki": "https://en.wikipedia.org/wiki/1921_Swedish_general_election",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1921 universal suffrage was introduced for men and women, aged 23 and over.",
+        "reason": "The article says the 1921 election was the first in Sweden under universal suffrage, and that suffrage was introduced for both men and women in 1921. That supports the claim that it was the first general election in which women could vote. Voting began on 10 September, before the newspaper date, so the claim is not really about a later event.",
+        "claim_year": 1921,
+        "text": "It was the first Swedish general election in which women could vote."
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "Gustav von Kahr was murdered in 1934 during the Night of the Long Knives.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_von_Kahr",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Because of his actions during the Beer Hall Putsch, he was murdered during the Nazi purge known as the Night of the Long Knives in June 1934.",
+        "reason": "The article states that Kahr was murdered during the Night of the Long Knives in June 1934, which is after the newspaper date of September 1921.",
+        "claim_year": 1934,
+        "text": "Gustav von Kahr was murdered in 1934 during the Night of the Long Knives."
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "The Russian famine of 1921–22 is estimated to have killed around five million people.",
+        "wiki": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The famine killed an estimated five million people and primarily affected the Volga and Ural River regions.",
+        "reason": "The article states directly that the famine killed an estimated five million people. The deaths occurred in 1921-22, after the newspaper date of September 1921, so the claim counts as hindsight.",
+        "claim_year": 1922,
+        "text": "The Russian famine of 1921–22 is estimated to have killed around five million people."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Hjalmar Branting returned as prime minister in October 1921, heading a Social Democratic minority government.",
+        "wiki": "https://en.wikipedia.org/wiki/Hjalmar_Branting",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Branting died in Stockholm at the age of 64 on 24 February 1925, four months after being sworn in for a third term as prime minister following the SAP's victory in the 1924 general election.",
+        "reason": "The article says Branting was prime minister on three occasions between 1920 and 1925 and describes his third term in 1924. It never says he returned as prime minister in October 1921 or that he led a minority government.",
+        "claim_year": 1921,
+        "text": "Branting was sworn in for a third term as prime minister in 1924 after the Social Democrats won the general election, and died in February 1925.",
+        "year": 1924
+      }
+    ],
+    "photo_checks": [],
+    "skipped": [
+      {
+        "what": "photo post1",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76700%2Fbib13434192_19210912_10979_245_0005.jp2/pct:25.98,35.44,19.71,18.88/!1079,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-76700 nr 245, 16 pages, viewer id dxqtlswq2r0c924",
+      "map: read pages [3, 4, 6, 12, 2, 5]",
+      "read p3: 13 items, 2 with photo",
+      "read p4: 14 items, 0 with photo",
+      "read p6: 20 items, 2 with photo",
+      "read p12: 12 items, 1 with photo",
+      "read p2: 28 items, 2 with photo",
+      "read p5: 19 items, 7 with photo",
+      "photo post1: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-76700%2Fbib13434192_19210912_10979_245_0005.jp2/pct:25.98,35.44,19.71,18.88/!1079,1400/0/default.jpg)",
+      "post 1: 🚒 Stockholm's fire brigade marks five years of motor engines | photo no | hindsight kept",
+      "post 2: 🗳️ First big election Sunday for the second chamber | photo no | hindsight kept",
+      "post 3: 🏛️ Bavarian government falls as von Kahr and Roth resign | photo no | hindsight kept",
+      "post 4: 🌾 Hunger riots spread in the Samara governorate | photo no | hindsight kept",
+      "post 5: 📢 Editorial: \"Fram till valet!\" – no slackness on the right | photo no | hindsight rewritten from article"
+    ]
+  }
+}
