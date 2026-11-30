@@ -6,9 +6,10 @@ Pipeline
   2. map     Claude looks at all page thumbnails → which pages to read
   3. read    Claude reads each chosen page in zoomed tiles → candidate stories
   4. compose Claude applies prompts/rules.md → 5 posts + "in other news"
-  5. photos  crop the chosen photos from KB (IIIF region) → img/*.jpg
-  6. guard   each Hindsight fact must be supported by a quote from the linked
-             Wikipedia article, or it is dropped
+  5. photos  close-up of each chosen photo → Claude gives a tight box and checks it is a
+             real picture of the story → crop from KB (IIIF region) → img/*.jpg
+  6. guard   each Hindsight fact must be supported by a verbatim quote from the linked
+             Wikipedia article; if not, one rewrite from the article (also quoted); else dropped
   7. write   edition.json (+ meta: model, tokens per step, guard results), validated by build.py
 
 Debug output (thumbnails, tiles, every model response) goes to work/<date>/.
@@ -117,14 +118,38 @@ COMPOSE_TOOL = {
 
 GUARD_TOOL = {
     "name": "verdict",
-    "description": "Say whether the article text supports the claim.",
+    "description": "Check a Hindsight claim against the article. If it is not supported, write a replacement from the article.",
     "input_schema": {
         "type": "object",
         "properties": {
             "supported": {"type": "boolean"},
             "quote": {"type": "string", "description": "the exact sentence from the article that supports the claim, copied verbatim; empty if not supported"},
+            "reason": {"type": "string"},
+            "rewrite": {"type": ["object", "null"], "description": "only if the claim is NOT supported: one fact about what happened "
+                        "later (after the newspaper date) to the subject of the story, stated in the article; null if the article has none",
+                        "properties": {
+                            "text": {"type": "string", "description": "one short sentence, plain and factual"},
+                            "quote": {"type": "string", "description": "the exact sentence from the article that states it, copied verbatim"}},
+                        "required": ["text", "quote"]},
+        },
+        "required": ["supported", "quote", "reason", "rewrite"],
+    },
+}
+
+PHOTO_TOOL = {
+    "name": "photo_box",
+    "description": "Find the exact edges of the photograph or illustration in this close-up of a newspaper page.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "is_photo": {"type": "boolean", "description": "true only for a real photograph or drawn illustration, not text, headlines, logos or ad lettering"},
+            "matches_story": {"type": "boolean", "description": "true if the picture shows the subject of the story (its caption or placement ties it to the story)"},
+            "x": {"type": "number", "description": "left edge, % of close-up width"},
+            "y": {"type": "number", "description": "top edge, % of close-up height"},
+            "w": {"type": "number", "description": "width, % of close-up width"},
+            "h": {"type": "number", "description": "height, % of close-up height"},
             "reason": {"type": "string"}},
-        "required": ["supported", "quote", "reason"],
+        "required": ["is_photo", "matches_story", "x", "y", "w", "h", "reason"],
     },
 }
 
@@ -141,6 +166,7 @@ class Run:
         self.tiles = kb.tiles(cols, rows)
         self.claude = Claude(model, log=self._log)
         self.notes: list[str] = []
+        self.photo_checks: list[dict] = []
 
     def _log(self, step: str, req: dict, resp: dict):
         safe = re.sub(r"[^\w.-]", "_", step)
@@ -273,20 +299,45 @@ def step_compose(run: Run, stories: list[dict], kinds: dict) -> dict:
 
 
 def step_photos(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | None:
+    """Rough box from the read step → close-up with margin → Claude gives a tight box and checks it
+    is a real picture of this story → final crop. Returns None if the picture doesn't pass."""
     ph = story.get("photo")
     if not ph:
         return None
     page = next(p for p in issue.pages if p.n == story["page"])
-    px_w = page.width * ph["region"][2] / 100 if page.width else 700
-    raw = issue.image(page, kb.pct(ph["region"]), f"{int(min(700, px_w))},")  # never upscale
+    x, y, w, h = ph["region"]
+    mx, my = max(2.0, w * 0.3), max(2.0, h * 0.3)  # margin so the whole picture is inside
+    ex, ey = max(0.0, x - mx), max(0.0, y - my)
+    ew, eh = min(100.0 - ex, w + 2 * mx), min(100.0 - ey, h + 2 * my)
+    wide = (round(ex, 2), round(ey, 2), round(ew, 2), round(eh, 2))
+    close = issue.image(page, kb.pct(wide), "!1400,1400")
+    (run.work / f"photo-{slug}-wide.jpg").write_bytes(close)
+    v = run.claude.call(
+        f"5-photo-{slug}", "You crop pictures out of scanned newspaper pages precisely.",
+        [text(f"Story: {story['headline_sv']} — {story['summary_en']}\n"
+              f"Expected picture: {ph.get('description', '')}\n"
+              "Give the tight box of that one picture in this close-up: include the picture itself only, not its caption, "
+              "headlines, body text or neighbouring pictures."), image(close)],
+        PHOTO_TOOL, max_tokens=600)
+    run.photo_checks.append({"slug": slug, "story_id": story["id"], **v})
+    if not (v.get("is_photo") and v.get("matches_story")) or v.get("w", 0) < 5 or v.get("h", 0) < 5:
+        run.note(f"photo {slug}: rejected ({v.get('reason')})")
+        return None
+    bx, by = max(0.0, v["x"]), max(0.0, v["y"])
+    bw, bh = min(100.0 - bx, v["w"]), min(100.0 - by, v["h"])
+    box = (round(ex + bx * ew / 100, 3), round(ey + by * eh / 100, 3), round(bw * ew / 100, 3), round(bh * eh / 100, 3))
+    px_w = page.width * box[2] / 100 if page.width else 700
+    raw = issue.image(page, kb.pct(box), f"{int(min(700, px_w))},")  # never upscale
     (run.out / "img").mkdir(parents=True, exist_ok=True)
     (run.out / "img" / f"{slug}.jpg").write_bytes(to_jpeg(raw))
     return {"file": f"img/{slug}.jpg", "alt": ph.get("description") or story["headline_sv"]}
 
 
-def step_guard(run: Run, post: dict) -> dict:
+def step_guard(run: Run, post: dict, story: dict) -> dict:
+    """Keep the Hindsight claim if the linked article states it (verbatim quote). Otherwise take one
+    rewrite written from the article, again only with a verbatim quote. Otherwise drop it."""
     h = post.get("hindsight") or {}
-    result = {"story_id": post["story_id"], "claim": h.get("text"), "wiki": h.get("wiki"), "kept": False}
+    result = {"story_id": post["story_id"], "claim": h.get("text"), "wiki": h.get("wiki"), "kept": False, "rewritten": False}
     try:
         article = wiki_extract(h.get("wiki", ""))
     except Exception as e:  # network trouble → drop, don't fail the edition
@@ -295,13 +346,26 @@ def step_guard(run: Run, post: dict) -> dict:
         result["reason"] = "article not found"
         return result
     article = article[:60_000]
-    v = run.claude.call(f"4-guard-{post['story_id']}",
-                        "You check facts strictly against a source text. Support means the text states the claim; "
-                        "related information is not enough.",
-                        [text(f"Claim: {h['text']}\n\nArticle ({h['wiki']}):\n{article}")], GUARD_TOOL, max_tokens=600)
-    quote_ok = bool(v.get("quote")) and norm(v["quote"])[:200] in norm(article)
-    result.update(supported=v.get("supported"), quote=v.get("quote"), reason=v.get("reason"), quote_found=quote_ok,
-                  kept=bool(v.get("supported") and quote_ok))
+    v = run.claude.call(
+        f"4-guard-{post['story_id']}",
+        "You check facts strictly against a source text. Support means the text states the claim; related "
+        "information is not enough. Quotes must be copied character for character from the article.",
+        [text(f"Newspaper date: {run.date}\nStory: {story['headline_sv']} — {story['summary_en']}\n\n"
+              f"Claim: {h['text']}\n\nArticle ({h['wiki']}):\n{article}")],
+        GUARD_TOOL, max_tokens=800)
+
+    def found(q):
+        return bool(q) and norm(q)[:200] in norm(article)
+
+    result.update(supported=v.get("supported"), quote=v.get("quote"), reason=v.get("reason"))
+    if v.get("supported") and found(v.get("quote")):
+        result.update(kept=True, text=h["text"])
+        return result
+    rw = v.get("rewrite") or {}
+    if rw.get("text") and found(rw.get("quote")):
+        result.update(kept=True, rewritten=True, text=rw["text"].strip(), quote=rw["quote"])
+    else:
+        result["rewrite_rejected"] = rw or None
     return result
 
 
@@ -332,7 +396,7 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
     posts, guard = [], []
     for i, p in enumerate(comp["posts"]):
         s = by_id[p["story_id"]]
-        g = step_guard(run, p)
+        g = step_guard(run, p, s)
         guard.append(g)
         post = {
             "id": re.sub(r"[^a-z0-9]+", "-", p["story_id"].lower()),
@@ -340,15 +404,16 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
             "dateline": "Editorial" if i == 4 else p["dateline"].strip(),
             "text": p["text"].strip(),
             "photo": step_photos(run, issue, s, f"post{i + 1}"),
-            "hindsight": {"text": p["hindsight"]["text"], "wiki": p["hindsight"]["wiki"]} if g["kept"] else None,
+            "hindsight": {"text": g["text"], "wiki": p["hindsight"]["wiki"]} if g["kept"] else None,
             "page": s["page"],
             "position": "editorial" if i == 4 else s.get("position", ""),
             "hot": bool(i < 3 and s["page"] == front),
         }
         posts.append({k: v for k, v in post.items() if v is not None})
-        run.note(f"post {i + 1}: {post['headline']} | hindsight {'kept' if g['kept'] else 'DROPPED (' + str(g.get('reason')) + ')'}")
+        status = "rewritten from article" if g["rewritten"] else "kept" if g["kept"] else f"DROPPED ({g.get('reason')})"
+        run.note(f"post {i + 1}: {post['headline']} | photo {'yes' if post['photo'] else 'no'} | hindsight {status}")
 
-    lead = posts[0].get("photo")
+    lead = posts[0].get("photo")  # None if #1's picture failed the photo check
     other = [{"lead": o["lead"].strip(), "text": o["text"].strip(), "page": by_id[o["story_id"]]["page"]} for o in comp["other_news"]]
     edition = {
         "date": date,
@@ -364,7 +429,7 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
             "generated_at": dt.datetime.now(ZoneInfo("Europe/Stockholm")).isoformat(timespec="seconds"),
             "model": model, "tiles": tiles, "pages_read": m["read"],
             "tokens": {"input": run.claude.input_tokens, "output": run.claude.output_tokens, "by_step": run.claude.usage},
-            "guard": guard, "notes": run.notes,
+            "guard": guard, "photo_checks": run.photo_checks, "notes": run.notes,
         },
     }
     edition = {k: v for k, v in edition.items() if v is not None}

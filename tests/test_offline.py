@@ -81,7 +81,7 @@ def fake_call(self, step, system, content, tool, max_tokens=8000, model=None):
         return {"stories": [
             story("Prinsessan Astrid", "news", 5, "centre", photo={"tile": "r2c1", "x": 10, "y": 10, "w": 50, "h": 60, "description": "Portrait of Princess Astrid"}),
             story("Kometer", "science", 3, "top"),
-            story("Hastighet", "local", 4, "top"),
+            story("Hastighet", "local", 4, "top", photo={"tile": "r1c2", "x": 20, "y": 20, "w": 30, "h": 30, "description": "Some other man"}),
             story("Tiny logo", "ad", 1, "bottom", photo={"tile": "r3c2", "x": 0, "y": 0, "w": 1, "h": 1, "description": "logo"}),
         ]}
     if step.startswith("2-read-p04"):
@@ -111,13 +111,22 @@ def fake_call(self, step, system, content, tool, max_tokens=8000, model=None):
         return {"posts": posts, "other_news": [{"story_id": "p5-1", "lead": "Brawl.", "text": "Sabres."},
                                                 {"story_id": "p4-2", "lead": "Clergy endorse Läkerol.", "text": "Twenty leaders."},
                                                 {"story_id": "p5-2", "lead": "Wedding.", "text": "Dinner for 90."}]}
+    if step.startswith("5-photo"):
+        assert sum(1 for c in content if c["type"] == "image") == 1
+        if "Hastighet" in content[0]["text"]:  # picture belongs to another story → rejected
+            return {"is_photo": True, "matches_story": False, "x": 0, "y": 0, "w": 50, "h": 50, "reason": "other person"}
+        return {"is_photo": True, "matches_story": True, "x": 20, "y": 15, "w": 60, "h": 70, "reason": "portrait"}
     if step.startswith("4-guard"):
-        claim = content[0]["text"]
-        if "Astrid" in claim or "car crash" in claim:
-            return {"supported": True, "quote": "She was killed in a car accident in 1935, aged 29.", "reason": "states it"}
-        if "67P" in claim:  # model claims support with a quote that is not in the text → must be dropped
-            return {"supported": True, "quote": "Comas Solà discovered 67P.", "reason": "made up"}
-        return {"supported": False, "quote": "", "reason": "not stated"}
+        claim = content[0]["text"].split("Claim: ", 1)[1].split("\n")[0]
+        assert "Newspaper date: 1999-01-02" in content[0]["text"]
+        if "car crash" in claim:
+            return {"supported": True, "quote": "She was killed in a car accident in 1935, aged 29.", "reason": "states it", "rewrite": None}
+        if "67P" in claim:  # fake support quote → rejected, but the rewrite quotes the article verbatim → kept
+            return {"supported": True, "quote": "Comas Solà discovered 67P.", "reason": "made up",
+                    "rewrite": {"text": "Rewritten fact.", "quote": "Unrelated text about other things."}}
+        if "Vision Zero" in claim:  # rewrite with an invented quote → dropped
+            return {"supported": False, "quote": "", "reason": "not stated", "rewrite": {"text": "Bad.", "quote": "Not in the article."}}
+        return {"supported": False, "quote": "", "reason": "not stated", "rewrite": None}
     raise AssertionError(step)
 
 
@@ -143,7 +152,16 @@ def main():
         assert (out / "img" / "post1.jpg").exists()
         assert posts[4]["dateline"] == "Editorial" and posts[4]["position"] == "editorial"
         kept = [p["id"] for p in posts if "hindsight" in p]
-        assert kept == ["p3-1"], kept  # only the supported+quoted fact survives; fake quote for 67P dropped
+        assert kept == ["p3-1", "p3-2"], kept  # supported+quoted, and one valid rewrite; invented quotes dropped
+        assert posts[1]["hindsight"]["text"] == "Rewritten fact."
+        assert posts[0]["hindsight"]["text"] == "Killed in a car crash in 1935, aged 29."
+        assert [g["rewritten"] for g in e["meta"]["guard"]] == [False, True, False, False, False]
+        assert "photo" not in posts[2], "photo of another story must be rejected"
+        checks = e["meta"]["photo_checks"]
+        assert [c["slug"] for c in checks] == ["post1", "post3"], checks
+        # final crop = close-up box mapped back to the page: rough (x,y,w,h) -> margin -> tight box
+        crop = [u for u in calls if "pct:" in u and u.endswith(",/0/default.jpg") and "!1400" not in u]
+        assert len(crop) == 1, crop
         assert posts[0]["hot"] and not posts[4]["hot"]
         assert e["meta"]["pages_read"] == [3, 4, 5]
         assert e["meta"]["tokens"]["input"] == 1000 * len(e["meta"]["tokens"]["by_step"])
