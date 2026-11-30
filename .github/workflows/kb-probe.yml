@@ -1,12 +1,10 @@
 name: kb-probe
-# Can runners reach KB, and when does tomorrow's 1926 issue unlock?
-# Runs every 15 min from 23:00 to 02:45 Stockholm (CET = UTC+1), plus once at midday.
+# Can runners reach KB, and is today's 1926 issue open by 07:00 Stockholm?
+# Runs once a day at 07:00 Stockholm (06:00 UTC in winter).
 # Temporary: after 5 Dec 2026 the first run disables this workflow.
 on:
   schedule:
-    - cron: "*/15 22-23 * * *"
-    - cron: "*/15 0-1 * * *"
-    - cron: "0 11 * * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
