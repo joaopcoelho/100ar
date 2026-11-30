@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 år sedan — all days</title>
+<meta property="og:title" content="100 år sedan — Svenska Dagbladet, 100 years ago today">
+<meta property="og:description" content="What Svenska Dagbladet printed exactly 100 years ago, as today's feed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href="../">100 år <i>sedan</i></a>
+  <div class="dates"><b>All days</b><br>{{ editions|length }} edition{{ "s" if editions|length != 1 }}</div>
+</div></header>
+<main>
+  {% for e in editions %}
+  <a class="post day" href="../{{ e.date }}/">
+    {% if e.lead_photo %}<img src="../{{ e.date }}/{{ e.lead_photo.file }}" alt="" loading="lazy">{% endif %}
+    <div><b>{{ e.date_long }}</b>
+    <ol>{% for p in e.posts[:3] %}<li>{{ p.headline }}</li>{% endfor %}</ol></div>
+  </a>
+  {% endfor %}
+  <footer><a href="../about/">How this is made</a></footer>
+</main>
+{{ site.analytics_snippet | safe }}
+</body>
+</html>

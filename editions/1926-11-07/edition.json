@@ -1,0 +1,67 @@
+{
+  "date": "1926-11-07",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 303,
+    "price": "15 öre",
+    "tidningar_id": "r936qnw33tkltbn",
+    "dark_id": "dark-26475"
+  },
+  "lead_photo": { "file": "img/astrid_face.jpg", "alt": "Studio portrait of Princess Astrid in a bridal veil, 1926" },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "astrid",
+      "headline": "👑 Princess Astrid's royal wedding in Brussels on Wednesday",
+      "dateline": "Brussels",
+      "text": "👑 Royal wedding week. Princess Astrid marries Belgium's Crown Prince Leopold on Wednesday at St. Gudule, under tapestries worth a million francs each.",
+      "photo": { "file": "img/astrid.jpg", "alt": "Studio portrait of Princess Astrid in a bridal veil, 1926", "max_width": 360 },
+      "hindsight": { "text": "Queen of the Belgians from 1934, she was killed in a car crash the following year, aged 29.", "wiki": "https://en.wikipedia.org/wiki/Astrid_of_Sweden" },
+      "page": 3, "position": "centre", "hot": true
+    },
+    {
+      "id": "wilhelm",
+      "headline": "📖 Ex-Kaiser Wilhelm II's memoir out in Swedish",
+      "dateline": "Books",
+      "text": "📖 Germany's last Kaiser, in exile since 1918, has a memoir of his youth out in Swedish. SvD: \"of considerable interest\".",
+      "photo": { "file": "img/wilhelm.jpg", "alt": "Young Prince Wilhelm in 1874 and 1877", "caption": "Wilhelm in 1874 and 1877" },
+      "hindsight": { "text": "He never went back to Germany, and died in Dutch exile in 1941.", "wiki": "https://en.wikipedia.org/wiki/Wilhelm_II" },
+      "page": 3, "position": "top", "hot": true
+    },
+    {
+      "id": "speed",
+      "headline": "🚕 Taxi owners fight a 30 km/h limit",
+      "dateline": "Stockholm",
+      "text": "🚕 The police chief wants a 30 km/h limit in Stockholm. Taxi owners would rather scrap speed limits altogether.",
+      "hindsight": { "text": "30 km/h is what Sweden's Vision Zero now recommends wherever cars and pedestrians mix.", "wiki": "https://en.wikipedia.org/wiki/Vision_Zero" },
+      "page": 3, "position": "top", "hot": true
+    },
+    {
+      "id": "comets",
+      "headline": "☄️ Two new comets in one week",
+      "dateline": "Science",
+      "text": "☄️ Two comets found in one week, one from Barcelona, one from Crimea. SvD calls them \"a wedding couple in the firmament\".",
+      "hindsight": { "text": "Looking for the Barcelona comet in 1969, astronomers found 67P, the comet Rosetta landed on in 2014.", "wiki": "https://en.wikipedia.org/wiki/32P/Comas_Sol%C3%A0" },
+      "page": 3, "position": "top"
+    },
+    {
+      "id": "editorial",
+      "headline": "💸 Editorial: Denmark and Norway's \"economic dilettantism\"",
+      "dateline": "Editorial",
+      "text": "💸 Denmark and Norway's push to restore their crowns' pre-war value is \"economic dilettantism\" that only feeds speculators.",
+      "hindsight": { "text": "Both got there by 1928, after what economists now call the \"gold-parity depression\".", "wiki": "https://en.wikipedia.org/wiki/Gold_standard" },
+      "page": 4, "position": "editorial"
+    }
+  ],
+  "other_news": {
+    "page": 20,
+    "items": [
+      { "lead": "Brawl on Söder.", "text": "Police draw sabres as a café crowd sides with a drunk sailor.", "page": 20 },
+      { "lead": "Society wedding.", "text": "Harry Netzler weds Irma Herzog, with dinner for 90 at the Grand Hotel Royal.", "page": 20 },
+      { "lead": "Clergy endorse Läkerol.", "text": "Twenty more ecumenical leaders praise the throat lozenges.", "page": 4 },
+      { "lead": "Maasai fables.", "text": "A farmer in East Africa retells the tales of the herders on his land, his \"boys\".", "page": 31 }
+    ]
+  },
+  "tomorrow": "Three issues to the wedding.",
+  "meta": { "source": "hand-made", "built_with": "Claude (chat), 2026-11-07" }
+}

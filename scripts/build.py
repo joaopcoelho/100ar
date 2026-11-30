@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Render every editions/<date>/edition.json into a static site in _site/.
+
+_site/
+  index.html            latest edition (same page as /<date>/)
+  <1926-date>/index.html + img/
+  archive/index.html
+  about/index.html
+  style.css
+"""
+import datetime as dt
+import json
+import shutil
+import sys
+from pathlib import Path
+
+from jinja2 import ChainableUndefined, Environment, FileSystemLoader
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "_site"
+YEARS = 100
+
+
+def fmt_long(d: dt.date) -> str:
+    return f"{d:%A} {d.day} {d:%B %Y}"
+
+
+def fmt_short(d: dt.date) -> str:
+    return f"{d.day} {d:%b %Y}"
+
+
+class Edition(dict):
+    """edition.json plus derived fields the template needs."""
+
+    def __init__(self, path: Path):
+        super().__init__(json.loads(path.read_text()))
+        self.dir = path.parent
+        d = dt.date.fromisoformat(self["date"])
+        today = d.replace(year=d.year + YEARS)
+        self.update(
+            date_long=fmt_long(d),
+            date_short=fmt_short(d),
+            today_long=f"{today:%A} {today.day} {today:%b %Y}",
+            tomorrow_long=fmt_long(d + dt.timedelta(days=1)),
+            og_description=" · ".join(p["headline"] for p in self["posts"][:3]),
+        )
+        self.validate()
+
+    def __getattr__(self, k):  # lets Jinja use e.paper.name
+        try:
+            return self[k]
+        except KeyError as exc:
+            raise AttributeError(k) from exc
+
+    def page_url(self, n: int) -> str:
+        return f"https://tidningar.kb.se/{self['paper']['tidningar_id']}/part/1/page/{n}"
+
+    def validate(self):
+        posts = self["posts"]
+        assert len(posts) == 5, f"{self['date']}: expected 5 posts, got {len(posts)}"
+        assert posts[-1].get("dateline") == "Editorial", f"{self['date']}: #5 must be the lead editorial"
+        files = [self["lead_photo"]["file"]] if self.get("lead_photo") else []
+        files += [p["photo"]["file"] for p in posts if p.get("photo")]
+        for f in files:
+            assert (self.dir / f).exists(), f"{self['date']}: missing {f}"
+
+
+def wrap(obj):
+    """Make nested dicts attribute-accessible for Jinja."""
+    if isinstance(obj, dict) and not isinstance(obj, Edition):
+        return type("D", (dict,), {"__getattr__": lambda s, k: s.get(k)})({k: wrap(v) for k, v in obj.items()})
+    if isinstance(obj, list):
+        return [wrap(v) for v in obj]
+    return obj
+
+
+def main():
+    site = json.loads((ROOT / "site.json").read_text())
+    editions = []
+    for p in sorted((ROOT / "editions").glob("*/edition.json")):
+        e = Edition(p)
+        for k, v in list(e.items()):
+            e[k] = wrap(v)
+        editions.append(e)
+    if not editions:
+        sys.exit("no editions")
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True, undefined=ChainableUndefined)
+    tpl = env.get_template("edition.html.j2")
+
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copy(ROOT / "templates" / "style.css", OUT / "style.css")
+    (OUT / ".nojekyll").touch()
+    if site.get("cname"):
+        (OUT / "CNAME").write_text(site["cname"] + "\n")
+
+    for i, e in enumerate(editions):
+        prev = editions[i - 1] if i > 0 else None
+        nxt = editions[i + 1] if i + 1 < len(editions) else None
+        d = OUT / e["date"]
+        d.mkdir()
+        if (e.dir / "img").exists():
+            shutil.copytree(e.dir / "img", d / "img")
+        ctx = dict(e=e, prev=prev, next=nxt, site=site)
+        (d / "index.html").write_text(tpl.render(root="../", base="", **ctx))
+        if nxt is None:  # latest edition is also the home page
+            (OUT / "index.html").write_text(tpl.render(root="", base=f"{e['date']}/", **ctx))
+
+    for name in ("archive", "about"):
+        (OUT / name).mkdir()
+        html = env.get_template(f"{name}.html.j2").render(editions=list(reversed(editions)), site=site)
+        (OUT / name / "index.html").write_text(html)
+
+    print(f"built {len(editions)} edition(s) → {OUT}")
+
+
+if __name__ == "__main__":
+    main()

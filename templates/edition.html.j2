@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 år sedan — {{ e.date_short }}</title>
+<meta name="description" content="{{ e.og_description }}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="100 år sedan">
+<meta property="og:title" content="Svenska Dagbladet, {{ e.date_long }} — 100 years ago today">
+<meta property="og:description" content="{{ e.og_description }}">
+<meta property="og:url" content="{{ site.base_url }}/{{ e.date }}/">
+<meta property="og:image" content="{{ site.base_url }}/{{ e.date }}/{{ e.lead_photo.file }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ site.base_url }}/{{ e.date }}/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href="{{ root }}">100 år <i>sedan</i></a>
+  <div class="dates"><b>{{ e.date_long }}</b><br>seen from {{ e.today_long }}</div>
+</div></header>
+
+<main>
+  <nav class="days">
+    {% if prev %}<a href="{{ root }}{{ prev.date }}/">← {{ prev.date_short }}</a>{% else %}<span></span>{% endif %}
+    <a href="{{ root }}archive/">All days</a>
+    {% if next %}<a href="{{ root }}{{ next.date }}/">{{ next.date_short }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+
+  <article class="post lead" id="top">
+    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y</span></div><div class="pin">📌 Today's headlines</div></div>
+    <div class="txt">
+      <p><b>🗞️ {{ e.date_long }}</b></p>
+      <ol class="heads">
+        {% for p in e.posts %}<li><a href="#{{ p.id }}">{{ p.headline }}</a></li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% if e.lead_photo %}<figure class="pic" style="margin-top:0"><img src="{{ base }}{{ e.lead_photo.file }}" alt="{{ e.lead_photo.alt }}"></figure>{% endif %}
+    <div class="meta">{% if e.paper.issue_nr %}<span class="chip">Nr {{ e.paper.issue_nr }}</span>{% endif %}{% if e.paper.price %}<span class="chip">{{ e.paper.price }}</span>{% endif %}<a href="{{ e.page_url(e.lead_page or 1) }}" target="_blank" rel="noopener">Today's paper ↗</a></div>
+  </article>
+
+  {% for p in e.posts %}
+  <article class="post" id="{{ p.id }}">
+    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y{% if p.dateline %} · {{ p.dateline }}{% endif %}</span></div></div>
+    <div class="txt"><p>{{ p.text }}</p></div>
+    {% if p.photo %}<figure class="pic"{% if p.photo.max_width %} style="max-width:{{ p.photo.max_width }}px"{% endif %}><img src="{{ base }}{{ p.photo.file }}" alt="{{ p.photo.alt }}" loading="lazy">{% if p.photo.caption %}<figcaption>{{ p.photo.caption }}</figcaption>{% endif %}</figure>{% endif %}
+    {% if p.hindsight %}<div class="hind"><span class="lab">Hindsight</span>{{ p.hindsight.text }}{% if p.hindsight.wiki %}<br><a class="wiki" href="{{ p.hindsight.wiki }}" target="_blank" rel="noopener">Wikipedia ↗</a>{% endif %}</div>{% endif %}
+    <div class="meta"><span class="chip{% if p.hot %} hot{% endif %}">Page {{ p.page }} · {{ p.position }}</span><a href="{{ e.page_url(p.page) }}" target="_blank" rel="noopener">See original ↗</a></div>
+  </article>
+  {% endfor %}
+
+  {% if e.other_news %}
+  <article class="post" id="other">
+    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y</span></div></div>
+    <div class="txt">
+      <p><b>In other news:</b></p>
+      <ul class="gossip">
+        {% for i in e.other_news["items"] %}<li><b>{{ i.lead }}</b> {{ i.text }} <span class="pg">p. {{ i.page }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="meta"><a href="{{ e.page_url(e.other_news.page or 1) }}" target="_blank" rel="noopener">See original ↗</a></div>
+  </article>
+  {% endif %}
+
+  <div class="next"><b>Tomorrow: {{ e.tomorrow_long }}</b>{{ e.tomorrow or "" }}</div>
+
+  <footer>
+    Source: <a href="{{ e.page_url(1) }}" target="_blank" rel="noopener">{{ e.paper.name }}, {{ e.date_short }}</a> (KB Svenska tidningar). Posts summarise what SvD printed; Hindsight notes and links are added today.
+    <br><a href="{{ root }}archive/">All days</a> · <a href="{{ root }}about/">How this is made</a>
+  </footer>
+</main>
+{{ site.analytics_snippet | safe }}
+</body>
+</html>
