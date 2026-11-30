@@ -3,7 +3,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["editions/**", "templates/**", "scripts/build.py", "scripts/stats.py", "site.json"]
+    paths: ["editions/**", "templates/**", "scripts/build.py", "scripts/stats.py", "site.json", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,5 +23,8 @@ jobs:
       - run: python scripts/build.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
+      # deploy-pages sometimes can't see an artifact uploaded a second earlier
+      # ("No artifacts named github-pages"); a short pause avoids that.
+      - run: sleep 15
       - id: d
         uses: actions/deploy-pages@v4
