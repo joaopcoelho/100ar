@@ -38,6 +38,8 @@ from claude_api import Claude, image, text  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 RULES = (ROOT / "prompts" / "rules.md").read_text()
 MAX_READ_PAGES = 6
+# exit codes the workflow understands (anything else non-zero = real failure)
+EXIT_EXISTS, EXIT_LOCKED, EXIT_NO_ISSUE = 10, 11, 12
 
 # ---------------------------------------------------------------- tool schemas
 MAP_TOOL = {
@@ -125,14 +127,17 @@ GUARD_TOOL = {
             "supported": {"type": "boolean"},
             "quote": {"type": "string", "description": "the exact sentence from the article that supports the claim, copied verbatim; empty if not supported"},
             "reason": {"type": "string"},
-            "rewrite": {"type": ["object", "null"], "description": "only if the claim is NOT supported: one fact about what happened "
-                        "later (after the newspaper date) to the subject of the story, stated in the article; null if the article has none",
+            "claim_year": {"type": "integer", "description": "the year the claimed event happened; for an ongoing state ('still … today') use 2026"},
+            "rewrite": {"type": ["object", "null"], "description": "only if the claim is NOT supported or is not after the newspaper date: "
+                        "one fact about what happened LATER than the newspaper date to the subject of the story, stated in the "
+                        "article; null if the article has none",
                         "properties": {
                             "text": {"type": "string", "description": "one short sentence, plain and factual"},
-                            "quote": {"type": "string", "description": "the exact sentence from the article that states it, copied verbatim"}},
-                        "required": ["text", "quote"]},
+                            "quote": {"type": "string", "description": "the exact sentence from the article that states it, copied verbatim"},
+                            "year": {"type": "integer", "description": "the year it happened (2026 for 'still … today')"}},
+                        "required": ["text", "quote", "year"]},
         },
-        "required": ["supported", "quote", "reason", "rewrite"],
+        "required": ["supported", "quote", "reason", "claim_year", "rewrite"],
     },
 }
 
@@ -362,7 +367,8 @@ def step_guard(run: Run, post: dict, story: dict) -> dict:
     v = run.claude.call(
         f"4-guard-{post['story_id']}",
         "You check facts strictly against a source text. Support means the text states the claim; related "
-        "information is not enough. Quotes must be copied character for character from the article.",
+        "information is not enough. Hindsight means something that happened AFTER the newspaper date; earlier history "
+        "does not count. Quotes must be copied character for character from the article.",
         [text(f"Newspaper date: {run.date}\nStory: {story['headline_sv']} — {story['summary_en']}\n\n"
               f"Claim: {h['text']}\n\nArticle ({h['wiki']}):\n{article}")],
         GUARD_TOOL, max_tokens=800)
@@ -370,13 +376,20 @@ def step_guard(run: Run, post: dict, story: dict) -> dict:
     def found(q):
         return bool(q) and norm(q)[:200] in norm(article)
 
-    result.update(supported=v.get("supported"), quote=v.get("quote"), reason=v.get("reason"))
-    if v.get("supported") and found(v.get("quote")):
+    paper_year = int(run.date[:4])
+
+    def later(year):  # Hindsight is what happened after the paper; 1527 is not hindsight for 1926
+        return isinstance(year, int) and year >= paper_year
+
+    result.update(supported=v.get("supported"), quote=v.get("quote"), reason=v.get("reason"), claim_year=v.get("claim_year"))
+    if v.get("supported") and found(v.get("quote")) and later(v.get("claim_year")):
         result.update(kept=True, text=h["text"])
         return result
+    if v.get("supported") and not later(v.get("claim_year")):
+        result["reason"] = f"before the paper's date ({v.get('claim_year')})"
     rw = v.get("rewrite") or {}
-    if rw.get("text") and found(rw.get("quote")):
-        result.update(kept=True, rewritten=True, text=rw["text"].strip(), quote=rw["quote"])
+    if rw.get("text") and found(rw.get("quote")) and later(rw.get("year")):
+        result.update(kept=True, rewritten=True, text=rw["text"].strip(), quote=rw["quote"], year=rw.get("year"))
     else:
         result["rewrite_rejected"] = rw or None
     return result
@@ -464,12 +477,17 @@ def main():
     a = ap.parse_args()
     today = dt.datetime.now(ZoneInfo("Europe/Stockholm")).date()
     date = a.date or today.replace(year=today.year - 100).isoformat()
+    if (ROOT / "editions" / date / "edition.json").exists() and not a.force:
+        print(f"EXISTS: edition for {date} already there, nothing to do")
+        sys.exit(EXIT_EXISTS)
     try:
         generate(date, a.model, a.tiles, a.force)
     except kb.Locked as e:
-        sys.exit(f"LOCKED: {e}")
+        print(f"LOCKED: {e}")
+        sys.exit(EXIT_LOCKED)
     except kb.NotFound as e:
-        sys.exit(f"NOT FOUND: {e}")
+        print(f"NO ISSUE: {e}")
+        sys.exit(EXIT_NO_ISSUE)
 
 
 if __name__ == "__main__":

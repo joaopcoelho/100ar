@@ -126,13 +126,18 @@ def fake_call(self, step, system, content, tool, max_tokens=8000, model=None):
         claim = content[0]["text"].split("Claim: ", 1)[1].split("\n")[0]
         assert "Newspaper date: 1999-01-02" in content[0]["text"]
         if "car crash" in claim:
-            return {"supported": True, "quote": "She was killed in a car accident in 1935, aged 29.", "reason": "states it", "rewrite": None}
+            return {"supported": True, "quote": "She was killed in a car accident in 1935, aged 29.", "reason": "states it",
+                    "claim_year": 2005, "rewrite": None}  # fake paper date is 1999
         if "67P" in claim:  # fake support quote → rejected, but the rewrite quotes the article verbatim → kept
-            return {"supported": True, "quote": "Comas Solà discovered 67P.", "reason": "made up",
-                    "rewrite": {"text": "Rewritten fact.", "quote": "Unrelated text about other things."}}
+            return {"supported": True, "quote": "Comas Solà discovered 67P.", "reason": "made up", "claim_year": 1969,
+                    "rewrite": {"text": "Rewritten fact.", "quote": "Unrelated text about other things.", "year": 2001}}
         if "Vision Zero" in claim:  # rewrite with an invented quote → dropped
-            return {"supported": False, "quote": "", "reason": "not stated", "rewrite": {"text": "Bad.", "quote": "Not in the article."}}
-        return {"supported": False, "quote": "", "reason": "not stated", "rewrite": None}
+            return {"supported": False, "quote": "", "reason": "not stated", "claim_year": 1997,
+                    "rewrite": {"text": "Bad.", "quote": "Not in the article.", "year": 2000}}
+        if "Gold parity" in claim:  # supported but BEFORE the paper's date; rewrite also too early → dropped
+            return {"supported": True, "quote": "Unrelated text about other things.", "reason": "states it", "claim_year": 1527,
+                    "rewrite": {"text": "Dissolved.", "quote": "Unrelated text about other things.", "year": 1527}}
+        return {"supported": False, "quote": "", "reason": "not stated", "claim_year": 2000, "rewrite": None}
     raise AssertionError(step)
 
 
@@ -175,6 +180,8 @@ def main():
         assert not any("/iiif/3/" in u and "/full/max/" in u for u in calls), "never fetch full-size pages"
         photo_req = [u for u in calls if "pct:" in u and u.endswith(",/0/default.jpg")]
         assert photo_req and all(int(u.rsplit("/", 3)[-3].rstrip(",")) <= 700 for u in photo_req), photo_req
+        g5 = e["meta"]["guard"][4]
+        assert not g5["kept"] and "before the paper" in g5["reason"], g5
         print("guard:", [(g["story_id"], g["kept"], g.get("reason")) for g in e["meta"]["guard"]])
 
         # renders with the real site builder
