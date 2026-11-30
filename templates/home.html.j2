@@ -23,14 +23,9 @@
 </div></header>
 
 <main>
-  <article class="post prose intro">
-    <p class="lede">What Svenska Dagbladet printed exactly 100 years ago today, told as today's news feed.</p>
-    <p>Every morning a new edition appears: the day's five most prominent stories, the lead editorial and a few things people would have talked about. Each one is read from the scanned paper at the National Library of Sweden (KB) and gets a Hindsight note on what happened next, checked against Wikipedia.</p>
-    <p>It's also a small product experiment: a prototype launched to real readers, with a target, guardrails and a decision date, monitored in a back office.</p>
-  </article>
+  <p class="lede">Svenska Dagbladet, exactly 100 years ago today, as a news feed. A daily prototype with its own back office.</p>
 
   <a class="post go" href="feed/">
-    {% if latest.lead_photo %}<img src="{{ latest.date }}/{{ latest.lead_photo.file }}" alt="{{ latest.lead_photo.alt }}">{% endif %}
     <div>
       <span class="eyebrow">The feed</span>
       <b>{{ latest.date_long }}</b>
