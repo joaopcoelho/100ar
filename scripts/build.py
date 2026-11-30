@@ -130,7 +130,7 @@ def main():
         (OUT / name / "index.html").write_text(html)
 
     (OUT / "stats").mkdir()
-    st = stats.build(editions, dt.date.today())
+    st = stats.build(editions, dt.date.today(), site)
     (OUT / "stats" / "index.html").write_text(env.get_template("stats.html.j2").render(s=st, site=site))
 
     print(f"built {len(editions)} edition(s) → {OUT}")

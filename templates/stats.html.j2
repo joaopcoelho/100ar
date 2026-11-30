@@ -14,21 +14,75 @@
 </div></header>
 
 <main>
-  <p class="note"><span class="tag sample">sample</span> Visit numbers are placeholders: no analytics is connected yet. <span class="tag real">real</span> Cost and quality come from each run's own log.</p>
+  <p class="note"><span class="tag sample">sample</span> Visit numbers are placeholders: no analytics is connected yet{% if s.simulated_ahead %}, and they're simulated up to {{ s.as_of.day }} {{ s.as_of.strftime("%b") }} so the trend has a shape{% endif %}. <span class="tag real">real</span> Cost and quality come from each run's own log.</p>
+
+  {% set ex = s.ex %}
+  <section class="post panel score s-{{ s.status }}">
+    <div class="score-head">
+      <div>
+        <span class="eyebrow">Experiment</span>
+        <h2>{{ ex.name }}</h2>
+      </div>
+      <span class="pill {{ s.status }}">● {{ s.status_label }}</span>
+    </div>
+    <p class="goal">Target: <b>{{ "{:,}".format(ex.target) }} visits by {{ s.deadline.day }} {{ s.deadline.strftime("%b") }}</b>, {{ (s.deadline - s.start).days }} days after launch on {{ s.start.day }} {{ s.start.strftime("%b") }}. <span class="tag sample">sample</span></p>
+    <div class="score-nums">
+      <div><span class="k">Visits so far</span><b>{{ "{:,}".format(s.visits_total) }}</b></div>
+      <div><span class="k">Projected</span><b>{{ "{:,}".format(s.projected) }}</b></div>
+      <div><span class="k">Days left</span><b>{{ s.days_left }}</b></div>
+    </div>
+    <div class="decision">
+      <div><span class="k">Decision rule at the deadline</span>
+        ≥ {{ "{:,}".format(ex.target) }} continue · {{ ex.stop_below }}–{{ "{:,}".format(ex.target) }} rethink · &lt; {{ ex.stop_below }} stop</div>
+      <div class="call"><span class="k">Call today</span><b>{{ s.call }}</b></div>
+    </div>
+  </section>
+
+  {% set c = s.chart %}
+  <section class="post panel">
+    <h2>Cumulative visits vs. target <span class="tag sample">sample</span></h2>
+    <svg class="cum" viewBox="0 0 {{ c.w }} {{ c.h }}" role="img" aria-label="Cumulative visits {{ s.visits_total }} against a target of {{ ex.target }} by {{ s.deadline }}; projected {{ s.projected }}">
+      {% for t in c.yticks %}<line class="grid" x1="{{ c.l }}" x2="{{ c.r }}" y1="{{ t.y }}" y2="{{ t.y }}"/><text class="ax" x="{{ c.l - 6 }}" y="{{ t.y + 4 }}" text-anchor="end">{{ "{:,}".format(t.v) }}</text>{% endfor %}
+      {% for t in c.xticks %}<text class="ax" x="{{ t.x }}" y="{{ c.b + 18 }}" text-anchor="middle">{{ t.label }}</text>{% endfor %}
+      <line class="base" x1="{{ c.l }}" x2="{{ c.r }}" y1="{{ c.b }}" y2="{{ c.b }}"/>
+      <line class="tgt" x1="{{ c.target.x1 }}" y1="{{ c.target.y1 }}" x2="{{ c.target.x2 }}" y2="{{ c.target.y2 }}"/>
+      <line class="goalline" x1="{{ c.l }}" x2="{{ c.r }}" y1="{{ c.target_y }}" y2="{{ c.target_y }}"/>
+      <text class="lab" x="{{ c.l + 4 }}" y="{{ c.target_y - 6 }}">Target {{ "{:,}".format(ex.target) }}</text>
+      {% if c.last %}<line class="proj {{ s.status }}" x1="{{ c.last.x }}" y1="{{ c.last.y }}" x2="{{ c.proj.x2 }}" y2="{{ c.proj.y2 }}"/>
+      <circle class="projdot {{ s.status }}" cx="{{ c.proj.x2 }}" cy="{{ c.proj.y2 }}" r="4"/>
+      <text class="lab end" x="{{ c.proj.x2 - 6 }}" y="{{ c.proj.y2 - 8 }}" text-anchor="end">Projected {{ "{:,}".format(s.projected) }}</text>{% endif %}
+      <polyline class="act" points="{{ c.actual }}"/>
+      {% for p in c.points %}<g class="hit"><circle cx="{{ p.x }}" cy="{{ p.y }}" r="9"/><circle class="dot" cx="{{ p.x }}" cy="{{ p.y }}" r="2.5"/><title>{{ p.label }}: {{ p.visits }} visits, {{ "{:,}".format(p.cum) }} total</title></g>{% endfor %}
+    </svg>
+    <ul class="key">
+      <li><i class="k-act"></i>Visits so far</li>
+      <li><i class="k-tgt"></i>Pace needed to hit the target</li>
+      <li><i class="k-proj {{ s.status }}"></i>Projection at the last 7 days' pace ({{ "%.0f"|format(s.pace) }}/day)</li>
+    </ul>
+  </section>
+
+  <section class="post panel">
+    <h2>Guardrails <span class="tag real">real</span></h2>
+    <p class="cap">Limits that must hold while chasing the target, so it isn't hit by spending more or checking less.</p>
+    <table class="guards">
+      <thead><tr><th>Measure</th><th class="n">Actual</th><th class="n">Limit</th><th class="n">Status</th></tr></thead>
+      <tbody>{% for g in s.guardrails %}<tr><td>{{ g.name }}</td><td class="n">{{ g.actual }}</td><td class="n">{{ g.limit }}</td><td class="n"><span class="pill sm {{ g.status[0] }}">● {{ g.status[1] }}</span></td></tr>{% endfor %}</tbody>
+    </table>
+  </section>
 
   <section class="kpis">
     <div class="kpi"><span class="k">Editions generated</span><b>{{ s.n_generated }}</b><span class="tag real">real</span></div>
     <div class="kpi"><span class="k">Cost per edition</span><b>${{ "%.2f"|format(s.cost_avg) }}</b><span class="tag real">real</span></div>
     <div class="kpi"><span class="k">Cost to date</span><b>${{ "%.2f"|format(s.cost_total) }}</b><span class="tag real">real</span></div>
     <div class="kpi"><span class="k">Per month, at this rate</span><b>${{ "%.0f"|format(s.cost_month) }}</b><span class="tag real">real</span></div>
-    <div class="kpi"><span class="k">Visits, last 7 days</span><b>{{ s.visits.last7 }}</b><span class="tag sample">sample</span></div>
+    <div class="kpi"><span class="k">Visits, last 7 days</span><b>{{ s.visits_last7 }}</b><span class="tag sample">sample</span></div>
     <div class="kpi"><span class="k">Cost per visit</span><b>${{ "%.3f"|format(s.cost_per_visit) }}</b><span class="tag sample">sample</span></div>
   </section>
 
   <section class="post panel">
     <h2>Visits per day <span class="tag sample">sample</span></h2>
     <div class="bars" role="img" aria-label="Sample daily visits, last 14 days">
-      {% for d in s.visits.daily %}<div class="bar" title="{{ d.label }}: {{ d.visits }} visits"><span class="v">{{ d.visits }}</span><i style="height:{{ (d.h * 100)|round(1) }}%"></i><span class="d">{{ d.date.day }}</span></div>{% endfor %}
+      {% for d in s.bars %}<div class="bar" title="{{ d.label }}: {{ d.visits }} visits"><span class="v">{{ d.visits }}</span><i style="height:{{ (d.h * 100)|round(1) }}%"></i><span class="d">{{ d.date.day }}</span></div>{% endfor %}
     </div>
     <p class="cap">Last 14 days.</p>
   </section>
@@ -65,9 +119,9 @@
     <p class="cap">K/R/D: Hindsight notes kept, rewritten, dropped.</p>
   </section>
 
-
   <footer>
-    Cost is tokens logged per run × list price ({% for m, p in s.prices.items() %}{{ m }}: ${{ "%.0f"|format(p[0]) }} in / ${{ "%.0f"|format(p[1]) }} out per million tokens{% endfor %}). Hosting and the daily GitHub Actions runs are free for a public repo, so model calls are the whole running cost.
+    Projection: visits so far + the last 7 days' daily average × days left. Status: on track if the projection reaches the target, at risk if it's within {{ "%.0f"|format(ex.at_risk_within * 100) }}% of it, off track below that.
+    <br>Cost is tokens logged per run × list price ({% for m, p in s.prices.items() %}{{ m }}: ${{ "%.0f"|format(p[0]) }} in / ${{ "%.0f"|format(p[1]) }} out per million tokens{% endfor %}). Hosting and the daily GitHub Actions runs are free for a public repo, so model calls are the whole running cost.
     <br><a href="../">Today's edition</a> · <a href="../about/">How this is made</a>
   </footer>
 </main>

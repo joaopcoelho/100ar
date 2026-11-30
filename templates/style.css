@@ -132,3 +132,41 @@
   td a{color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap;border-bottom:1px dotted var(--muted)}
   td small,th small{color:var(--muted);font-weight:400;text-transform:none;letter-spacing:0}
   .stats footer{font-size:12px}
+  /* back office: experiment scorecard + chart */
+  .pill{display:inline-flex;align-items:center;gap:4px;font:600 13px/1 var(--sans);padding:6px 10px;border-radius:999px;white-space:nowrap}
+  .pill.sm{font-size:11.5px;padding:4px 8px}
+  .pill.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+  .pill.risk{background:color-mix(in srgb,var(--rw) 16%,transparent);color:var(--rw)}
+  .pill.off{background:color-mix(in srgb,var(--dr) 14%,transparent);color:var(--dr)}
+  .score{border-left:4px solid var(--ok)} .score.s-risk{border-left-color:var(--rw)} .score.s-off{border-left-color:var(--dr)}
+  .score-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  .score .eyebrow{font:12px var(--sans);color:var(--muted)}
+  .score h2{font-size:19px;margin:2px 0 0}
+  .score .goal{font:13.5px/1.5 var(--sans);margin:10px 0 12px}
+  .score-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .score-nums .k,.decision .k{display:block;font:12px/1.3 var(--sans);color:var(--muted);margin-bottom:3px}
+  .score-nums b{font:600 24px/1.1 var(--sans);font-variant-numeric:tabular-nums}
+  .decision{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;padding-top:12px;font:13px/1.4 var(--sans)}
+  .decision .call{text-align:right;flex:none}
+  .decision .call b{font:600 18px var(--sans)}
+  svg.cum{display:block;width:100%;height:auto;font-family:var(--sans);overflow:visible}
+  svg.cum .grid{stroke:var(--line);stroke-width:1}
+  svg.cum .base{stroke:var(--muted);stroke-width:1}
+  svg.cum .ax{fill:var(--muted);font-size:10px;font-variant-numeric:tabular-nums}
+  svg.cum .lab{fill:var(--ink);font-size:10.5px;font-weight:600}
+  svg.cum .tgt{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+  svg.cum .goalline{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3;opacity:.6}
+  svg.cum .act{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  svg.cum .proj{stroke-width:2;stroke-dasharray:1 5;stroke-linecap:round}
+  svg.cum .proj.ok,svg.cum .projdot.ok{stroke:var(--ok);fill:var(--ok)} svg.cum .proj.risk,svg.cum .projdot.risk{stroke:var(--rw);fill:var(--rw)} svg.cum .proj.off,svg.cum .projdot.off{stroke:var(--dr);fill:var(--dr)}
+  svg.cum .projdot{stroke:var(--card)!important;stroke-width:2}
+  svg.cum .hit circle:first-child{fill:transparent}
+  svg.cum .hit .dot{fill:var(--ink);opacity:0}
+  svg.cum .hit:hover .dot{opacity:1}
+  ul.key{list-style:none;margin:10px 0 0;padding:0;font:12.5px/1.7 var(--sans);color:var(--muted)}
+  ul.key li{display:flex;align-items:center;gap:8px}
+  ul.key i{width:18px;height:0;flex:none;border-top:2px solid var(--ink)}
+  ul.key i.k-tgt{border-top:1.5px dashed var(--muted)}
+  ul.key i.k-proj{border-top:2px dotted var(--ok)} ul.key i.k-proj.risk{border-color:var(--rw)} ul.key i.k-proj.off{border-color:var(--dr)}
+  table.guards td:first-child{white-space:normal}
+  table.guards{font-size:13px}

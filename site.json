@@ -1,4 +1,16 @@
 {
   "base_url": "https://joaopcoelho.github.io/100ar",
-  "analytics_snippet": ""
+  "analytics_snippet": "",
+  "experiment": {
+    "name": "Does it get read?",
+    "metric": "visits",
+    "start": "2026-11-30",
+    "deadline": "2026-12-28",
+    "target": 1000,
+    "stop_below": 400,
+    "at_risk_within": 0.15,
+    "max_cost_per_edition": 1.0,
+    "max_dropped_share": 0.1,
+    "sample_min_days": 14
+  }
 }
