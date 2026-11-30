@@ -9,69 +9,81 @@
   },
   "lead_photo": {
     "file": "img/post1.jpg",
-    "alt": "Photograph of the ruined arch and walls of Gudhem monastery seen from the south"
+    "alt": "Photograph of the ruined stone arch of Gudhem monastery from the south, with a bare tree"
   },
   "lead_page": 3,
   "posts": [
     {
       "id": "p3-2",
-      "headline": "🏛️ Gudhem nunnery rises again from metres of soil",
+      "headline": "🏚️ Gudhem convent rises again from metres of soil",
       "dateline": "Västergötland",
-      "text": "🏛️ After Varnhem, talk turns to Gudhem: the main building lies only 1–3 metres down and the church is well preserved. Funds are lacking, but a gradual excavation might be possible.",
+      "text": "🏚️ Excavation shows the monastery church is well preserved, while the main building lies 1–3 metres down. Hope is expressed for patron-funded digging like Varnhem's.",
       "photo": {
         "file": "img/post1.jpg",
-        "alt": "Photograph of the ruined arch and walls of Gudhem monastery seen from the south"
+        "alt": "Photograph of the ruined stone arch of Gudhem monastery from the south, with a bare tree"
+      },
+      "hindsight": {
+        "text": "Gudhem Abbey, a nunnery founded in the 12th century, was dissolved during the Reformation, leaving the ruins.",
+        "wiki": "https://en.wikipedia.org/wiki/Gudhem_Abbey"
       },
       "page": 3,
       "position": "top centre",
-      "hot": true
-    },
-    {
-      "id": "p3-5",
-      "headline": "🎨 French art on its way to Liljevalchs in March",
-      "dateline": "Stockholm",
-      "text": "🎨 The exhibition of young French art organised by Svenska Dagbladet opens on 3 March with about 500 paintings and 75 sculptures. Artists range from Picasso and Matisse to Braque and Léger.",
-      "photo": {
-        "file": "img/post2.jpg",
-        "alt": "Portrait of Amanuensis C. Gunne in a suit"
-      },
-      "page": 3,
-      "position": "top centre",
-      "hot": true
-    },
-    {
-      "id": "p3-7",
-      "headline": "🎓 Ernst Trygger elected university chancellor",
-      "dateline": "Stockholm",
-      "text": "🎓 Justice Trygger gets every vote in Stockholm and Uppsala, and 46 in Lund against 1 for Ekeberg and 3 blank. A quiet, quick election.",
-      "photo": {
-        "file": "img/post3.jpg",
-        "alt": "Portrait of Hr E. Trygger, elderly man with round glasses"
-      },
-      "page": 3,
-      "position": "top right",
       "hot": true
     },
     {
       "id": "p3-1",
       "headline": "🍽️ Hasselbacken to stay a restaurant",
       "dateline": "Stockholm",
-      "text": "🍽️ Director Bernhard Hansson renews his application for the serving rights, and Systembolaget's board approves on condition that a new company is formed. 439,000 kr is subscribed so far: \"Slutet gott, allt gott.\"",
+      "text": "🍽️ Systembolaget's board approves Director Bernhard Hansson's renewed application for serving rights. 439,000 kr in shares are subscribed for a company taking over from the bankruptcy estate: \"Slutet gott, allt gott.\"",
       "hindsight": {
-        "text": "Hasselbacken on Djurgården still operates as a restaurant today.",
-        "wiki": "https://en.wikipedia.org/wiki/Hasselbacken"
+        "text": "Hasselbacken's kitchen later gave its name to hasselback potatoes, first served there in 1953.",
+        "wiki": "https://en.wikipedia.org/wiki/Hasselback_potatoes"
       },
       "page": 3,
       "position": "left",
+      "hot": true
+    },
+    {
+      "id": "p3-7",
+      "headline": "🎓 Ernst Trygger elected university chancellor",
+      "dateline": "Uppsala",
+      "text": "🎓 Justice Trygger gets every vote in Stockholm and Uppsala and 46 in Lund. One goes to Ekeberg and three are blank.",
+      "photo": {
+        "file": "img/post3.jpg",
+        "alt": "Portrait of Hr E. Trygger, an elderly man with round glasses"
+      },
+      "hindsight": {
+        "text": "Trygger served as Minister for Foreign Affairs in Lindman's cabinet from 1928 to 1930.",
+        "wiki": "https://en.wikipedia.org/wiki/Ernst_Trygger"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "🎨 French Cubism coming to Liljevalchs in March",
+      "dateline": "Stockholm",
+      "text": "🎨 Svenska Dagbladet's exhibition of young French art opens on 3 March with 75 artists and 500 works. Picasso, Braque, Matisse and Léger are among them, and Sveabolaget ships the works free.",
+      "photo": {
+        "file": "img/post4.jpg",
+        "alt": "Portrait of Amanuensis C. Gunne, a young man in suit and tie"
+      },
+      "hindsight": {
+        "text": "Liljevalchs, which opened in 1916, is still a Stockholm art gallery today.",
+        "wiki": "https://en.wikipedia.org/wiki/Liljevalchs"
+      },
+      "page": 3,
+      "position": "top centre",
       "hot": false
     },
     {
       "id": "p4-1",
-      "headline": "💸 Editorial: \"Danaidernas såll\" on seasonal unemployment",
+      "headline": "🕳️ Editorial: unemployment and the \"sieve of the Danaids\"",
       "dateline": "Editorial",
-      "text": "💸 The Social Democrats are suddenly noisy about unemployment, probably on a signal from their leadership, though it is hardly worse than in earlier years. The paper blames the political climate after the fall of the Sandler government and warns against measures that would only worsen it.",
+      "text": "🕳️ Seasonal joblessness returns every winter, and the Social Democrats' sudden activity looks like a party manoeuvre now that a bourgeois government sits. Prevention matters most, and strike and blockade power add to the problem.",
       "hindsight": {
-        "text": "The Social Democrats were back in government in 1932, with Per Albin Hansson as prime minister.",
+        "text": "Per Albin Hansson became prime minister in 1932, leading Social Democratic governments through the following years.",
         "wiki": "https://en.wikipedia.org/wiki/Per_Albin_Hansson"
       },
       "page": 4,
@@ -84,190 +96,249 @@
     "items": [
       {
         "lead": "Seven-year embezzlement.",
-        "text": "Gunnarsnäs municipal chairman Gustaf Olsson, 60, admits inflating tax bills; the total over seven years is 700 kr, and he is ill in bed.",
+        "text": "In Gunnarsnäs, a municipal chairman admits writing tax bills too high for years, 700 kr in total.",
         "page": 8
       },
       {
-        "lead": "Bridegroom's prize.",
-        "text": "A fund in Norberg offers 20 kr to the groom who meets its conditions; only one application has come in this year.",
-        "page": 10
+        "lead": "Gasless house waits.",
+        "text": "Contractors still haven't decided on restoring gas to Södermannagatan 48, citing economic risk and possible labour complications.",
+        "page": 8
       },
       {
-        "lead": "Four evangelists.",
-        "text": "Asked about a usurped title, the Bollebygd pastorate replies that it knows only Matthew, Mark, Luke and John.",
-        "page": 10
+        "lead": "Chiropractor reported.",
+        "text": "In Halmstad, a chiropractor is reported for treating spinal tuberculosis with massage, leaving a railway worker paralysed in both legs.",
+        "page": 8
       },
       {
-        "lead": "Short trousers decreed.",
-        "text": "Paris decrees short men's trousers and light silk stockings for women; the Marginalen editor declines to comment.",
-        "page": 10
+        "lead": "Bromsten man questioned.",
+        "text": "The first arrest in the would-be assassin affair: a probably mentally ill man who claimed the attempt is taken in.",
+        "page": 3
       }
     ]
   },
   "tomorrow": "",
   "meta": {
     "source": "generated",
-    "generated_at": "2026-11-30T16:26:01+01:00",
+    "generated_at": "2026-11-30T19:08:58+01:00",
     "model": "claude-sonnet-5-5",
     "tiles": "2x3",
     "pages_read": [
       3,
       4,
+      22,
       8,
       12,
-      22,
-      10
+      2
     ],
     "tokens": {
-      "input": 180179,
-      "output": 23490,
+      "input": 187550,
+      "output": 21905,
       "by_step": [
         {
           "step": "1-map",
           "model": "claude-sonnet-5-5",
           "input_tokens": 18795,
-          "output_tokens": 847
+          "output_tokens": 920
         },
         {
           "step": "2-read-p03",
           "model": "claude-sonnet-5-5",
           "input_tokens": 20655,
-          "output_tokens": 2793
+          "output_tokens": 2443
         },
         {
           "step": "2-read-p04",
           "model": "claude-sonnet-5-5",
           "input_tokens": 20307,
-          "output_tokens": 3129
-        },
-        {
-          "step": "2-read-p08",
-          "model": "claude-sonnet-5-5",
-          "input_tokens": 20653,
-          "output_tokens": 2715
-        },
-        {
-          "step": "2-read-p12",
-          "model": "claude-sonnet-5-5",
-          "input_tokens": 20653,
-          "output_tokens": 2669
+          "output_tokens": 3065
         },
         {
           "step": "2-read-p22",
           "model": "claude-sonnet-5-5",
           "input_tokens": 20653,
-          "output_tokens": 2983
+          "output_tokens": 3022
         },
         {
-          "step": "2-read-p10",
+          "step": "2-read-p08",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 20654,
-          "output_tokens": 3877
+          "input_tokens": 20653,
+          "output_tokens": 3137
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2311
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1993
         },
         {
           "step": "3-compose-1",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 24007,
-          "output_tokens": 3547
+          "input_tokens": 21705,
+          "output_tokens": 3308
         },
         {
           "step": "4-guard-p3-2",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 1970,
-          "output_tokens": 109
+          "input_tokens": 2368,
+          "output_tokens": 672
         },
         {
-          "step": "4-guard-p3-5",
+          "step": "5-photo-post1",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 1657,
-          "output_tokens": 75
-        },
-        {
-          "step": "4-guard-p3-7",
-          "model": "claude-sonnet-5-5",
-          "input_tokens": 1748,
-          "output_tokens": 91
+          "input_tokens": 2549,
+          "output_tokens": 147
         },
         {
           "step": "4-guard-p3-1",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 1611,
-          "output_tokens": 168
+          "input_tokens": 1391,
+          "output_tokens": 137
+        },
+        {
+          "step": "4-guard-p3-7",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2125,
+          "output_tokens": 192
+        },
+        {
+          "step": "5-photo-post3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2670,
+          "output_tokens": 119
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2053,
+          "output_tokens": 159
+        },
+        {
+          "step": "5-photo-post4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3102,
+          "output_tokens": 126
         },
         {
           "step": "4-guard-p4-1",
           "model": "claude-sonnet-5-5",
-          "input_tokens": 6816,
-          "output_tokens": 487
+          "input_tokens": 7218,
+          "output_tokens": 154
         }
       ]
     },
     "guard": [
       {
         "story_id": "p3-2",
-        "claim": "Ruins of Gudhem Abbey, a Cistercian nunnery, can still be visited near Falköping today.",
+        "claim": "Gudhem Abbey, a nunnery founded in the 12th century, was dissolved during the Reformation, leaving the ruins.",
         "wiki": "https://en.wikipedia.org/wiki/Gudhem_Abbey",
-        "kept": false,
-        "supported": false,
-        "quote": "",
-        "reason": "The article says Gudhem Abbey is a ruin outside Falköping and that it was initially Benedictine and later Cistercian. It says the ruins were excavated in 1928–1969. It never says the ruins can be visited today, so the visitability part of the claim is unsupported.",
-        "quote_found": false
-      },
-      {
-        "story_id": "p3-5",
-        "claim": "Liljevalchs konsthall still runs a big annual Spring Salon in its Djurgården halls.",
-        "wiki": "https://en.wikipedia.org/wiki/Liljevalchs",
-        "kept": false,
-        "supported": false,
-        "quote": "",
-        "reason": "The article describes the building's design, history, extension, and restaurant, but never mentions a Spring Salon or any annual exhibition held there, so the claim is not stated in the text.",
-        "quote_found": false
-      },
-      {
-        "story_id": "p3-7",
-        "claim": "Ernst Trygger died in 1943, aged 86.",
-        "wiki": "https://en.wikipedia.org/wiki/Ernst_Trygger",
-        "kept": false,
-        "supported": false,
-        "quote": "",
-        "reason": "The article confirms he died in 1943 but says he was 85 at death, not 86. This is consistent with his dates (born 27 October 1857, died 23 September 1943), so the claim's age of 86 contradicts the text.",
-        "quote_found": false
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "During the Swedish Reformation in 1527, the abbey was confiscated by the crown in accordance with the Reduction of Gustav I of Sweden, in the following year it was granted to the nobleman Nils Olofsson.",
+        "reason": "The article says the abbey was founded in 1152 (12th century), was confiscated during the Swedish Reformation in 1527, burned in 1529 and was never rebuilt, leaving ruins.",
+        "text": "Gudhem Abbey, a nunnery founded in the 12th century, was dissolved during the Reformation, leaving the ruins."
       },
       {
         "story_id": "p3-1",
-        "claim": "Hasselbacken on Djurgården still operates as a restaurant today.",
-        "wiki": "https://en.wikipedia.org/wiki/Hasselbacken",
+        "claim": "Hasselbacken's kitchen later gave its name to hasselback potatoes, first served there in 1953.",
+        "wiki": "https://en.wikipedia.org/wiki/Hasselback_potatoes",
         "kept": true,
+        "rewritten": false,
         "supported": true,
-        "quote": "Hasselbacken is a restaurant in Cirkus, Djurgården in Stockholm, Sweden with a connection to a hotel at Hazeliusbacken 20 in Södra Djurgården with a history dating back to 1748.",
-        "reason": "The article opens in the present tense, describing Hasselbacken as a restaurant on Djurgården, and says it has been part of Pophouse Entertainment since 2019. This indicates it is still operating as a restaurant.",
-        "quote_found": true
+        "quote": "In 1953, student chef Leif Elison served the dish, and it was very popular.",
+        "reason": "The article says the dish is named after the restaurant Hasselbacken and that in 1953 student chef Leif Elison served it. It also notes the 1929 cookbook recipe leaves open who served it first, but it does state the 1953 serving, which matches the claim.",
+        "text": "Hasselbacken's kitchen later gave its name to hasselback potatoes, first served there in 1953."
+      },
+      {
+        "story_id": "p3-7",
+        "claim": "Trygger remained chancellor of the Swedish universities until his death in 1943.",
+        "wiki": "https://en.wikipedia.org/wiki/Ernst_Trygger",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "After having served as Minister for Foreign Affairs in the cabinet of Lindman 1928–30, Trygger cut down on his political involvement and concentrated on his academic commissions.",
+        "reason": "The article never mentions Trygger being chancellor of the universities, nor that he held that post until his death. It says only that he died in 1943 and concentrated on academic commissions after 1930.",
+        "text": "Trygger served as Minister for Foreign Affairs in Lindman's cabinet from 1928 to 1930."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Liljevalchs, which opened in 1916, is still a Stockholm art gallery today.",
+        "wiki": "https://en.wikipedia.org/wiki/Liljevalchs",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Designed by architect Carl Bergsten (1879–1935) and inaugurated in March 1916, it is today owned by the City of Stockholm.",
+        "reason": "The article says Liljevalchs konsthall was inaugurated in March 1916, that it is an art venue in Stockholm, and that it is today owned by the City of Stockholm. It also mentions an extension opened in 2021, so it still operates as an art gallery.",
+        "text": "Liljevalchs, which opened in 1916, is still a Stockholm art gallery today."
       },
       {
         "story_id": "p4-1",
-        "claim": "The Social Democrats were back in government in 1932, with Per Albin Hansson as prime minister.",
+        "claim": "Per Albin Hansson became prime minister in 1932, leading Social Democratic governments through the following years.",
         "wiki": "https://en.wikipedia.org/wiki/Per_Albin_Hansson",
         "kept": true,
+        "rewritten": false,
         "supported": true,
         "quote": "Per Albin Hansson (28 October 1885 – 6 October 1946) was a Swedish statesman who served twice as Prime Minister of Sweden from 1932 until his death in 1946.",
-        "reason": "The article says Hansson, the Social Democratic leader, became prime minister in 1932. It also says the party lost power in 1926, so 1932 was a return to government.",
-        "quote_found": true
+        "reason": "The article states Hansson served as Prime Minister from 1932 until 1946 and describes his Social Democratic governments and cabinets over those years, including the 1932 election aftermath where he gained power.",
+        "text": "Per Albin Hansson became prime minister in 1932, leading Social Democratic governments through the following years."
       }
     ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.3,
+        "y": 19.5,
+        "w": 60.6,
+        "h": 62.5,
+        "reason": "The photograph of the Gudhem ruin with its stone arch and bare tree sits under the headline, and the caption 'Gudhems kloster, ruinernas huvudparti från söder' below it ties it to the story. The box covers the photo frame only, excluding the caption and the next picture below."
+      },
+      {
+        "slug": "post3",
+        "story_id": "p3-7",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 22.7,
+        "y": 18.5,
+        "w": 52.7,
+        "h": 61.0,
+        "reason": "Halftone portrait of Hr E. Trygger, an elderly man with round glasses, captioned below. The box runs from the top of his head to the black rule under the photo, and excludes the caption and the headline."
+      },
+      {
+        "slug": "post4",
+        "story_id": "p3-5",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.0,
+        "y": 17.5,
+        "w": 43.5,
+        "h": 65.0,
+        "reason": "Halftone portrait of a young man in suit and tie, captioned 'Amanuensen C. Gunne', placed above the headline 'Fransk nykubism'. The box excludes the caption below and the neighbouring columns."
+      }
+    ],
+    "skipped": [],
     "notes": [
       "issue dark-26625 nr 326, 22 pages, viewer id r936qp733s14n0z",
-      "map: read pages [3, 4, 8, 12, 22, 10]",
-      "read p3: 15 items, 5 with photo",
-      "read p4: 20 items, 2 with photo",
-      "read p8: 15 items, 4 with photo",
-      "read p12: 18 items, 1 with photo",
-      "read p22: 19 items, 2 with photo",
-      "read p10: 24 items, 5 with photo",
-      "post 1: 🏛️ Gudhem nunnery rises again from metres of soil | hindsight DROPPED (The article says Gudhem Abbey is a ruin outside Falköping and that it was initially Benedictine and later Cistercian. It says the ruins were excavated in 1928–1969. It never says the ruins can be visited today, so the visitability part of the claim is unsupported.)",
-      "post 2: 🎨 French art on its way to Liljevalchs in March | hindsight DROPPED (The article describes the building's design, history, extension, and restaurant, but never mentions a Spring Salon or any annual exhibition held there, so the claim is not stated in the text.)",
-      "post 3: 🎓 Ernst Trygger elected university chancellor | hindsight DROPPED (The article confirms he died in 1943 but says he was 85 at death, not 86. This is consistent with his dates (born 27 October 1857, died 23 September 1943), so the claim's age of 86 contradicts the text.)",
-      "post 4: 🍽️ Hasselbacken to stay a restaurant | hindsight kept",
-      "post 5: 💸 Editorial: \"Danaidernas såll\" on seasonal unemployment | hindsight kept"
+      "map: read pages [3, 4, 22, 8, 12, 2]",
+      "read p3: 13 items, 5 with photo",
+      "read p4: 21 items, 1 with photo",
+      "read p22: 20 items, 2 with photo",
+      "read p8: 18 items, 4 with photo",
+      "read p12: 15 items, 1 with photo",
+      "read p2: 12 items, 2 with photo",
+      "post 1: 🏚️ Gudhem convent rises again from metres of soil | photo yes | hindsight kept",
+      "post 2: 🍽️ Hasselbacken to stay a restaurant | photo no | hindsight kept",
+      "post 3: 🎓 Ernst Trygger elected university chancellor | photo yes | hindsight rewritten from article",
+      "post 4: 🎨 French Cubism coming to Liljevalchs in March | photo yes | hindsight kept",
+      "post 5: 🕳️ Editorial: unemployment and the \"sieve of the Danaids\" | photo no | hindsight kept"
     ]
   }
 }
