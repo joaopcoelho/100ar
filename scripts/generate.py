@@ -167,6 +167,7 @@ class Run:
         self.claude = Claude(model, log=self._log)
         self.notes: list[str] = []
         self.photo_checks: list[dict] = []
+        self.skipped: list[dict] = []
 
     def _log(self, step: str, req: dict, resp: dict):
         safe = re.sub(r"[^\w.-]", "_", step)
@@ -333,14 +334,16 @@ def step_photos(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | Non
     return {"file": f"img/{slug}.jpg", "alt": ph.get("description") or story["headline_sv"]}
 
 
-def safe_photo(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | None:
-    """Photos are optional: any failure leaves the post without one and is logged."""
+def optional(run: Run, what: str, fn, *args, default=None):
+    """Run an enrichment step (photo, hindsight, one page). Any failure, including API errors or the
+    token budget, leaves that piece out and is logged. Only essential steps may stop the run."""
     try:
-        return step_photos(run, issue, story, slug)
-    except (RuntimeError, OSError, ValueError) as e:
-        run.note(f"photo {slug}: failed, left out ({e})")
-        run.photo_checks.append({"slug": slug, "story_id": story["id"], "error": str(e)[:300]})
-        return None
+        return fn(*args)
+    except Exception as e:  # noqa: BLE001 — deliberately broad: enrichment must never fail the edition
+        msg = f"{type(e).__name__}: {e}"[:300]
+        run.note(f"{what}: left out ({msg})")
+        run.skipped.append({"what": what, "error": msg})
+        return default
 
 
 def step_guard(run: Run, post: dict, story: dict) -> dict:
@@ -391,7 +394,9 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
 
     m = step_map(run, issue)
     kinds = {p["n"]: p["kind"] for p in m["pages"]}
-    stories = [s for n in m["read"] for s in step_read(run, issue, n, kinds.get(n, "?"))]
+    stories = [s for n in m["read"] for s in optional(run, f"read page {n}", step_read, run, issue, n, kinds.get(n, "?"), default=[])]
+    if not stories:
+        raise RuntimeError("no page could be read")
     (run.work / "stories.json").write_text(json.dumps(stories, ensure_ascii=False, indent=1))
 
     comp = step_compose(run, stories, kinds)
@@ -406,14 +411,15 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
     posts, guard = [], []
     for i, p in enumerate(comp["posts"]):
         s = by_id[p["story_id"]]
-        g = step_guard(run, p, s)
+        g = optional(run, f"hindsight post{i + 1}", step_guard, run, p, s,
+                     default={"story_id": p["story_id"], "kept": False, "rewritten": False, "reason": "check failed"})
         guard.append(g)
         post = {
             "id": re.sub(r"[^a-z0-9]+", "-", p["story_id"].lower()),
             "headline": p["headline"].strip(),
             "dateline": "Editorial" if i == 4 else p["dateline"].strip(),
             "text": p["text"].strip(),
-            "photo": safe_photo(run, issue, s, f"post{i + 1}"),
+            "photo": optional(run, f"photo post{i + 1}", step_photos, run, issue, s, f"post{i + 1}"),
             "hindsight": {"text": g["text"], "wiki": p["hindsight"]["wiki"]} if g["kept"] else None,
             "page": s["page"],
             "position": "editorial" if i == 4 else s.get("position", ""),
@@ -439,7 +445,7 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
             "generated_at": dt.datetime.now(ZoneInfo("Europe/Stockholm")).isoformat(timespec="seconds"),
             "model": model, "tiles": tiles, "pages_read": m["read"],
             "tokens": {"input": run.claude.input_tokens, "output": run.claude.output_tokens, "by_step": run.claude.usage},
-            "guard": guard, "photo_checks": run.photo_checks, "notes": run.notes,
+            "guard": guard, "photo_checks": run.photo_checks, "skipped": run.skipped, "notes": run.notes,
         },
     }
     edition = {k: v for k, v in edition.items() if v is not None}

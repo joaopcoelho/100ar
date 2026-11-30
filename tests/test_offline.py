@@ -33,6 +33,7 @@ def jpeg(w=400, h=300):
 
 
 calls = []
+FAIL = {"photo": False, "guard": False, "page5": False}
 
 
 def fake_get(url, accept=None, tries=3, timeout=60):
@@ -50,7 +51,8 @@ def fake_get(url, accept=None, tries=3, timeout=60):
     if url.endswith("/info.json"):
         return "application/json", b'{"width": 5360, "height": 7495}'
     if "/iiif/3/" in url:
-        assert "Referer" or True
+        if FAIL["photo"] and "pct:" in url and "!1600" not in url and "!1400" not in url and "!" not in url.rsplit("/", 3)[-3]:
+            raise RuntimeError(f"HTTP 400 for {url}")  # final photo crop rejected by KB
         return "image/jpeg", jpeg()
     if "wikipedia.org/w/api.php" in url:
         if "Astrid" in url:
@@ -86,6 +88,8 @@ def fake_call(self, step, system, content, tool, max_tokens=8000, model=None):
         ]}
     if step.startswith("2-read-p04"):
         return {"stories": [story("Den 2 jan.", "editorial", 5, "top", editorial=True), story("Läkerol", "ad", 2, "bottom")]}
+    if step.startswith("2-read-p05") and FAIL["page5"]:
+        raise RuntimeError("API 529: overloaded")
     if step.startswith("2-read-p05"):
         return {"stories": [story("Slagsmål", "local", 2, "top"), story("Bröllop", "society", 2, "bottom")]}
     if step.startswith("3-compose"):
@@ -116,6 +120,8 @@ def fake_call(self, step, system, content, tool, max_tokens=8000, model=None):
         if "Hastighet" in content[0]["text"]:  # picture belongs to another story → rejected
             return {"is_photo": True, "matches_story": False, "x": 0, "y": 0, "w": 50, "h": 50, "reason": "other person"}
         return {"is_photo": True, "matches_story": True, "x": 20, "y": 15, "w": 60, "h": 70, "reason": "portrait"}
+    if step.startswith("4-guard") and FAIL["guard"]:
+        raise RuntimeError("API 500: internal error")
     if step.startswith("4-guard"):
         claim = content[0]["text"].split("Claim: ", 1)[1].split("\n")[0]
         assert "Newspaper date: 1999-01-02" in content[0]["text"]
@@ -177,6 +183,16 @@ def main():
         html = (ROOT / "_site" / DATE / "index.html").read_text()
         assert "👑 Astrid" in html and f"tidningar.kb.se/{TID}/part/1/page/3" in html and "javascript:" not in html
         print("OK: offline pipeline + render")
+
+        # enrichment failures must not fail the edition
+        shutil.rmtree(out, ignore_errors=True)
+        compose_attempts.clear()
+        FAIL.update(photo=True, guard=True, page5=False)
+        e = json.loads(generate.generate(DATE, "fake-model", force=True).read_text())
+        assert not any("photo" in p for p in e["posts"]) and "lead_photo" not in e
+        assert not any("hindsight" in p for p in e["posts"])
+        assert len(e["meta"]["skipped"]) == 6, e["meta"]["skipped"]  # 1 photo + 5 hindsight
+        print("OK: photo + hindsight failures → edition without them")
     finally:
         shutil.rmtree(out, ignore_errors=True)
         shutil.rmtree(work, ignore_errors=True)
