@@ -10,6 +10,7 @@ _site/
 """
 import datetime as dt
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -19,6 +20,8 @@ from jinja2 import ChainableUndefined, Environment, FileSystemLoader
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 YEARS = 100
+# Hindsight links will come from model output: only plain Wikipedia article URLs get through.
+WIKI = re.compile(r"https://[a-z]{2,3}(-[a-z]+)?\.wikipedia\.org/wiki/[^\s\"'<>]+")
 
 
 def fmt_long(d: dt.date) -> str:
@@ -57,12 +60,19 @@ class Edition(dict):
 
     def validate(self):
         posts = self["posts"]
-        assert len(posts) == 5, f"{self['date']}: expected 5 posts, got {len(posts)}"
-        assert posts[-1].get("dateline") == "Editorial", f"{self['date']}: #5 must be the lead editorial"
+        if len(posts) != 5:
+            raise ValueError(f"{self['date']}: expected 5 posts, got {len(posts)}")
+        if posts[-1].get("dateline") != "Editorial":
+            raise ValueError(f"{self['date']}: #5 must be the lead editorial")
         files = [self["lead_photo"]["file"]] if self.get("lead_photo") else []
         files += [p["photo"]["file"] for p in posts if p.get("photo")]
         for f in files:
-            assert (self.dir / f).exists(), f"{self['date']}: missing {f}"
+            if not (self.dir / f).exists():
+                raise ValueError(f"{self['date']}: missing {f}")
+        for p in posts:
+            url = (p.get("hindsight") or {}).get("wiki")
+            if url and not WIKI.fullmatch(url):
+                raise ValueError(f"{self['date']}/{p.get('id')}: wiki link must be https://<lang>.wikipedia.org/wiki/..., got {url!r}")
 
 
 def wrap(obj):
