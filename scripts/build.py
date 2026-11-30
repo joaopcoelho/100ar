@@ -95,6 +95,8 @@ def main():
     editions = []
     for p in sorted((ROOT / "editions").glob("*/edition.json")):
         e = Edition(p)
+        if e.get("hidden"):  # set "hidden": true in edition.json to leave a day out of the site
+            continue
         for k, v in list(e.items()):
             e[k] = wrap(v)
         editions.append(e)
