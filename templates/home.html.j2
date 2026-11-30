@@ -30,7 +30,7 @@
       <span class="eyebrow">The feed</span>
       <b>{{ latest.date_long }}</b>
       <span class="sub">{{ latest.posts[0].headline }}</span>
-      <span class="arrow">Read today's edition →</span>
+      
     </div>
   </a>
 
@@ -38,14 +38,13 @@
     <div>
       <span class="eyebrow">Back office</span>
       <b>{{ s.ex.name }} <span class="dot {{ s.status }}">● {{ s.status_label }}</span></b>
-      <span class="sub">Target {{ "{:,}".format(s.ex.target) }} visits by {{ s.deadline.day }} {{ s.deadline.strftime("%b") }}. Cost per edition ${{ "%.2f"|format(s.cost_avg) }}. Visits are sample data for now.</span>
-      <span class="arrow">See how it's doing →</span>
+      <span class="sub">{{ "{:,}".format(s.ex.target) }} visits by {{ s.deadline.day }} {{ s.deadline.strftime("%b") }} (sample) · ${{ "%.2f"|format(s.cost_avg) }}/edition</span>
+      
     </div>
   </a>
 
   <footer>
-    A personal experiment, not made by or affiliated with Svenska Dagbladet.
-    <br><a href="archive/">All days</a> · <a href="about/">How this is made</a>
+    <a href="archive/">All days</a> · <a href="about/">How this is made</a> · Not affiliated with SvD
   </footer>
 </main>
 {{ site.analytics_snippet | safe }}
