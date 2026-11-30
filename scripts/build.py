@@ -121,21 +121,22 @@ def main():
             shutil.copytree(e.dir / "img", d / "img")
         ctx = dict(e=e, prev=prev, next=nxt, site=site)
         (d / "index.html").write_text(tpl.render(root="../", base="", **ctx))
-        if nxt is None:  # latest edition is also /feed/
-            (OUT / "feed").mkdir()
-            (OUT / "feed" / "index.html").write_text(tpl.render(root="../", base=f"../{e['date']}/", **ctx))
+        if nxt is None:  # latest edition is also the home page
+            (OUT / "index.html").write_text(tpl.render(root="", base=f"{e['date']}/", **ctx))
 
     for name in ("archive", "about"):
         (OUT / name).mkdir()
         html = env.get_template(f"{name}.html.j2").render(editions=list(reversed(editions)), site=site)
         (OUT / name / "index.html").write_text(html)
 
-    (OUT / "stats").mkdir()
+    (OUT / "backoffice").mkdir()
     st = stats.build(editions, dt.date.today(), site)
-    (OUT / "stats" / "index.html").write_text(env.get_template("stats.html.j2").render(s=st, site=site))
-
-    # Home: what the project is, with links to the feed and the back office.
-    (OUT / "index.html").write_text(env.get_template("home.html.j2").render(latest=editions[-1], s=st, site=site))
+    (OUT / "backoffice" / "index.html").write_text(env.get_template("backoffice.html.j2").render(s=st, site=site))
+    # /stats/ was the back office's first address; keep old links working.
+    (OUT / "stats").mkdir()
+    (OUT / "stats" / "index.html").write_text(
+        '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../backoffice/">'
+        '<link rel="canonical" href="../backoffice/"><a href="../backoffice/">Back office</a>\n')
 
     print(f"built {len(editions)} edition(s) → {OUT}")
 

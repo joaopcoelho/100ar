@@ -4,7 +4,7 @@ What Svenska Dagbladet printed exactly 100 years ago today, as today's feed.
 
 - `editions/<1926-date>/edition.json` + `img/`: one edition, the source of truth
 - `templates/`: HTML (Jinja) + CSS
-- `scripts/build.py`: renders all editions → `_site/` (home = project note, `/feed/` = latest edition, `/<date>/`, `/archive/`, `/about/`, `/stats/` back office)
+- `scripts/build.py`: renders all editions → `_site/` (home = latest edition, `/<date>/`, `/archive/`, `/about/`, `/backoffice/`)
 - `scripts/generate.py`: KB issue → Claude (map, read, compose) → photo crops → hindsight guard → `edition.json`
 - `prompts/rules.md`: the editorial rules the compose step follows
 - `tests/test_offline.py`: whole pipeline with KB/Wikipedia/Claude faked

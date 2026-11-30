@@ -122,7 +122,7 @@
   <footer>
     Projection: visits so far + the last 7 days' daily average × days left. Status: on track if the projection reaches the target, at risk if it's within {{ "%.0f"|format(ex.at_risk_within * 100) }}% of it, off track below that.
     <br>Cost is tokens logged per run × list price ({% for m, p in s.prices.items() %}{{ m }}: ${{ "%.0f"|format(p[0]) }} in / ${{ "%.0f"|format(p[1]) }} out per million tokens{% endfor %}). Hosting and the daily GitHub Actions runs are free for a public repo, so model calls are the whole running cost.
-    <br><a href="../feed/">Today's feed</a> · <a href="../about/">How this is made</a>
+    <br><a href="../">Today's edition</a> · <a href="../about/">How this is made</a>
   </footer>
 </main>
 </body>

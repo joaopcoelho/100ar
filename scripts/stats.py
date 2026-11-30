@@ -1,4 +1,4 @@
-"""Numbers for the /stats/ back-office page.
+"""Numbers for the /backoffice/ page.
 
 Real: cost, tokens, hindsight-guard and photo-check results, read from each
 edition's meta (written by generate.py).
