@@ -22,6 +22,8 @@ from zoneinfo import ZoneInfo
 
 UA = "100ar-sedan-probe/0.1 (personal side project; contact via github)"
 LOG = Path(__file__).resolve().parent.parent / "probe-log.csv"
+RAW = Path(__file__).resolve().parent.parent / "probe-raw"
+KNOWN = ("1926-11-07", "dark-26475")  # open issue, found by hand on 7 Nov
 SEARCH = "https://tidningar.kb.se/search?q=%22svenska%20dagbladet%22&from={d}&to={d}"
 
 
@@ -37,18 +39,23 @@ def get(url, accept=None, n=200_000):
         return 0, type(e).__name__, str(e).encode(), round(time.time() - t, 2)
 
 
-def probe_day(day: dt.date) -> dict:
+def probe_day(day: dt.date, dark_override: str = "") -> dict:
     row = {"target": day.isoformat()}
-    st, ct, body, secs = get(SEARCH.format(d=day))
+    st, ct, body, secs = get(SEARCH.format(d=day), n=3_000_000)
     text = body.decode("utf-8", "replace")
+    RAW.mkdir(exist_ok=True)
+    (RAW / f"search-{day}.html").write_text(text)
+    row["search_bytes"] = len(body)
+    row["search_has_nuxt"] = int("__NUXT__" in text)
     row.update(search_status=st, search_secs=secs, search_botwall=int("BotStopper" in text or "anubis" in text.lower()))
     darks = sorted(set(re.findall(r"dark-\d+", text)))
     row["dark_ids"] = " ".join(darks)
-    if not darks:
+    if not darks and not dark_override:
         return row
 
-    dark = darks[0]
+    dark = dark_override or darks[0]
     st, ct, body, secs = get(f"https://data.kb.se/{dark}.jsonld", accept="application/ld+json")
+    (RAW / f"package-{dark}.jsonld").write_bytes(body)
     row.update(package_status=st, package_secs=secs)
     jp2 = sorted(set(re.findall(r"[\w-]+_0001\.jp2", body.decode("utf-8", "replace"))))
     alto = re.findall(r"[\w-]+_0001_alto\.xml", body.decode("utf-8", "replace"))
@@ -76,9 +83,12 @@ def main():
     base = {"run_at_stockholm": now.isoformat(timespec="seconds")}
     st, ct, _, secs = get("https://data-thelma.kb.se/search?q=svenska&limit=1", accept="application/json")
     base.update(thelma_status=st, thelma_type=ct.split(";")[0])
+    if st == 0:
+        print("thelma error:", _.decode(errors="replace")[:300])
 
     rows = [{**base, **probe_day(d)} for d in days]
-    fields = ["run_at_stockholm", "target", "search_status", "search_secs", "search_botwall", "dark_ids",
+    rows.append({**base, **probe_day(dt.date.fromisoformat(KNOWN[0]), KNOWN[1])})
+    fields = ["run_at_stockholm", "target", "search_status", "search_secs", "search_bytes", "search_has_nuxt", "search_botwall", "dark_ids",
               "package_status", "package_secs", "page1", "iiif_status", "iiif_type", "iiif_bytes",
               "unlocked", "alto_status", "thelma_status", "thelma_type"]
     new = not LOG.exists()
