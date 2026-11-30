@@ -3,7 +3,7 @@
 A daily feed of what Svenska Dagbladet printed exactly 100 years ago today, presented as posts from today, under one handle: Svenska Dagbladet · @svd_1926 · 100y. The goal is to show what people noticed and talked about at the time and, with hindsight, what it turned into. It is meant to be light enough to share with colleagues and friends.
 
 ## Edition structure
-1. Headlines (pinned): five numbered headlines of about one line each, each starting with one emoji.
+1. Headlines (pinned): five numbered headlines of about one line each. No emoji.
    - #1 is always the story with the day's main picture (the largest real photo on the news pages).
    - #5 is always the lead editorial.
    - #2–#4 are the most prominent remaining news stories (placement on the news front, headline size).
@@ -11,7 +11,7 @@ A daily feed of what Svenska Dagbladet printed exactly 100 years ago today, pres
 3. "In other news": 3–4 one-line items with a bold lead-in (2–4 words ending in a full stop). Pick things that show everyday life and the watercooler talk of the day: crime and local incidents, society weddings, odd ads, customs and attitudes that would seem strange now. Racism is one possible kind, not a quota. No hindsight.
 
 ## Voice
-- Write as the news, today: modern post register, emoji lead, present tense.
+- Write as the news, today: modern post register, present tense. No emoji anywhere.
 - No commentary or value judgements. Never write things like "jarring now", "SvD had a point", "can't resist". Report what was printed and let readers judge.
 - Report the content, not the medium. Write "Clergy endorse Läkerol", not "an ad quotes clergy…". Write "Maasai fables: a farmer retells…", not "the supplement runs…".
 - Keep it light. If there are two things to say, say one. Hindsight is one fact.

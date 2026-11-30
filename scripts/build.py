@@ -81,8 +81,18 @@ class Edition(dict):
                 raise ValueError(f"{self['date']}/{p.get('id')}: wiki link must be https://<lang>.wikipedia.org/wiki/..., got {url!r}")
 
 
+# The design uses no emoji; older editions were written with an emoji lead.
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\U0001F1E6-\U0001F1FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]+")
+
+
+def no_emoji(s: str) -> str:
+    return re.sub(r"\s{2,}", " ", EMOJI.sub("", s)).strip()
+
+
 def wrap(obj):
-    """Make nested dicts attribute-accessible for Jinja."""
+    """Make nested dicts attribute-accessible for Jinja, and drop emoji from text."""
+    if isinstance(obj, str):
+        return no_emoji(obj)
     if isinstance(obj, dict) and not isinstance(obj, Edition):
         return type("D", (dict,), {"__getattr__": lambda s, k: s.get(k)})({k: wrap(v) for k, v in obj.items()})
     if isinstance(obj, list):

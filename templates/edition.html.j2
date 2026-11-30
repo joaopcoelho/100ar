@@ -14,13 +14,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ site.base_url }}/{{ e.date }}/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gelasio:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gelasio:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}style.css">
 </head>
 <body>
 <header class="top"><div class="in">
-  <a class="logo" href="{{ root }}">100 år <i>sedan</i></a>
-  <div class="dates"><b>{{ e.date_long }}</b><br>seen from {{ e.today_long }}</div>
+  <a class="logo" href="{{ root }}">100 år sedan</a>
+  <div class="dates"><b>{{ e.date_long }}</b><span>seen from {{ e.today_long }}</span></div>
 </div></header>
 
 <main>
@@ -30,44 +30,61 @@
     {% if next %}<a href="{{ root }}{{ next.date }}/">{{ next.date_short }} →</a>{% else %}<span></span>{% endif %}
   </nav>
 
+  {% macro byline(place="") -%}
+  <div class="ph"><span class="who">{{ e.paper.name }}</span> <span class="handle">@svd_1926 · 100y</span></div>
+  {%- if place %}<div class="place">{{ place }}</div>{% endif %}
+  {%- endmacro %}
+
   <article class="post lead" id="top">
-    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y</span></div><div class="pin">📌 Today's headlines</div></div>
-    <div class="txt">
-      <p><b>🗞️ {{ e.date_long }}</b></p>
-      <ol class="heads">
-        {% for p in e.posts %}<li><a href="#{{ p.id }}">{{ p.headline }}</a></li>
-        {% endfor %}
-      </ol>
+    <div class="pinned">Pinned · Today's headlines</div>
+    <div class="row">
+      <div class="av">SvD</div>
+      <div class="body">
+        {{ byline() }}
+        <p class="dateline">{{ e.date_long }}</p>
+        <ol class="heads">
+          {% for p in e.posts %}<li><a href="#{{ p.id }}">{{ p.headline }}</a></li>
+          {% endfor %}
+        </ol>
+        {% if e.lead_photo %}<figure class="pic"><img src="{{ base }}{{ e.lead_photo.file }}" alt="{{ e.lead_photo.alt }}"></figure>{% endif %}
+        <div class="meta"><span>{% if e.paper.issue_nr %}Nr {{ e.paper.issue_nr }}{% endif %}{% if e.paper.issue_nr and e.paper.price %} · {% endif %}{{ e.paper.price or "" }}</span><a href="{{ e.page_url(e.lead_page or 1) }}" target="_blank" rel="noopener">Today's paper ↗</a></div>
+      </div>
     </div>
-    {% if e.lead_photo %}<figure class="pic" style="margin-top:0"><img src="{{ base }}{{ e.lead_photo.file }}" alt="{{ e.lead_photo.alt }}"></figure>{% endif %}
-    <div class="meta">{% if e.paper.issue_nr %}<span class="chip">Nr {{ e.paper.issue_nr }}</span>{% endif %}{% if e.paper.price %}<span class="chip">{{ e.paper.price }}</span>{% endif %}<a href="{{ e.page_url(e.lead_page or 1) }}" target="_blank" rel="noopener">Today's paper ↗</a></div>
   </article>
 
   {% for p in e.posts %}
   <article class="post" id="{{ p.id }}">
-    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y{% if p.dateline %} · {{ p.dateline }}{% endif %}</span></div></div>
-    <div class="txt"><p>{{ p.text }}</p></div>
-    {% if p.photo %}<figure class="pic"{% if p.photo.max_width %} style="max-width:{{ p.photo.max_width }}px"{% endif %}><img src="{{ base }}{{ p.photo.file }}" alt="{{ p.photo.alt }}" loading="lazy">{% if p.photo.caption %}<figcaption>{{ p.photo.caption }}</figcaption>{% endif %}</figure>{% endif %}
-    {% if p.hindsight %}<div class="hind"><span class="lab">Hindsight</span>{{ p.hindsight.text }}{% if p.hindsight.wiki %}<br><a class="wiki" href="{{ p.hindsight.wiki }}" target="_blank" rel="noopener">Wikipedia ↗</a>{% endif %}</div>{% endif %}
-    <div class="meta"><span class="chip{% if p.hot %} hot{% endif %}">Page {{ p.page }} · {{ p.position }}</span><a href="{{ e.page_url(p.page) }}" target="_blank" rel="noopener">See original ↗</a></div>
+    <div class="row">
+      <div class="av">SvD</div>
+      <div class="body">
+        {{ byline(p.dateline) }}
+        <p class="txt">{{ p.text }}</p>
+        {% if p.photo %}<figure class="pic"{% if p.photo.max_width %} style="max-width:{{ p.photo.max_width }}px"{% endif %}><img src="{{ base }}{{ p.photo.file }}" alt="{{ p.photo.alt }}" loading="lazy">{% if p.photo.caption %}<figcaption>{{ p.photo.caption }}</figcaption>{% endif %}</figure>{% endif %}
+        {% if p.hindsight %}<aside class="hind"><span class="lab">Hindsight</span><p>{{ p.hindsight.text }}</p>{% if p.hindsight.wiki %}<a class="wiki" href="{{ p.hindsight.wiki }}" target="_blank" rel="noopener">Read more on Wikipedia ↗</a>{% endif %}</aside>{% endif %}
+        <div class="meta"><span>Page {{ p.page }} · {{ p.position }}</span><a href="{{ e.page_url(p.page) }}" target="_blank" rel="noopener">See original ↗</a></div>
+      </div>
+    </div>
   </article>
   {% endfor %}
 
   {% if e.other_news %}
   <article class="post" id="other">
-    <div class="ph"><div class="av">SvD</div><div class="who">{{ e.paper.name }} <span>@svd_1926 · 100y</span></div></div>
-    <div class="txt">
-      <p><b>In other news:</b></p>
-      <ul class="gossip">
-        {% for i in e.other_news["items"] %}<li><b>{{ i.lead }}</b> {{ i.text }} <span class="pg">p. {{ i.page }}</span></li>
-        {% endfor %}
-      </ul>
+    <div class="row">
+      <div class="av">SvD</div>
+      <div class="body">
+        {{ byline() }}
+        <p class="txt"><b>In other news</b></p>
+        <ul class="gossip">
+          {% for i in e.other_news["items"] %}<li><b>{{ i.lead }}</b> {{ i.text }} <span class="pg">p. {{ i.page }}</span></li>
+          {% endfor %}
+        </ul>
+        <div class="meta"><span></span><a href="{{ e.page_url(e.other_news.page or 1) }}" target="_blank" rel="noopener">See original ↗</a></div>
+      </div>
     </div>
-    <div class="meta"><a href="{{ e.page_url(e.other_news.page or 1) }}" target="_blank" rel="noopener">See original ↗</a></div>
   </article>
   {% endif %}
 
-  <div class="next"><b>Tomorrow: {{ e.tomorrow_long }}</b>{{ e.tomorrow or "" }}</div>
+  <div class="next"><span class="lab">Tomorrow</span><b>{{ e.tomorrow_long }}</b>{% if e.tomorrow %}<span>{{ e.tomorrow }}</span>{% endif %}</div>
 
   <footer>
     Source: <a href="{{ e.page_url(1) }}" target="_blank" rel="noopener">{{ e.paper.name }}, {{ e.date_short }}</a> (KB Svenska tidningar). Posts summarise what SvD printed; Hindsight notes and links are added today.

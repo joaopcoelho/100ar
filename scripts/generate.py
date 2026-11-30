@@ -100,9 +100,9 @@ COMPOSE_TOOL = {
         "properties": {
             "posts": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "object", "properties": {
                 "story_id": {"type": "string"},
-                "headline": {"type": "string", "description": "one emoji + about one line"},
+                "headline": {"type": "string", "description": "about one line, no emoji"},
                 "dateline": {"type": "string", "description": "place or section, one or two words, e.g. Stockholm, Brussels, Science, Editorial"},
-                "text": {"type": "string", "description": "one or two short sentences starting with the same emoji"},
+                "text": {"type": "string", "description": "one or two short sentences, no emoji"},
                 "hindsight": {"type": "object", "properties": {
                     "text": {"type": "string", "description": "ONE fact about what happened later, one sentence"},
                     "wiki": {"type": "string", "description": "https://en.wikipedia.org/wiki/<Article> that states this fact"}},
