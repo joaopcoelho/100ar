@@ -1,0 +1,308 @@
+{
+  "date": "1901-12-11",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 335,
+    "price": "5 öre",
+    "tidningar_id": "fzrvm36r1nrn7mg",
+    "dark_id": "dark-79939"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Engraved portrait of Jakob Hendrik van't Hoff"
+  },
+  "lead_page": 4,
+  "posts": [
+    {
+      "id": "p4-2",
+      "headline": "🏅 First Nobel Prizes presented in Stockholm",
+      "dateline": "Stockholm",
+      "text": "🏅 About 1,300 guests fill the Musical Academy as Röntgen, van't Hoff, Behring and Sully-Prudhomme receive the first Nobel Prizes. The hall \"shone with orders and decorations\", and a banquet at the Grand Hôtel follows.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Engraved portrait of Jakob Hendrik van't Hoff"
+      },
+      "hindsight": {
+        "text": "The Nobel Prize ceremony is still held in Stockholm every 10 December, the anniversary of Alfred Nobel's death.",
+        "wiki": "https://en.wikipedia.org/wiki/Nobel_Prize"
+      },
+      "page": 4,
+      "position": "left and centre",
+      "hot": false
+    },
+    {
+      "id": "p6-1",
+      "headline": "🕊️ Peace Prize split between Dunant and Passy",
+      "dateline": "Kristiania",
+      "text": "🕊️ The Nobel Committee divides the 150,000 kr. peace prize equally between Henri Dunant and Frédéric Passy. Both are told by telegram the same day.",
+      "hindsight": {
+        "text": "The Red Cross, which Dunant founded, later won the Peace Prize itself in 1917, 1944 and 1963.",
+        "wiki": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+      },
+      "page": 6,
+      "position": "right, top to centre",
+      "hot": false
+    },
+    {
+      "id": "p1-4",
+      "headline": "⚔️ Kaiser Wilhelm takes on the duel",
+      "dateline": "Potsdam",
+      "text": "⚔️ Two guards lieutenants refused to duel against imperial orders. The Kaiser summons the regiment's officers and has the two stand before the front in their father's presence, and a decree to curb army duelling is expected.",
+      "hindsight": {
+        "text": "Wilhelm II abdicated in November 1918 and spent the rest of his life in exile in the Netherlands.",
+        "wiki": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor"
+      },
+      "page": 1,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p1-3",
+      "headline": "🌍 South Africa edges toward peace",
+      "dateline": "Abroad",
+      "text": "🌍 With the fighting nearly over, plans are made to reopen mines and railways. Baden-Powell is to return and organise a police force for Transvaal and the Orange River Colony, partly on the Irish model.",
+      "hindsight": {
+        "text": "Most Boer commanders accepted the terms of the Treaty of Vereeniging and surrendered in May 1902.",
+        "wiki": "https://en.wikipedia.org/wiki/Second_Boer_War"
+      },
+      "page": 1,
+      "position": "left centre",
+      "hot": false
+    },
+    {
+      "id": "p1-1",
+      "headline": "📉 Editorial: how effective is insurance inspection?",
+      "dateline": "Editorial",
+      "text": "📉 The insurance inspector's report on the life insurer Vanadis and the workers' insurer Valand is out. The paper calls it \"a new episode in Swedish insurance history\" and asks whether the inspection system works.",
+      "hindsight": {
+        "text": "Försäkringsinspektionen was merged with the bank inspectorate into Finansinspektionen in 1991.",
+        "wiki": "https://en.wikipedia.org/wiki/Finansinspektionen"
+      },
+      "page": 1,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 6,
+    "items": [
+      {
+        "lead": "Suitcase vanishes.",
+        "text": "At Åstorp station a thief takes an engineer's case of drainage-company papers while staff watch a train, and the planned meeting collapses.",
+        "page": 6
+      },
+      {
+        "lead": "Letter dispute.",
+        "text": "Sweden asks France for 50 francs over a registered letter to Miss Thyra Anderson that the wrong person signed for, and calls for arbitration.",
+        "page": 6
+      },
+      {
+        "lead": "Skansen winter.",
+        "text": "Skansen promises skating, a new ice-slide and sleigh rides, and turns the old Sagaliden house into a restaurant.",
+        "page": 4
+      },
+      {
+        "lead": "Christmas rush.",
+        "text": "Soldiers are drafted in to help the post office, the telegraph wants thirty extra men, and platform tickets at Central Station are stopped for several days.",
+        "page": 4
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T20:10:22+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      1,
+      4,
+      6,
+      12,
+      5,
+      7
+    ],
+    "tokens": {
+      "input": 237536,
+      "output": 23382,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 10041,
+          "output_tokens": 603
+        },
+        {
+          "step": "2-read-p01",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19611,
+          "output_tokens": 3102
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19610,
+          "output_tokens": 3678
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19609,
+          "output_tokens": 2842
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19609,
+          "output_tokens": 4406
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19609,
+          "output_tokens": 2179
+        },
+        {
+          "step": "2-read-p07",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19609,
+          "output_tokens": 2444
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 25453,
+          "output_tokens": 2644
+        },
+        {
+          "step": "4-guard-p4-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18027,
+          "output_tokens": 185
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2873,
+          "output_tokens": 139
+        },
+        {
+          "step": "4-guard-p6-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18097,
+          "output_tokens": 180
+        },
+        {
+          "step": "4-guard-p1-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21332,
+          "output_tokens": 188
+        },
+        {
+          "step": "4-guard-p1-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21002,
+          "output_tokens": 635
+        },
+        {
+          "step": "4-guard-p1-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3054,
+          "output_tokens": 157
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p4-2",
+        "claim": "The Nobel Prize ceremony is still held in Stockholm every 10 December, the anniversary of Alfred Nobel's death.",
+        "wiki": "https://en.wikipedia.org/wiki/Nobel_Prize",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Except for the Peace Prize, the Nobel Prizes are presented in Stockholm, Sweden, at the annual Prize Award Ceremony on 10 December, the anniversary of Nobel's death.",
+        "reason": "The article states that the Nobel Prizes (except the Peace Prize) are presented in Stockholm at the annual ceremony on 10 December, the anniversary of Nobel's death. This is a continuing practice that began after the 1901 newspaper date.",
+        "claim_year": 2026,
+        "text": "The Nobel Prize ceremony is still held in Stockholm every 10 December, the anniversary of Alfred Nobel's death."
+      },
+      {
+        "story_id": "p6-1",
+        "claim": "The Red Cross, which Dunant founded, later won the Peace Prize itself in 1917, 1944 and 1963.",
+        "wiki": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "It is the oldest and most honoured organization within the movement and one of the most widely recognized organizations in the world, having won three Nobel Peace Prizes (in 1917, 1944, and 1963).",
+        "reason": "The article states that the ICRC won Nobel Peace Prizes in 1917, 1944 and 1963, all after the December 1901 newspaper date. The article also says Dunant founded the ICRC, which matches the claim's description of the Red Cross.",
+        "claim_year": 1917,
+        "text": "The Red Cross, which Dunant founded, later won the Peace Prize itself in 1917, 1944 and 1963."
+      },
+      {
+        "story_id": "p1-4",
+        "claim": "Wilhelm II abdicated in November 1918 and spent the rest of his life in exile in the Netherlands.",
+        "wiki": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Wilhelm fled to exile in the Netherlands, where he remained during its occupation by Nazi Germany in 1940 before dying there in 1941.",
+        "reason": "The article states that Wilhelm was forced to abdicate in 1918 and went into exile in the Netherlands, where he stayed until he died in 1941. It dates the announced abdication to 9 November 1918 and says he lived at Huis Doorn for the rest of his life. This is after the 1901 newspaper date.",
+        "claim_year": 1918,
+        "text": "Wilhelm II abdicated in November 1918 and spent the rest of his life in exile in the Netherlands."
+      },
+      {
+        "story_id": "p1-3",
+        "claim": "The Treaty of Vereeniging ended the Boer War on 31 May 1902.",
+        "wiki": "https://en.wikipedia.org/wiki/Second_Boer_War",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Eager to ensure Boers were released from the camps, most Boer commanders accepted the terms in the Treaty of Vereeniging, surrendering in May 1902.",
+        "reason": "The article says most Boer commanders accepted the terms in the Treaty of Vereeniging and surrendered in May 1902. It never gives the date 31 May 1902, so the specific date in the claim is not stated in the text.",
+        "claim_year": 1902,
+        "text": "Most Boer commanders accepted the terms of the Treaty of Vereeniging and surrendered in May 1902.",
+        "year": 1902
+      },
+      {
+        "story_id": "p1-1",
+        "claim": "Försäkringsinspektionen was merged with the bank inspectorate into Finansinspektionen in 1991.",
+        "wiki": "https://en.wikipedia.org/wiki/Finansinspektionen",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1991, the Bank Inspectorate merged with the Insurance Inspectorate to form FI, which thus covered the full scope of banking, securities, and insurance in Sweden.",
+        "reason": "The article states that in 1991 the Bank Inspectorate merged with the Insurance Inspectorate to form FI (Finansinspektionen), which is after the 1901 newspaper date.",
+        "claim_year": 1991,
+        "text": "Försäkringsinspektionen was merged with the bank inspectorate into Finansinspektionen in 1991."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p4-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 15.5,
+        "y": 18.5,
+        "w": 44.5,
+        "h": 62.5,
+        "reason": "Engraved portrait of van't Hoff above his name caption; the box spans from the top of the hair (~y 260px) to the bottom of the shoulders (~y 862px) and from the left edge of the shoulders (~x 180px) to the right (~x 690px)."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-79939 nr 335, 12 pages, viewer id fzrvm36r1nrn7mg",
+      "map: read pages [1, 4, 6, 12, 5, 7]",
+      "read p1: 21 items, 0 with photo",
+      "read p4: 21 items, 5 with photo",
+      "read p6: 18 items, 2 with photo",
+      "read p12: 30 items, 4 with photo",
+      "read p5: 12 items, 0 with photo",
+      "read p7: 17 items, 1 with photo",
+      "post 1: 🏅 First Nobel Prizes presented in Stockholm | photo yes | hindsight kept",
+      "post 2: 🕊️ Peace Prize split between Dunant and Passy | photo no | hindsight kept",
+      "post 3: ⚔️ Kaiser Wilhelm takes on the duel | photo no | hindsight kept",
+      "post 4: 🌍 South Africa edges toward peace | photo no | hindsight rewritten from article",
+      "post 5: 📉 Editorial: how effective is insurance inspection? | photo no | hindsight kept"
+    ]
+  }
+}
