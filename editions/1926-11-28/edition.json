@@ -1,0 +1,350 @@
+{
+  "date": "1926-11-28",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 324,
+    "price": "15 öre",
+    "tidningar_id": "q825pn624t343kk",
+    "dark_id": "dark-26624"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Ruins of Bohus fortress, a round stone tower and rocky ruined walls"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-10",
+      "headline": "🏰 Bohus fortress ruin under conservation",
+      "dateline": "Bohuslän",
+      "text": "🏰 Architect Gerhard Fischer tells the fortress's fate over the centuries and the work now under way. Two pictures show the approach with the tower 'Fars hatt' and the southwest corner of the castle yard.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Ruins of Bohus fortress, a round stone tower and rocky ruined walls"
+      },
+      "hindsight": {
+        "text": "Bohus Fortress still stands above Kungälv and is open to visitors as a tourist attraction.",
+        "wiki": "https://en.wikipedia.org/wiki/Bohus_Fortress"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "✉️ Viktor Rydberg's last letters: \"Away with politics!\"",
+      "dateline": "Culture",
+      "text": "✉️ The third and final volume of his letters (1882–1895) is out from Bonniers. In it he writes about the Academy, Snoilsky, Wirsén and Strindberg.",
+      "photo": {
+        "file": "img/post2.jpg",
+        "alt": "Portrait of Viktor Rydberg, a mustached man in a bow tie and dark jacket"
+      },
+      "hindsight": {
+        "text": "The Strindberg Museum on Drottninggatan in Stockholm was inaugurated in 1960.",
+        "wiki": "https://en.wikipedia.org/wiki/August_Strindberg"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-8",
+      "headline": "☄️ Young Lund astronomer's \"sensational discovery\" on Millikan's rays",
+      "dateline": "Science",
+      "text": "☄️ Fil. kand. Axel Corlin of Lund has news on Millikan's penetrating rays. They may come from the sun, stars or nebulae.",
+      "photo": {
+        "file": "img/post3.jpg",
+        "alt": "Oval portrait of Axel Corlin, young man in a cap"
+      },
+      "hindsight": {
+        "text": "Cosmic rays are now known to be mostly high-energy protons and atomic nuclei arriving from space.",
+        "wiki": "https://en.wikipedia.org/wiki/Cosmic_ray"
+      },
+      "page": 3,
+      "position": "centre right",
+      "hot": true
+    },
+    {
+      "id": "p3-9",
+      "headline": "🥃 Governor Ritchie gives Prohibition a bad grade",
+      "dateline": "Chicago",
+      "text": "🥃 Maryland's governor, mentioned as a presidential candidate, tells a Democratic lunch that Prohibition has created political bogeymen. Meanwhile a German brigantine with 100,000 cases of Scotch is seized off the US coast.",
+      "hindsight": {
+        "text": "Prohibition in the United States ended in 1933 with the Twenty-first Amendment.",
+        "wiki": "https://en.wikipedia.org/wiki/Twenty-first_Amendment_to_the_United_States_Constitution"
+      },
+      "page": 3,
+      "position": "bottom right",
+      "hot": false
+    },
+    {
+      "id": "p26-1",
+      "headline": "🚫 Editorial: protect workers' freedom from \"blockade terror\"",
+      "dateline": "Editorial",
+      "text": "🚫 A reader backs Baron Klingspor's attack on union blockades of shopkeepers. Freedom of trade, he says, must not be curtailed.",
+      "hindsight": {
+        "text": "Swedish unions and employers settled their labour-market relations in the 1938 Saltsjöbaden Agreement.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement"
+      },
+      "page": 26,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 21,
+    "items": [
+      {
+        "lead": "Death at Tegnérgatan.",
+        "text": "A Trosa wholesaler is found dead in a courtyard below a stair window, and the woman who was with him is held by police (p. 21).",
+        "page": 21
+      },
+      {
+        "lead": "King Bore lands.",
+        "text": "NK announces that King Bore arrives by flying machine at 1 p.m., with 2,000 Christmas caramels handed out along the procession route (p. 21).",
+        "page": 21
+      },
+      {
+        "lead": "Radioactive water.",
+        "text": "An ad offers radioactive water against gout, sciatica and rheumatism (p. 18).",
+        "page": 18
+      },
+      {
+        "lead": "Escapee caught.",
+        "text": "Eli Jonsson, who fled an alcoholic institution, is caught in Sundsvall and convicted of illicit distilling and attempted murder of a police sergeant (p. 26).",
+        "page": 26
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T19:30:31+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      26,
+      20,
+      18,
+      2,
+      21
+    ],
+    "tokens": {
+      "input": 236764,
+      "output": 21966,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 40269,
+          "output_tokens": 1529
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2190
+        },
+        {
+          "step": "2-read-p26",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2776
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2997
+        },
+        {
+          "step": "2-read-p18",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2301
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2421
+        },
+        {
+          "step": "2-read-p21",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2171
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19817,
+          "output_tokens": 3667
+        },
+        {
+          "step": "4-guard-p3-10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3707,
+          "output_tokens": 220
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2291,
+          "output_tokens": 154
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20819,
+          "output_tokens": 739
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2079,
+          "output_tokens": 128
+        },
+        {
+          "step": "4-guard-p3-8",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 14666,
+          "output_tokens": 177
+        },
+        {
+          "step": "5-photo-post3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2540,
+          "output_tokens": 134
+        },
+        {
+          "step": "4-guard-p3-9",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4578,
+          "output_tokens": 112
+        },
+        {
+          "step": "4-guard-p26-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2076,
+          "output_tokens": 250
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-10",
+        "claim": "Bohus Fortress still stands above Kungälv and is open to visitors as a tourist attraction.",
+        "wiki": "https://en.wikipedia.org/wiki/Bohus_Fortress",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "However, much of the fortress is still intact, including the large northern tower, Fars hatt (\"Father's hat\"). As of 2015, the fortress is a museum open to visitors during summer.",
+        "reason": "The article states that much of the fortress is still intact and that, as of 2015, it is a museum open to visitors during summer. This supports the claim that it still stands and is open to visitors. The article does not mention Kungälv as the town it stands above, but it does place the fortress in Kungälv. It does not use the term 'tourist attraction', but a museum open to visitors amounts to the same thing.",
+        "claim_year": 2026,
+        "text": "Bohus Fortress still stands above Kungälv and is open to visitors as a tourist attraction."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Strindberg never won the Nobel Prize; in 1912 his supporters gave him an 'Anti-Nobel Prize' instead.",
+        "wiki": "https://en.wikipedia.org/wiki/August_Strindberg",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In 1960, the Strindberg Museum on Drottninggatan was inaugurated.",
+        "reason": "The article says Strindberg lost the 1909 Nobel Prize in Literature to Selma Lagerlöf and that a fund-raiser for a special \"people's award\" followed. It does not mention a 1912 \"Anti-Nobel Prize\" or say he never won the Nobel. The claimed 1912 event is also before the 1926 newspaper date, so it is not hindsight.",
+        "claim_year": 1912,
+        "text": "The Strindberg Museum on Drottninggatan in Stockholm was inaugurated in 1960.",
+        "year": 1960
+      },
+      {
+        "story_id": "p3-8",
+        "claim": "Cosmic rays are now known to be mostly high-energy protons and atomic nuclei arriving from space.",
+        "wiki": "https://en.wikipedia.org/wiki/Cosmic_ray",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Cosmic rays or astroparticles are high-energy particles or clusters of particles (primarily represented by protons or atomic nuclei) that move through space at nearly the speed of light.",
+        "reason": "The article states that cosmic rays are high-energy particles, primarily protons or atomic nuclei, moving through space. It also says that the 1930-1945 investigations confirmed the primaries are mostly protons. This was established after the 1926 newspaper date.",
+        "claim_year": 1945,
+        "text": "Cosmic rays are now known to be mostly high-energy protons and atomic nuclei arriving from space."
+      },
+      {
+        "story_id": "p3-9",
+        "claim": "Prohibition in the United States ended in 1933 with the Twenty-first Amendment.",
+        "wiki": "https://en.wikipedia.org/wiki/Twenty-first_Amendment_to_the_United_States_Constitution",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Twenty-first Amendment ending national prohibition also became effective on December 5, 1933.",
+        "reason": "The article states that the Twenty-first Amendment ended national prohibition and took effect in 1933, which is after the 1926 newspaper date.",
+        "claim_year": 1933,
+        "text": "Prohibition in the United States ended in 1933 with the Twenty-first Amendment."
+      },
+      {
+        "story_id": "p26-1",
+        "claim": "Swedish unions and employers settled their labour-market relations in the 1938 Saltsjöbaden Agreement.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Saltsjöbaden Agreement (Swedish: Saltsjöbadsavtalet) is a Swedish collective agreement signed between the Swedish Trade Union Confederation (Swedish: Landsorganisationen, LO) and the Swedish Employers Association (Swedish: Svenska arbetsgivareföreningen, SAF) on 20 December 1938 that has become a model for other agreements.",
+        "reason": "The article states that the LO (unions) and SAF (employers) signed the Saltsjöbaden Agreement on 20 December 1938, which is after the 1926 newspaper date and matches the claim that they settled their labour-market relations in it.",
+        "claim_year": 1938,
+        "text": "Swedish unions and employers settled their labour-market relations in the 1938 Saltsjöbaden Agreement."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-10",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.5,
+        "y": 22.7,
+        "w": 53,
+        "h": 53.2,
+        "reason": "The left photo shows the round tower 'Fars hatt' and the ruined walls of Bohus fortress, matching the story. The box covers only this picture, from its left edge at about x=259 to the dividing line at about x=1001 px, and from y=196 to y=651 px, excluding the right-hand photo and the caption."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 17.2,
+        "y": 19.0,
+        "w": 63.5,
+        "h": 46.5,
+        "reason": "The halftone portrait of Viktor Rydberg runs from its frame at about x=121 to x=565 px and from y=266 to y=918 px in the 704x1400 close-up. The caption below it and the headline above it are excluded."
+      },
+      {
+        "slug": "post3",
+        "story_id": "p3-8",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 23.0,
+        "y": 17.0,
+        "w": 58.0,
+        "h": 64.5,
+        "reason": "The oval portrait of Axel Corlin in a cap sits between the headline and the caption 'Fil. kand. Axel Corlin.' The oval spans about x=247-855 px and y=222-1058 px of the 1064x1316 close-up."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26624 nr 324, 48 pages, viewer id q825pn624t343kk",
+      "map: read pages [3, 26, 20, 18, 2, 21]",
+      "read p3: 10 items, 5 with photo",
+      "read p26: 17 items, 2 with photo",
+      "read p20: 18 items, 1 with photo",
+      "read p18: 16 items, 3 with photo",
+      "read p2: 14 items, 3 with photo",
+      "read p21: 13 items, 2 with photo",
+      "post 1: 🏰 Bohus fortress ruin under conservation | photo yes | hindsight kept",
+      "post 2: ✉️ Viktor Rydberg's last letters: \"Away with politics!\" | photo yes | hindsight rewritten from article",
+      "post 3: ☄️ Young Lund astronomer's \"sensational discovery\" on Millikan's rays | photo yes | hindsight kept",
+      "post 4: 🥃 Governor Ritchie gives Prohibition a bad grade | photo no | hindsight kept",
+      "post 5: 🚫 Editorial: protect workers' freedom from \"blockade terror\" | photo no | hindsight kept"
+    ]
+  }
+}
