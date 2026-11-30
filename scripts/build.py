@@ -121,8 +121,9 @@ def main():
             shutil.copytree(e.dir / "img", d / "img")
         ctx = dict(e=e, prev=prev, next=nxt, site=site)
         (d / "index.html").write_text(tpl.render(root="../", base="", **ctx))
-        if nxt is None:  # latest edition is also the home page
-            (OUT / "index.html").write_text(tpl.render(root="", base=f"{e['date']}/", **ctx))
+        if nxt is None:  # latest edition is also /feed/
+            (OUT / "feed").mkdir()
+            (OUT / "feed" / "index.html").write_text(tpl.render(root="../", base=f"../{e['date']}/", **ctx))
 
     for name in ("archive", "about"):
         (OUT / name).mkdir()
@@ -132,6 +133,9 @@ def main():
     (OUT / "stats").mkdir()
     st = stats.build(editions, dt.date.today(), site)
     (OUT / "stats" / "index.html").write_text(env.get_template("stats.html.j2").render(s=st, site=site))
+
+    # Home: what the project is, with links to the feed and the back office.
+    (OUT / "index.html").write_text(env.get_template("home.html.j2").render(latest=editions[-1], s=st, site=site))
 
     print(f"built {len(editions)} edition(s) → {OUT}")
 

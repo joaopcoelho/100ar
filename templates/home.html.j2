@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 år sedan — Svenska Dagbladet, 100 years ago today</title>
+<meta name="description" content="What Svenska Dagbladet printed exactly 100 years ago today, told as today's news feed.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="100 år sedan">
+<meta property="og:title" content="100 år sedan — Svenska Dagbladet, 100 years ago today">
+<meta property="og:description" content="What Svenska Dagbladet printed exactly 100 years ago today, told as today's news feed.">
+<meta property="og:url" content="{{ site.base_url }}/">
+{% if latest.lead_photo %}<meta property="og:image" content="{{ site.base_url }}/{{ latest.date }}/{{ latest.lead_photo.file }}">{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ site.base_url }}/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gelasio:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="top"><div class="in">
+  <a class="logo" href="./">100 år <i>sedan</i></a>
+</div></header>
+
+<main>
+  <article class="post prose intro">
+    <p class="lede">What Svenska Dagbladet printed exactly 100 years ago today, told as today's news feed.</p>
+    <p>Every morning a new edition appears: the day's five most prominent stories, the lead editorial and a few things people would have talked about. Each one is read from the scanned paper at the National Library of Sweden (KB) and gets a Hindsight note on what happened next, checked against Wikipedia.</p>
+    <p>It's also a small product experiment: a prototype launched to real readers, with a target, guardrails and a decision date, monitored in a back office.</p>
+  </article>
+
+  <a class="post go" href="feed/">
+    {% if latest.lead_photo %}<img src="{{ latest.date }}/{{ latest.lead_photo.file }}" alt="{{ latest.lead_photo.alt }}">{% endif %}
+    <div>
+      <span class="eyebrow">The feed</span>
+      <b>{{ latest.date_long }}</b>
+      <span class="sub">{{ latest.posts[0].headline }}</span>
+      <span class="arrow">Read today's edition →</span>
+    </div>
+  </a>
+
+  <a class="post go" href="stats/">
+    <div>
+      <span class="eyebrow">Back office</span>
+      <b>{{ s.ex.name }} <span class="dot {{ s.status }}">● {{ s.status_label }}</span></b>
+      <span class="sub">Target {{ "{:,}".format(s.ex.target) }} visits by {{ s.deadline.day }} {{ s.deadline.strftime("%b") }}. Cost per edition ${{ "%.2f"|format(s.cost_avg) }}. Visits are sample data for now.</span>
+      <span class="arrow">See how it's doing →</span>
+    </div>
+  </a>
+
+  <footer>
+    A personal experiment, not made by or affiliated with Svenska Dagbladet.
+    <br><a href="archive/">All days</a> · <a href="about/">How this is made</a>
+  </footer>
+</main>
+{{ site.analytics_snippet | safe }}
+</body>
+</html>
