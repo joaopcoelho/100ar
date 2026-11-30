@@ -1,0 +1,3 @@
+run_at_stockholm,target,search_status,search_secs,search_botwall,dark_ids,package_status,package_secs,page1,iiif_status,iiif_type,iiif_bytes,unlocked,alto_status,thelma_status,thelma_type
+2026-11-30T15:00:10+01:00,1926-11-30,200,1.62,0,,,,,,,,,,0,URLError
+2026-11-30T15:00:10+01:00,1926-12-01,200,1.72,0,,,,,,,,,,0,URLError
