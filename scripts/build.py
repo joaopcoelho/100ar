@@ -17,6 +17,9 @@ from pathlib import Path
 
 from jinja2 import ChainableUndefined, Environment, FileSystemLoader
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import stats  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 YEARS = 100
@@ -125,6 +128,10 @@ def main():
         (OUT / name).mkdir()
         html = env.get_template(f"{name}.html.j2").render(editions=list(reversed(editions)), site=site)
         (OUT / name / "index.html").write_text(html)
+
+    (OUT / "stats").mkdir()
+    st = stats.build(editions, dt.date.today())
+    (OUT / "stats" / "index.html").write_text(env.get_template("stats.html.j2").render(s=st, site=site))
 
     print(f"built {len(editions)} edition(s) → {OUT}")
 

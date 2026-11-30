@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>100 år sedan — back office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gelasio:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="stats">
+<header class="top"><div class="in">
+  <a class="logo" href="../">100 år <i>sedan</i></a>
+  <div class="dates"><b>Back office</b><br>updated {{ s.today.day }} {{ s.today.strftime("%b %Y") }}</div>
+</div></header>
+
+<main>
+  <p class="note"><span class="tag sample">Sample</span> Visit numbers are placeholders: no analytics is connected yet. <span class="tag real">Real</span> Cost and quality come from each run's own log.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span class="k">Editions generated</span><b>{{ s.n_generated }}</b><span class="tag real">Real</span></div>
+    <div class="kpi"><span class="k">Cost per edition</span><b>${{ "%.2f"|format(s.cost_avg) }}</b><span class="tag real">Real</span></div>
+    <div class="kpi"><span class="k">Cost to date</span><b>${{ "%.2f"|format(s.cost_total) }}</b><span class="tag real">Real</span></div>
+    <div class="kpi"><span class="k">Per month, at this rate</span><b>${{ "%.0f"|format(s.cost_month) }}</b><span class="tag real">Real</span></div>
+    <div class="kpi"><span class="k">Visits, last 7 days</span><b>{{ s.visits.last7 }}</b><span class="tag sample">Sample</span></div>
+    <div class="kpi"><span class="k">Cost per visit</span><b>${{ "%.3f"|format(s.cost_per_visit) }}</b><span class="tag sample">Sample</span></div>
+  </section>
+
+  <section class="post panel">
+    <h2>Visits per day <span class="tag sample">Sample</span></h2>
+    <div class="bars" role="img" aria-label="Sample daily visits, last 14 days">
+      {% for d in s.visits.daily %}<div class="bar" title="{{ d.label }}: {{ d.visits }} visits"><span class="v">{{ d.visits }}</span><i style="height:{{ (d.h * 100)|round(1) }}%"></i><span class="d">{{ d.date.day }}</span></div>{% endfor %}
+    </div>
+    <p class="cap">Last 14 days.</p>
+  </section>
+
+  <section class="post panel">
+    <h2>Fact checks <span class="tag real">Real</span></h2>
+    <p class="cap">Each Hindsight note must be backed by a sentence in the Wikipedia article it links to. If it isn't, it gets one rewrite from that article; if that fails too, it's dropped.</p>
+    {% set t = s.kept + s.rewritten + s.dropped %}
+    <div class="stack" role="img" aria-label="{{ s.kept }} kept, {{ s.rewritten }} rewritten, {{ s.dropped }} dropped">
+      {% if t %}<i class="ok" style="flex:{{ s.kept }}"></i><i class="rw" style="flex:{{ s.rewritten }}"></i><i class="dr" style="flex:{{ s.dropped }}"></i>{% endif %}
+    </div>
+    <ul class="legend">
+      <li><i class="ok"></i>Kept as written <b>{{ s.kept }}</b></li>
+      <li><i class="rw"></i>Rewritten <b>{{ s.rewritten }}</b></li>
+      <li><i class="dr"></i>Dropped <b>{{ s.dropped }}</b></li>
+      <li class="plain">Lead photos checked as a real picture of the story: <b>{{ s.photos_ok }}/{{ s.photos }}</b></li>
+    </ul>
+  </section>
+
+  <section class="post panel">
+    <h2>Per edition</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Edition</th><th class="n">Tokens<br><small>in / out</small></th><th class="n">Cost</th><th class="n">Hindsight<br><small>kept · rewr. · drop.</small></th><th class="n">Visits <span class="tag sample">S</span></th></tr></thead>
+      <tbody>
+      {% for r in s.rows %}<tr>
+        <td><a href="../{{ r.date }}/">{{ r.date_short }}</a>{% if not r.generated %}<br><small>hand-made</small>{% endif %}</td>
+        <td class="n">{% if r.tokens_in %}{{ (r.tokens_in/1000)|round|int }}k / {{ (r.tokens_out/1000)|round|int }}k{% else %}–{% endif %}</td>
+        <td class="n">{% if r.cost is not none %}${{ "%.2f"|format(r.cost) }}{% else %}–{% endif %}</td>
+        <td class="n">{% if r.generated %}{{ r.kept }} · {{ r.rewritten }} · {{ r.dropped }}{% else %}–{% endif %}</td>
+        <td class="n">{{ r.visits }}</td>
+      </tr>{% endfor %}
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="post panel">
+    <h2>Where visitors come from <span class="tag sample">Sample</span></h2>
+    <ul class="refs">
+      {% set top = s.visits.referrers[0].visits or 1 %}
+      {% for r in s.visits.referrers %}<li><span>{{ r.name }}</span><i style="width:{{ (r.visits / top * 100)|round(1) }}%"></i><b>{{ r.visits }}</b></li>{% endfor %}
+    </ul>
+  </section>
+
+  <footer>
+    Cost is tokens logged per run × list price ({% for m, p in s.prices.items() %}{{ m }}: ${{ "%.0f"|format(p[0]) }} in / ${{ "%.0f"|format(p[1]) }} out per million tokens{% endfor %}). Hosting and the daily GitHub Actions runs are free for a public repo, so model calls are the whole running cost.
+    <br><a href="../">Today's edition</a> · <a href="../about/">How this is made</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -3,7 +3,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["editions/**", "templates/**", "scripts/build.py", "site.json"]
+    paths: ["editions/**", "templates/**", "scripts/build.py", "scripts/stats.py", "site.json"]
   workflow_dispatch:
 permissions:
   contents: read
