@@ -45,8 +45,12 @@ jobs:
           DATE: ${{ steps.d.outputs.date }}
           MODEL: ${{ inputs.model }}
           TILES: ${{ inputs.tiles }}
-          FORCE: ${{ inputs.force && '--force' || '' }}
-        run: python scripts/generate.py "$DATE" --model "$MODEL" --tiles "$TILES" $FORCE
+          FORCE: ${{ inputs.force }}
+        run: |
+          echo "force input: '$FORCE'"
+          args=()
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          python scripts/generate.py "$DATE" --model "$MODEL" --tiles "$TILES" "${args[@]}"
       - name: Build check
         run: python scripts/build.py
       - name: Summary
