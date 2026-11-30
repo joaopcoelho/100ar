@@ -1,0 +1,308 @@
+{
+  "date": "1918-11-12",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 306,
+    "price": "12 öre",
+    "tidningar_id": "xg8c48s840vdf2w",
+    "dark_id": "dark-75490"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Map of Belgium, France and western Germany showing the front line and Rhine occupation zones"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-4",
+      "headline": "🕊️ Armistice in force since 11 a.m. Monday, with a map of the occupation zones",
+      "dateline": "Western Front",
+      "text": "🕊️ Fighting stops along the whole front at 11 a.m. A map shows the approximate front line, the German territory to be occupied and the neutral zone along the Rhine.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Map of Belgium, France and western Germany showing the front line and Rhine occupation zones"
+      },
+      "hindsight": {
+        "text": "The armistice was extended several times, and the Treaty of Versailles was signed on 28 June 1919.",
+        "wiki": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918"
+      },
+      "page": 3,
+      "position": "centre",
+      "hot": true
+    },
+    {
+      "id": "p10-1",
+      "headline": "👑 Kaiser Wilhelm to be interned in Holland",
+      "dateline": "Amsterdam",
+      "text": "👑 The Dutch government decides to intern the Kaiser, who is at Eysden and is to travel on to Middachten. Ten cars brought his party to the border.",
+      "hindsight": {
+        "text": "Wilhelm II stayed in exile in the Netherlands until his death in 1941.",
+        "wiki": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor"
+      },
+      "page": 10,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p3-6",
+      "headline": "🔴 Germany's new government is ready, socialists only",
+      "dateline": "Berlin",
+      "text": "🔴 The Social Democrats and the Independents agree on a joint cabinet: Ebert, Landsberg and Scheidemann with Haase, Dittmann and Barth. Berlin insists this is not Bolshevism.",
+      "hindsight": {
+        "text": "The Independent Social Democrats left the council in late December 1918.",
+        "wiki": "https://en.wikipedia.org/wiki/Council_of_the_People%27s_Deputies"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p9-2",
+      "headline": "🚩 Höglund at Stockholm's \"revolution feast\": \"I brand Branting a traitor\"",
+      "dateline": "Stockholm",
+      "text": "🚩 On the anniversary of the Bolshevik revolution the left-wing socialists fill Auditorium, with an overflow meeting at Folkets hus. Z. Höglund predicts a world revolution and a protest resolution against Branting is adopted.",
+      "hindsight": {
+        "text": "The Left Social Democrats renamed themselves the Communist Party in 1921, and the party is today the Left Party.",
+        "wiki": "https://en.wikipedia.org/wiki/Left_Party_(Sweden)"
+      },
+      "page": 9,
+      "position": "centre left",
+      "hot": false
+    },
+    {
+      "id": "p6-1",
+      "headline": "💸 Editorial: Gustav Cassel against forced placement of state bonds",
+      "dateline": "Editorial",
+      "text": "💸 Cassel says a bill compelling banks to place funds in government bonds is poorly motivated and drafted without consulting the bank committee. He warns of inflation and wants it stopped.",
+      "hindsight": {
+        "text": "Cassel's Memorandum on the World's Monetary Problems was published by the League of Nations for the 1920 Brussels conference and attracted widespread attention.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel"
+      },
+      "page": 6,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 12,
+    "items": [
+      {
+        "lead": "Baron convicted.",
+        "text": "Baron Klinckowström gets seven months' hard labour for fraud after cashing a 400 kr cheque at a bank in Gnesta.",
+        "page": 12
+      },
+      {
+        "lead": "Goose dinner.",
+        "text": "Kastenhof advertises its goose dinner, with set menus by telephone.",
+        "page": 12
+      },
+      {
+        "lead": "Cafés without eggs.",
+        "text": "Malmö café owners ask the government to lift the ban on using eggs for baking, as they are in dire straits.",
+        "page": 19
+      },
+      {
+        "lead": "Sugar hopes.",
+        "text": "A proposal to pay more for beets could raise the sugar ration to about 1½ kg per person per month next year.",
+        "page": 6
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T19:51:43+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      10,
+      6,
+      9,
+      12,
+      19
+    ],
+    "tokens": {
+      "input": 209380,
+      "output": 23227,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 16113,
+          "output_tokens": 834
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18567,
+          "output_tokens": 3839
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18565,
+          "output_tokens": 3758
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18567,
+          "output_tokens": 2292
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18565,
+          "output_tokens": 2426
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18217,
+          "output_tokens": 2255
+        },
+        {
+          "step": "2-read-p19",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18913,
+          "output_tokens": 3492
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 25023,
+          "output_tokens": 3256
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 11650,
+          "output_tokens": 160
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2184,
+          "output_tokens": 115
+        },
+        {
+          "step": "4-guard-p10-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21302,
+          "output_tokens": 135
+        },
+        {
+          "step": "4-guard-p3-6",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7704,
+          "output_tokens": 143
+        },
+        {
+          "step": "4-guard-p9-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 11329,
+          "output_tokens": 252
+        },
+        {
+          "step": "4-guard-p6-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2681,
+          "output_tokens": 270
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-4",
+        "claim": "The armistice was extended several times, and the Treaty of Versailles was signed on 28 June 1919.",
+        "wiki": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The armistice was extended three times while negotiations continued on a peace treaty. The Treaty of Versailles, which was officially signed on 28 June 1919, took effect on 10 January 1920.",
+        "reason": "The article states the armistice was extended three times (several times) and that the Treaty of Versailles was officially signed on 28 June 1919. Both events came after the newspaper date of 12 November 1918.",
+        "claim_year": 1919,
+        "text": "The armistice was extended several times, and the Treaty of Versailles was signed on 28 June 1919."
+      },
+      {
+        "story_id": "p10-1",
+        "claim": "Wilhelm II stayed in exile in the Netherlands until his death in 1941.",
+        "wiki": "https://en.wikipedia.org/wiki/Wilhelm_II,_German_Emperor",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Wilhelm fled to exile in the Netherlands, where he remained during its occupation by Nazi Germany in 1940 before dying there in 1941.",
+        "reason": "The article states that Wilhelm remained in exile in the Netherlands until he died there in 1941, which is after the 1918-11-12 newspaper date.",
+        "claim_year": 1941,
+        "text": "Wilhelm II stayed in exile in the Netherlands until his death in 1941."
+      },
+      {
+        "story_id": "p3-6",
+        "claim": "The Independent Social Democrats left the council in late December 1918.",
+        "wiki": "https://en.wikipedia.org/wiki/Council_of_the_People%27s_Deputies",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The USPD members resigned from the Council of the People's Deputies on 29 December and were replaced by two additional representatives of the MSPD, Gustav Noske and Rudolf Wissell.",
+        "reason": "The article states the USPD members resigned from the Council on 29 December 1918, which is late December and after the newspaper date of 12 November 1918.",
+        "claim_year": 1918,
+        "text": "The Independent Social Democrats left the council in late December 1918."
+      },
+      {
+        "story_id": "p9-2",
+        "claim": "The Left Social Democrats renamed themselves the Communist Party in 1921, and the party is today the Left Party.",
+        "wiki": "https://en.wikipedia.org/wiki/Left_Party_(Sweden)",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1921, in accordance with the 21 theses of the Comintern, the party name was changed to Communist Party of Sweden (Swedish: Sveriges kommunistiska parti [ˈsvæ̌rjɛs kɔmɵˈnɪ̌sːtɪska paˈʈiː] , SKP [ɛskoːˈpeː] ).",
+        "reason": "The article says the Swedish Social Democratic Left Party became the Communist Party of Sweden in 1921 and that the party later adopted the current name Left Party in 1990. The 1921 renaming and the continuity to today's Left Party are both stated, and both come after the 1918 newspaper date.",
+        "claim_year": 1921,
+        "text": "The Left Social Democrats renamed themselves the Communist Party in 1921, and the party is today the Left Party."
+      },
+      {
+        "story_id": "p6-1",
+        "claim": "Cassel developed the theory of purchasing power parity in 1918, and it became his best-known contribution to economics.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "His Memorandum on the World's Monetary Problems, published by the League of Nations for the International Financial Conference in Brussels in 1920, attracted widespread attention.",
+        "reason": "The article does not say Cassel developed purchasing power parity in 1918. It says he is perhaps best known through Keynes's A Tract on Monetary Reform (1923), in which Keynes raised the idea of purchasing power parity. It places his PPP advice in the discussions after the end of WWI, with no 1918 date, so the claim is not stated.",
+        "claim_year": 1918,
+        "text": "Cassel's Memorandum on the World's Monetary Problems was published by the League of Nations for the 1920 Brussels conference and attracted widespread attention.",
+        "year": 1920
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-4",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.8,
+        "y": 31.4,
+        "w": 79.9,
+        "h": 59.6,
+        "reason": "The map sits inside a thin rectangular frame, from about x=154 to 802 px and y=258 to 936 px of the 814x1400 close-up. The caption text below the frame is excluded."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-75490 nr 306, 20 pages, viewer id xg8c48s840vdf2w",
+      "map: read pages [3, 10, 6, 9, 12, 19]",
+      "read p3: 28 items, 1 with photo",
+      "read p10: 28 items, 1 with photo",
+      "read p6: 14 items, 3 with photo",
+      "read p9: 16 items, 0 with photo",
+      "read p12: 13 items, 3 with photo",
+      "read p19: 23 items, 1 with photo",
+      "post 1: 🕊️ Armistice in force since 11 a.m. Monday, with a map of the occupation zones | photo yes | hindsight kept",
+      "post 2: 👑 Kaiser Wilhelm to be interned in Holland | photo no | hindsight kept",
+      "post 3: 🔴 Germany's new government is ready, socialists only | photo no | hindsight kept",
+      "post 4: 🚩 Höglund at Stockholm's \"revolution feast\": \"I brand Branting a traitor\" | photo no | hindsight kept",
+      "post 5: 💸 Editorial: Gustav Cassel against forced placement of state bonds | photo no | hindsight rewritten from article"
+    ]
+  }
+}
