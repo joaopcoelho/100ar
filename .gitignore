@@ -2,3 +2,4 @@ _site/
 __pycache__/
 .DS_Store
 probe-raw/
+work/

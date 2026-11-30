@@ -56,7 +56,10 @@ class Edition(dict):
             raise AttributeError(k) from exc
 
     def page_url(self, n: int) -> str:
-        return f"https://tidningar.kb.se/{self['paper']['tidningar_id']}/part/1/page/{n}"
+        tid = self["paper"].get("tidningar_id")
+        if tid:
+            return f"https://tidningar.kb.se/{tid}/part/1/page/{n}"
+        return f"https://tidningar.kb.se/search?q=%22svenska%20dagbladet%22&from={self['date']}&to={self['date']}"
 
     def validate(self):
         posts = self["posts"]

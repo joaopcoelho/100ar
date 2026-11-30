@@ -1,0 +1,84 @@
+"""Minimal Messages API client (stdlib only) with forced tool output and token accounting."""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import time
+import urllib.error
+import urllib.request
+
+API = "https://api.anthropic.com/v1/messages"
+
+
+class Budget(Exception):
+    pass
+
+
+class Claude:
+    def __init__(self, model: str, max_input_tokens: int = 600_000, log=None):
+        self.key = os.environ["ANTHROPIC_API_KEY"]
+        self.model = model
+        self.max_input = max_input_tokens
+        self.usage: list[dict] = []
+        self.log = log  # callable(step, request, response) for debugging artifacts
+
+    @property
+    def input_tokens(self) -> int:
+        return sum(u["input_tokens"] for u in self.usage)
+
+    @property
+    def output_tokens(self) -> int:
+        return sum(u["output_tokens"] for u in self.usage)
+
+    def call(self, step: str, system: str, content: list, tool: dict, max_tokens: int = 8000, model: str | None = None) -> dict:
+        """Send one user turn; force the model to answer by calling `tool`. Returns the tool input."""
+        if self.input_tokens > self.max_input:
+            raise Budget(f"input token budget {self.max_input} exceeded before {step}")
+        body = {
+            "model": model or self.model,
+            "max_tokens": max_tokens,
+            "system": system,
+            "messages": [{"role": "user", "content": content}],
+            "tools": [tool],
+            "tool_choice": {"type": "tool", "name": tool["name"]},
+        }
+        data = self._post(body)
+        u = data.get("usage", {})
+        self.usage.append({"step": step, "model": body["model"],
+                           "input_tokens": u.get("input_tokens", 0), "output_tokens": u.get("output_tokens", 0)})
+        if self.log:
+            self.log(step, {k: v for k, v in body.items() if k != "messages"}, data)
+        for block in data.get("content", []):
+            if block.get("type") == "tool_use":
+                return block["input"]
+        raise RuntimeError(f"{step}: no tool_use in response (stop_reason={data.get('stop_reason')})")
+
+    def _post(self, body: dict, tries: int = 5) -> dict:
+        payload = json.dumps(body).encode()
+        headers = {"x-api-key": self.key, "anthropic-version": "2023-06-01", "content-type": "application/json"}
+        for i in range(tries):
+            req = urllib.request.Request(API, data=payload, headers=headers, method="POST")
+            try:
+                with urllib.request.urlopen(req, timeout=600) as r:
+                    return json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="replace")[:500]
+                if e.code in (429, 500, 502, 503, 529) and i < tries - 1:
+                    time.sleep(min(60, 5 * 2 ** i))
+                    continue
+                raise RuntimeError(f"API {e.code}: {msg}") from None
+            except (urllib.error.URLError, TimeoutError):
+                if i < tries - 1:
+                    time.sleep(10)
+                    continue
+                raise
+        raise RuntimeError("unreachable")
+
+
+def image(jpeg: bytes) -> dict:
+    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(jpeg).decode()}}
+
+
+def text(s: str) -> dict:
+    return {"type": "text", "text": s}
