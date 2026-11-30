@@ -237,7 +237,7 @@ def step_read(run: Run, issue: kb.Issue, n: int, kind: str) -> list[dict]:
                     "Give photo boxes in percent of the tile they are in. Only report what you can actually read.")]
     regions = {}
     for name, region in run.tiles:
-        jpg = issue.image(page, kb.pct(region), "!1600,1600")
+        jpg = issue.image(page, kb.pct(region), kb.fit(page, region, 1600))
         (run.work / f"p{n:02d}-{name}.jpg").write_bytes(jpg)
         regions[name] = region
         content += [text(f"Tile {name}:"), image(jpg)]
@@ -310,7 +310,7 @@ def step_photos(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | Non
     ex, ey = max(0.0, x - mx), max(0.0, y - my)
     ew, eh = min(100.0 - ex, w + 2 * mx), min(100.0 - ey, h + 2 * my)
     wide = (round(ex, 2), round(ey, 2), round(ew, 2), round(eh, 2))
-    close = issue.image(page, kb.pct(wide), "!1400,1400")
+    close = issue.image(page, kb.pct(wide), kb.fit(page, wide, 1400))
     (run.work / f"photo-{slug}-wide.jpg").write_bytes(close)
     v = run.claude.call(
         f"5-photo-{slug}", "You crop pictures out of scanned newspaper pages precisely.",
@@ -331,6 +331,16 @@ def step_photos(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | Non
     (run.out / "img").mkdir(parents=True, exist_ok=True)
     (run.out / "img" / f"{slug}.jpg").write_bytes(to_jpeg(raw))
     return {"file": f"img/{slug}.jpg", "alt": ph.get("description") or story["headline_sv"]}
+
+
+def safe_photo(run: Run, issue: kb.Issue, story: dict, slug: str) -> dict | None:
+    """Photos are optional: any failure leaves the post without one and is logged."""
+    try:
+        return step_photos(run, issue, story, slug)
+    except (RuntimeError, OSError, ValueError) as e:
+        run.note(f"photo {slug}: failed, left out ({e})")
+        run.photo_checks.append({"slug": slug, "story_id": story["id"], "error": str(e)[:300]})
+        return None
 
 
 def step_guard(run: Run, post: dict, story: dict) -> dict:
@@ -403,7 +413,7 @@ def generate(date: str, model: str, tiles: str = "2x3", force: bool = False) -> 
             "headline": p["headline"].strip(),
             "dateline": "Editorial" if i == 4 else p["dateline"].strip(),
             "text": p["text"].strip(),
-            "photo": step_photos(run, issue, s, f"post{i + 1}"),
+            "photo": safe_photo(run, issue, s, f"post{i + 1}"),
             "hindsight": {"text": g["text"], "wiki": p["hindsight"]["wiki"]} if g["kept"] else None,
             "page": s["page"],
             "position": "editorial" if i == 4 else s.get("position", ""),

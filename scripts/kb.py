@@ -45,7 +45,7 @@ def get(url: str, accept: str | None = None, tries: int = 3, timeout: int = 60) 
                 return r.headers.get("Content-Type", ""), r.read()
         except urllib.error.HTTPError as e:
             if e.code < 500 and e.code != 429:
-                raise
+                raise RuntimeError(f"HTTP {e.code} for {url}") from None
             last = e
         except (urllib.error.URLError, TimeoutError) as e:
             last = e
@@ -153,4 +153,15 @@ def tiles(cols: int = 2, rows: int = 3, overlap: float = 0.06) -> list[tuple[str
 
 
 def pct(region: tuple[float, float, float, float]) -> str:
-    return "pct:" + ",".join(f"{v:g}" for v in region)
+    """IIIF percent region. Fixed-point so tiny values never become '1e-05'."""
+    return "pct:" + ",".join(f"{v:.3f}".rstrip("0").rstrip(".") for v in region)
+
+
+def fit(page: Page, region: tuple[float, float, float, float], max_px: int) -> str:
+    """IIIF size that fits within max_px but never exceeds the region's own pixel size.
+    (IIIF 3 servers may reject sizes that would upscale the region.)"""
+    if not page.width:
+        return f"!{max_px},{max_px}"
+    w = max(1, int(page.width * region[2] / 100))
+    h = max(1, int(page.height * region[3] / 100))
+    return f"!{min(max_px, w)},{min(max_px, h)}"
