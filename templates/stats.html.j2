@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>100 år sedan — back office</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Gelasio:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body class="stats">
@@ -53,26 +53,20 @@
   <section class="post panel">
     <h2>Per edition</h2>
     <div class="scroll"><table>
-      <thead><tr><th>Edition</th><th class="n">Tokens<br><small>in / out</small></th><th class="n">Cost</th><th class="n">Hindsight<br><small>kept · rewr. · drop.</small></th><th class="n">Visits <span class="tag sample">S</span></th></tr></thead>
+      <thead><tr><th>Edition</th><th class="n">Tokens<br><small>in / out</small></th><th class="n">Cost</th><th class="n">Hindsight<br><small>K/R/D</small></th><th class="n">Visits<br><small>sample</small></th></tr></thead>
       <tbody>
       {% for r in s.rows %}<tr>
         <td><a href="../{{ r.date }}/">{{ r.date_short }}</a>{% if not r.generated %}<br><small>hand-made</small>{% endif %}</td>
-        <td class="n">{% if r.tokens_in %}{{ (r.tokens_in/1000)|round|int }}k / {{ (r.tokens_out/1000)|round|int }}k{% else %}–{% endif %}</td>
+        <td class="n">{% if r.tokens_in %}{{ (r.tokens_in/1000)|round|int }}k/{{ (r.tokens_out/1000)|round|int }}k{% else %}–{% endif %}</td>
         <td class="n">{% if r.cost is not none %}${{ "%.2f"|format(r.cost) }}{% else %}–{% endif %}</td>
-        <td class="n">{% if r.generated %}{{ r.kept }} · {{ r.rewritten }} · {{ r.dropped }}{% else %}–{% endif %}</td>
+        <td class="n">{% if r.generated %}{{ r.kept }}/{{ r.rewritten }}/{{ r.dropped }}{% else %}–{% endif %}</td>
         <td class="n">{{ r.visits }}</td>
       </tr>{% endfor %}
       </tbody>
     </table></div>
+    <p class="cap">K/R/D: Hindsight notes kept, rewritten, dropped.</p>
   </section>
 
-  <section class="post panel">
-    <h2>Where visitors come from <span class="tag sample">Sample</span></h2>
-    <ul class="refs">
-      {% set top = s.visits.referrers[0].visits or 1 %}
-      {% for r in s.visits.referrers %}<li><span>{{ r.name }}</span><i style="width:{{ (r.visits / top * 100)|round(1) }}%"></i><b>{{ r.visits }}</b></li>{% endfor %}
-    </ul>
-  </section>
 
   <footer>
     Cost is tokens logged per run × list price ({% for m, p in s.prices.items() %}{{ m }}: ${{ "%.0f"|format(p[0]) }} in / ${{ "%.0f"|format(p[1]) }} out per million tokens{% endfor %}). Hosting and the daily GitHub Actions runs are free for a public repo, so model calls are the whole running cost.

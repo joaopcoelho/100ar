@@ -2,7 +2,7 @@
 
 Real: cost, tokens, hindsight-guard and photo-check results, read from each
 edition's meta (written by generate.py).
-Sample: visits and referrers. No analytics is connected; sample_visits() makes
+Sample: visits. No analytics is connected; sample_visits() makes
 deterministic placeholder numbers so the page shows how monitoring would look.
 Replace it with a real source (e.g. an analytics API) to make them real.
 """
@@ -54,13 +54,11 @@ def sample_visits(today: dt.date, editions: list, days: int = 14) -> dict:
     total = sum(x["visits"] for x in daily)
     weights = [rng.uniform(0.5, 1.5) for _ in editions]
     per_edition = {e["date"]: round(total * w / sum(weights)) for e, w in zip(editions, weights)}
-    refs = [("Direct / shared links", 0.46), ("LinkedIn", 0.24), ("Slack", 0.18), ("GitHub", 0.07), ("Other", 0.05)]
     return {
         "daily": daily,
         "last7": sum(x["visits"] for x in daily[-7:]),
         "total": total,
         "per_edition": per_edition,
-        "referrers": [{"name": n, "visits": round(total * s)} for n, s in refs],
     }
 
 
