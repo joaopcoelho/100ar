@@ -28,7 +28,11 @@ SEARCH = "https://tidningar.kb.se/search?q=%22svenska%20dagbladet%22&from={d}&to
 
 
 def get(url, accept=None, n=200_000):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Accept": accept} if accept else {})})
+    # KB's image server returns a placeholder PNG unless the request comes "from" its viewer.
+    headers = {"User-Agent": UA, "Referer": "https://tidningar.kb.se/"}
+    if accept:
+        headers["Accept"] = accept
+    req = urllib.request.Request(url, headers=headers)
     t = time.time()
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
