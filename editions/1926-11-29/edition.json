@@ -1,0 +1,305 @@
+{
+  "date": "1926-11-29",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 325,
+    "price": "15 öre",
+    "tidningar_id": "n603ml401chrpm1",
+    "dark_id": "dark-26623"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Photo of the railway embankment being cut through, workers standing at large rock face"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-4",
+      "headline": "🚆 Älvsjö station gets a traffic tunnel to replace the footbridge",
+      "dateline": "Stockholm",
+      "text": "🚆 A tunnel under the tracks at Älvsjö is to replace the much-criticised footbridge, and \"the terrible stair construction disappears\". Work is expected to finish next autumn.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Photo of the railway embankment being cut through, workers standing at large rock face"
+      },
+      "page": 3,
+      "position": "top right and centre",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "🗳️ Danish election campaign in its final days",
+      "dateline": "Copenhagen",
+      "text": "🗳️ Meetings are held across Denmark and speeches go out on the radio nightly before Thursday's vote. The outcome is \"highly uncertain\".",
+      "hindsight": {
+        "text": "Social Democrat Thorvald Stauning, Denmark's prime minister in 1924–26, returned to the post in 1929 and held it until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning"
+      },
+      "page": 3,
+      "position": "left",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "🏛️ Finland's Kallio government falls, and nobody knows who did it",
+      "dateline": "Helsingfors",
+      "text": "🏛️ \"Who toppled the government is a riddle\". The Agrarian–Coalition coalition was held together mostly by hostility to the Swedes, and a government of politicians is expected next.",
+      "hindsight": {
+        "text": "Tanner's minority socialist government passed social reforms including a liberal amnesty law, reduced duties on imported foods, and pension and health insurance laws.",
+        "wiki": "https://en.wikipedia.org/wiki/Väinö_Tanner"
+      },
+      "page": 3,
+      "position": "centre",
+      "hot": true
+    },
+    {
+      "id": "p9-2",
+      "headline": "✊ Strike and boycott of foreigners threaten Hankow",
+      "dateline": "Hankow",
+      "text": "✊ British subjects telegraph for stronger protection and the French report an incident. The Peking cabinet is about to resign.",
+      "hindsight": {
+        "text": "The Northern Expedition ended in 1928 with China nominally reunified under the Nationalist government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition"
+      },
+      "page": 9,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "💸 Editorial: Gustav Cassel finds foreign worries about the krona unnecessary",
+      "dateline": "Editorial",
+      "text": "💸 Sweden's balance of payments and capital exports give no cause for alarm over the krona's fall abroad, and the Riksbank need not raise its discount rate.",
+      "hindsight": {
+        "text": "A 1945 obituary in the American Economic Review called Cassel the \"dean of Swedish economists.\"",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Tegnérsgatan death.",
+        "text": "Police rule the wholesaler's death \"pure accident\" and let Miss Björklund leave the criminal police station.",
+        "page": 3
+      },
+      {
+        "lead": "Quack spreads disease.",
+        "text": "A quack called in instead of a vet carries foot-and-mouth disease from one Jönköping county farm to another.",
+        "page": 24
+      },
+      {
+        "lead": "King Bore arrives.",
+        "text": "Stockholm children crowd Riddarfjärden asking \"Has the aeroplane come?\" as the winter king arrives, and sweets are thrown from a following car.",
+        "page": 10
+      },
+      {
+        "lead": "Prince joins O. D.",
+        "text": "Prince Sigvard is to be admitted to Uppsala's student association O. D. at a Stor-O. D. at Gillet.",
+        "page": 24
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-11-30T19:22:03+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      24,
+      10,
+      7,
+      9
+    ],
+    "tokens": {
+      "input": 194338,
+      "output": 21655,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20517,
+          "output_tokens": 987
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2067
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 1816
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2616
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3574
+        },
+        {
+          "step": "2-read-p07",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3072
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2835
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21151,
+          "output_tokens": 3196
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1221,
+          "output_tokens": 101
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2698,
+          "output_tokens": 129
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3356,
+          "output_tokens": 124
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3110,
+          "output_tokens": 289
+        },
+        {
+          "step": "4-guard-p9-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15714,
+          "output_tokens": 198
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2648,
+          "output_tokens": 651
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-4",
+        "claim": "Älvsjö later became home to Stockholm's big exhibition grounds, with the Stockholm International Fairs opening there in 1971.",
+        "wiki": "https://en.wikipedia.org/wiki/Älvsjö",
+        "kept": false,
+        "rewritten": false,
+        "supported": false,
+        "quote": "",
+        "reason": "The article says Älvsjö has the biggest rentable facility in northern Europe, Stockholm International Fairs, but it gives no opening year and does not mention 1971, so the specific claim is not supported.",
+        "claim_year": 1971,
+        "rewrite_rejected": null
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Social Democrat Thorvald Stauning, Denmark's prime minister in 1924–26, returned to the post in 1929 and held it until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He served as prime minister from 1924 to 1926 and again from 1929 until his death in 1942.",
+        "reason": "The article states Stauning was prime minister 1924–1926 and again from 1929 until his death in 1942, which matches the claim and occurred after the 1926 newspaper date.",
+        "claim_year": 1929,
+        "text": "Social Democrat Thorvald Stauning, Denmark's prime minister in 1924–26, returned to the post in 1929 and held it until his death in 1942."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Weeks later Väinö Tanner formed a Social Democratic minority government, Finland's first.",
+        "wiki": "https://en.wikipedia.org/wiki/Väinö_Tanner",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Tanner's minority socialist government passed a series of important social reforms during its time in office, which included a liberal amnesty law, reduced duties on imported foods, and pension and health insurance laws.",
+        "reason": "The article says Tanner was Prime Minister in 1926–1927 and led a minority socialist government, but it gives no date for the cabinet's formation, so it does not say he formed it 'weeks later' after November 1926. It also never calls it Finland's first Social Democratic minority government. The closest statement is that the Social Democrats were trusted to form a minority government less than 10 years after the civil war.",
+        "claim_year": 1926,
+        "text": "Tanner's minority socialist government passed social reforms including a liberal amnesty law, reduced duties on imported foods, and pension and health insurance laws.",
+        "year": 1927
+      },
+      {
+        "story_id": "p9-2",
+        "claim": "The Northern Expedition ended in 1928 with China nominally reunified under the Nationalist government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Zhang Xueliang officially declared his allegiance to the nationalist government in Nanjing on 29 December 1928, marking the formal end of the Northern Expedition, and the reunification of China.",
+        "reason": "The article states the Northern Expedition formally ended in December 1928 with Zhang Xueliang's allegiance to the Nanjing nationalist government, marking China's reunification. It also says the country remained de facto divided, which fits the 'nominally' wording. The event is after the 1926 newspaper date.",
+        "claim_year": 1928,
+        "text": "The Northern Expedition ended in 1928 with China nominally reunified under the Nationalist government."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Cassel became known for purchasing power parity, his theory for explaining exchange rates.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "A 1945 obituary of Cassel in the American Economic Review described Cassel as the \"dean of Swedish economists.\"",
+        "reason": "The article says Cassel is perhaps best known through Keynes's 1923 Tract on Monetary Reform, where he raised purchasing power parity. That is before the 1926 newspaper date, so it is not hindsight. It also says PPP was not really a positive theory of exchange rate determination but normative policy advice about fixing exchange rates, which contradicts the claim.",
+        "claim_year": 1923,
+        "text": "A 1945 obituary in the American Economic Review called Cassel the \"dean of Swedish economists.\"",
+        "year": 1945
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-4",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 21.0,
+        "y": 18.3,
+        "w": 70.5,
+        "h": 62.7,
+        "reason": "The photo of the railway embankment cut through, with workers at a large rock face, sits under the masthead and above the caption 'Järnvägsbanken genombrytes.' The box covers the framed photo only and leaves out the caption and headline."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26623 nr 325, 24 pages, viewer id n603ml401chrpm1",
+      "map: read pages [3, 4, 24, 10, 7, 9]",
+      "read p3: 11 items, 2 with photo",
+      "read p4: 12 items, 0 with photo",
+      "read p24: 15 items, 3 with photo",
+      "read p10: 23 items, 7 with photo",
+      "read p7: 18 items, 7 with photo",
+      "read p9: 20 items, 1 with photo",
+      "post 1: 🚆 Älvsjö station gets a traffic tunnel to replace the footbridge | photo yes | hindsight DROPPED (The article says Älvsjö has the biggest rentable facility in northern Europe, Stockholm International Fairs, but it gives no opening year and does not mention 1971, so the specific claim is not supported.)",
+      "post 2: 🗳️ Danish election campaign in its final days | photo no | hindsight kept",
+      "post 3: 🏛️ Finland's Kallio government falls, and nobody knows who did it | photo no | hindsight rewritten from article",
+      "post 4: ✊ Strike and boycott of foreigners threaten Hankow | photo no | hindsight kept",
+      "post 5: 💸 Editorial: Gustav Cassel finds foreign worries about the krona unnecessary | photo no | hindsight rewritten from article"
+    ]
+  }
+}
