@@ -188,7 +188,7 @@ def main():
         import build
         build.main()
         html = (ROOT / "_site" / DATE / "index.html").read_text()
-        assert "👑 Astrid" in html and f"tidningar.kb.se/{TID}/part/1/page/3" in html and "javascript:" not in html
+        assert "Astrid" in html and "👑" not in html and f"tidningar.kb.se/{TID}/part/1/page/3" in html and "javascript:" not in html
         print("OK: offline pipeline + render")
 
         # enrichment failures must not fail the edition
