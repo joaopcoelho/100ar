@@ -1,0 +1,325 @@
+{
+  "date": "1926-12-02",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 328,
+    "price": "15 öre",
+    "tidningar_id": "tc58sr951qnksv4",
+    "dark_id": "dark-26627"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Photo of the bear cage at Skansen with tall bars, a bear visible behind them on rocky ground"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-3",
+      "headline": "Girl loses hand at Skansen bear cage",
+      "dateline": "Stockholm",
+      "text": "Opera director Forsell's little daughter loses her right hand to the bear's claws. The paper demands \"strong bars instead of inadequate barriers\" as public opinion is outraged.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Photo of the bear cage at Skansen with tall bars, a bear visible behind them on rocky ground"
+      },
+      "hindsight": {
+        "text": "Skansen today still keeps brown bears among its Nordic wildlife.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "Denmark's Socialist government faces its end",
+      "dateline": "Copenhagen",
+      "text": "Little election spirit is visible in the city, while a bourgeois advance is expected. Staunings government depends on the radical party.",
+      "hindsight": {
+        "text": "Stauning returned as Danish prime minister in 1929 and led the country until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p11-1",
+      "headline": "Two training aircraft collide near Malmslätt",
+      "dateline": "Linköping",
+      "text": "Two Tummeliten planes meet over the Malmen field. One crashes burning and kills cadet Sven Nybom, while the other lands damaged.",
+      "photo": {
+        "file": "img/post3.jpg",
+        "alt": "Portrait of Furir Nybom in flying gear standing in front of an aircraft marked 017"
+      },
+      "hindsight": {
+        "text": "Malmen is now home to the Swedish Air Force Museum.",
+        "wiki": "https://en.wikipedia.org/wiki/Malmen_Air_Base"
+      },
+      "page": 11,
+      "position": "top left",
+      "hot": false
+    },
+    {
+      "id": "p3-10",
+      "headline": "Secrecy row over City Hall's Golden Hall",
+      "dateline": "Stockholm",
+      "text": "Mayor Lindhagen and others criticise a commission to alter the \"Mälardrottningen\" decoration, given without public decision. \"The enlightened despotism seems not enlightened.\"",
+      "page": 3,
+      "position": "bottom right",
+      "hot": false
+    },
+    {
+      "id": "p5-1",
+      "headline": "Editorial: Trygger elected university chancellor",
+      "dateline": "Editorial",
+      "text": "A press review asks what the post means politically and what the party leader's role in the Riksdag matters. Trygger says he is glad of the academic trust shown him.",
+      "hindsight": {
+        "text": "Ernst Trygger died in 1943 at the age of 85 after complications from a broken leg.",
+        "wiki": "https://en.wikipedia.org/wiki/Ernst_Trygger"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Sabre out, baton in.",
+        "text": "Stockholm police get a baton from 15 December, while the sabre stays as a kind of badge of rank.",
+        "page": 3
+      },
+      {
+        "lead": "Reindeer versus hay.",
+        "text": "Lapps and settlers at Jukkasjärvi fall out after reindeer trample the settlers' hay, and hay barns are proposed.",
+        "page": 5
+      },
+      {
+        "lead": "Honest people polish.",
+        "text": "Röda Björn metal polish: honest people have gleaming name plates.",
+        "page": 11
+      },
+      {
+        "lead": "15,000 Christmas women.",
+        "text": "A record number are recruited to sell the Julemman for the poor, up from 12,000 last year.",
+        "page": 3
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-02T00:31:41+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      5,
+      6,
+      11,
+      10,
+      20
+    ],
+    "tokens": {
+      "input": 179194,
+      "output": 20655,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17217,
+          "output_tokens": 833
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2050
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3029
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2044
+        },
+        {
+          "step": "2-read-p11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2654
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2974
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3058
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21172,
+          "output_tokens": 2785
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2167,
+          "output_tokens": 208
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3171,
+          "output_tokens": 148
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3263,
+          "output_tokens": 113
+        },
+        {
+          "step": "4-guard-p11-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1478,
+          "output_tokens": 124
+        },
+        {
+          "step": "5-photo-post3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1748,
+          "output_tokens": 119
+        },
+        {
+          "step": "4-guard-p3-10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2733,
+          "output_tokens": 100
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2323,
+          "output_tokens": 416
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-3",
+        "claim": "Skansen today still keeps brown bears among its Nordic wildlife.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "There is also an open-air zoo containing a wide range of Scandinavian animals including the brown bear, moose, grey seal, Eurasian lynx,  Arctic fox, otter, reindeer, harbour seal, Eurasian eagle owl, great grey owl and wolverine, as well as some non-Scandinavian animals.",
+        "reason": "The article states in the present tense that Skansen's open-air zoo contains Scandinavian animals including the brown bear, which supports the claim that Skansen still keeps brown bears today, well after 1926.",
+        "claim_year": 2026,
+        "text": "Skansen today still keeps brown bears among its Nordic wildlife."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Stauning returned as Danish prime minister in 1929 and led the country until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He served as prime minister from 1924 to 1926 and again from 1929 until his death in 1942.",
+        "reason": "The article states directly that Stauning was prime minister again from 1929 until his death in 1942, which happened after the December 1926 newspaper date.",
+        "claim_year": 1929,
+        "text": "Stauning returned as Danish prime minister in 1929 and led the country until his death in 1942."
+      },
+      {
+        "story_id": "p11-1",
+        "claim": "Malmen is now home to the Swedish Air Force Museum.",
+        "wiki": "https://en.wikipedia.org/wiki/Malmen_Air_Base",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Swedish Air Force Museum is located on the airbase.",
+        "reason": "The article states the Swedish Air Force Museum is located on the Malmen airbase, which matches the claim that Malmen is now home to the museum. It is an ongoing present-day state, so it counts as after 1926.",
+        "claim_year": 2026,
+        "text": "Malmen is now home to the Swedish Air Force Museum."
+      },
+      {
+        "story_id": "p3-10",
+        "claim": "The Queen of Lake Mälaren still presides over the Golden Hall's mosaic walls in Stockholm City Hall.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+        "kept": false,
+        "rewritten": false,
+        "supported": false,
+        "quote": "",
+        "reason": "The article mentions the Golden Hall and its mosaics but never mentions the 'Queen of Lake Mälaren' (Mälardrottningen) figure or says that it still presides over the hall today.",
+        "claim_year": 2026,
+        "rewrite_rejected": null
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "Ernst Trygger led the Conservatives until 1934 and died in 1943.",
+        "wiki": "https://en.wikipedia.org/wiki/Ernst_Trygger",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Ernst Trygger died in 1943, at the age of 85, from complications after having broken his leg.",
+        "reason": "The article gives Trygger's death in 1943 correctly, but says he led the National Party from 1913 to 1933, not until 1934. The claim's leadership date is therefore wrong.",
+        "claim_year": 1943,
+        "text": "Ernst Trygger died in 1943 at the age of 85 after complications from a broken leg.",
+        "year": 1943
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-3",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.2,
+        "y": 19.6,
+        "w": 81.8,
+        "h": 65.6,
+        "reason": "The photo of the bear cage with tall vertical bars and rocky ground sits directly above its caption and the story headline. It is cropped at the right edge of the close-up. The box runs from the frame's left edge to the close-up's right edge, and from the top frame line to the bottom frame line above the caption."
+      },
+      {
+        "slug": "post3",
+        "story_id": "p11-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 52.1,
+        "y": 18.3,
+        "w": 13.6,
+        "h": 44.1,
+        "reason": "The photo of Furir Nybom in flying gear in front of an aircraft marked 017 sits above its caption 'Furir Nybom.' The box covers the picture only, not the caption or surrounding text."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26627 nr 328, 20 pages, viewer id tc58sr951qnksv4",
+      "map: read pages [3, 5, 6, 11, 10, 20]",
+      "read p3: 11 items, 2 with photo",
+      "read p5: 20 items, 3 with photo",
+      "read p6: 12 items, 1 with photo",
+      "read p11: 15 items, 2 with photo",
+      "read p10: 17 items, 5 with photo",
+      "read p20: 20 items, 1 with photo",
+      "post 1: Girl loses hand at Skansen bear cage | photo yes | hindsight kept",
+      "post 2: Denmark's Socialist government faces its end | photo no | hindsight kept",
+      "post 3: Two training aircraft collide near Malmslätt | photo yes | hindsight kept",
+      "post 4: Secrecy row over City Hall's Golden Hall | photo no | hindsight DROPPED (The article mentions the Golden Hall and its mosaics but never mentions the 'Queen of Lake Mälaren' (Mälardrottningen) figure or says that it still presides over the hall today.)",
+      "post 5: Editorial: Trygger elected university chancellor | photo no | hindsight rewritten from article"
+    ]
+  }
+}
