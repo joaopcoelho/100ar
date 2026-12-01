@@ -1,0 +1,309 @@
+{
+  "date": "1926-12-01",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 327,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26630"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Portrait photographs of Axel Gauffin, Isaac Grünewald, O. Hjortzberg and Ewald Dahlskog, shown side by side"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-2",
+      "headline": "Artists split over changing Forseth's Mälardrottning",
+      "dateline": "Stockholm",
+      "text": "Proposed changes to the Mälardrottning in the Stadshuset Golden Hall start a debate. Grünewald says an approved work should not be altered, Dahlskog opposes recomposing it, and Dr Gauffin wants guarantees that a new work would be better.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Portrait photographs of Axel Gauffin, Isaac Grünewald, O. Hjortzberg and Ewald Dahlskog, shown side by side"
+      },
+      "hindsight": {
+        "text": "The Golden Hall's mosaics, made of more than 18 million tiles, were executed by the Berlin firm Puhl & Wagner.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Hall"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "Bear at Skansen tears off a small girl's hand",
+      "dateline": "Stockholm",
+      "text": "A five-year-old, daughter of opera chief John Forsell, is hurt when left unattended by her nurse, and her arm is amputated at Sabbatsberg. Intendant Behm says Skansen's public safety is the best in Europe.",
+      "hindsight": {
+        "text": "Skansen became an independent organisation in 1963, having been part of the Nordic Museum.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-3",
+      "headline": "Masked man tries to rob bank messenger at Jönköping station",
+      "dateline": "Jönköping",
+      "text": "He throws formalin in the face of a porter carrying 65,000 kr, but the robbery fails and he escapes by car. A suspect chased through Västergötland turns out to be innocent.",
+      "hindsight": {
+        "text": "Nash, the make of car the getaway vehicle resembled, merged with Hudson in 1954 to form American Motors.",
+        "wiki": "https://en.wikipedia.org/wiki/Nash_Motors"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p3-9",
+      "headline": "Malmö corset factory strike turns violent",
+      "dateline": "Malmö",
+      "text": "Mayor Linders proposes an arbitration board, which this paper calls entirely uncalled for. A chauffeur at the factory is beaten and stones are thrown at the building.",
+      "hindsight": {
+        "text": "Swedish labour disputes were later channelled into collective bargaining by the 1938 Saltsjöbaden Agreement.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement"
+      },
+      "page": 3,
+      "position": "bottom right",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: municipal multi-tasking \"can no longer be tolerated\"",
+      "dateline": "Editorial",
+      "text": "Many Stockholm councillors hold a large number of municipal posts at once, and the paper wants the practice to end. One member is reported to hold over twenty assignments.",
+      "hindsight": {
+        "text": "Stockholm's city council today has 101 members.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Council"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 10,
+    "items": [
+      {
+        "lead": "Tailcoats return.",
+        "text": "The Paris Opera reinstates evening dress in the stalls on three evenings a week, after German tourists in knickerbockers are turned away.",
+        "page": 10
+      },
+      {
+        "lead": "Belgian medals.",
+        "text": "King Albert sends orders and medals to Stockholm police officials, including police chief Hårleman, after his visit.",
+        "page": 10
+      },
+      {
+        "lead": "Manure wanted.",
+        "text": "The Svea artillery regiment invites tenders for its stable manure, due by 1 pm on 7 December.",
+        "page": 4
+      },
+      {
+        "lead": "Fem öre.",
+        "text": "A man cannot borrow five öre for a tram ticket from any friend and ends up lending money himself.",
+        "page": 10
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-01T08:55:03+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      26,
+      4,
+      8,
+      2,
+      10
+    ],
+    "tokens": {
+      "input": 200319,
+      "output": 23465,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 28743,
+          "output_tokens": 1177
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2015
+        },
+        {
+          "step": "2-read-p26",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2945
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3594
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2197
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3108
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3494
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23192,
+          "output_tokens": 3399
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2779,
+          "output_tokens": 299
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2515,
+          "output_tokens": 152
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2158,
+          "output_tokens": 543
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 11322,
+          "output_tokens": 141
+        },
+        {
+          "step": "4-guard-p3-9",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2086,
+          "output_tokens": 274
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3603,
+          "output_tokens": 127
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-2",
+        "claim": "Forseth's golden mosaic still dominates the Golden Hall of Stockholm City Hall, where the Nobel Prize ball is held.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "They were executed by the Berlin, Germany, firm of Puhl & Wagner (Gottfried Heinersdorff), after nine years of negotiations by Gottfried Heinersdorff (1883–1941) for the commission.",
+        "reason": "The article says the Golden Hall is named after its decorative mosaics of more than 18 million tiles and that the Nobel banquet is held in the Blue Hall. It never mentions Forseth, his Mälardrottning, or that his mosaic dominates the Golden Hall. It also places the Nobel banquet in the Blue Hall, not the Golden Hall, so the claim is not stated.",
+        "claim_year": 2026,
+        "text": "The Golden Hall's mosaics, made of more than 18 million tiles, were executed by the Berlin firm Puhl & Wagner.",
+        "year": 2026
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Skansen, opened in 1891, is regarded as the world's first open-air museum and still keeps Nordic animals.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Skansen was originally a part of the Nordic Museum, but became an independent organisation in 1963.",
+        "reason": "The article calls Skansen the oldest open-air museum in Sweden, not the world's first. It says only that Skansen became the model for other early open-air museums in Scandinavia and later ones elsewhere. It does confirm the 1891 opening and the Scandinavian animals, but not the 'world's first' part of the claim.",
+        "claim_year": 2026,
+        "text": "Skansen became an independent organisation in 1963, having been part of the Nordic Museum.",
+        "year": 1963
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Nash, the make of car the getaway vehicle resembled, merged with Hudson in 1954 to form American Motors.",
+        "wiki": "https://en.wikipedia.org/wiki/Nash_Motors",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In January 1954, Nash announced the acquisition of the Hudson Motor Car Company as a friendly merger, creating American Motors Corporation (AMC).",
+        "reason": "The article states that Nash and Hudson merged in 1954 to form American Motors Corporation, which matches the claim. The event is also after the 1926 newspaper date.",
+        "claim_year": 1954,
+        "text": "Nash, the make of car the getaway vehicle resembled, merged with Hudson in 1954 to form American Motors."
+      },
+      {
+        "story_id": "p3-9",
+        "claim": "Swedish labour disputes were later channelled into collective bargaining by the 1938 Saltsjöbaden Agreement.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Saltsjöbaden Agreement (Swedish: Saltsjöbadsavtalet) is a Swedish collective agreement signed between the Swedish Trade Union Confederation (Swedish: Landsorganisationen, LO) and the Swedish Employers Association (Swedish: Svenska arbetsgivareföreningen, SAF) on 20 December 1938 that has become a model for other agreements.",
+        "reason": "The article states the Saltsjöbaden Agreement, a collective agreement between LO and SAF, was signed in 1938, after the 1926 newspaper date, and that it ended a period of unregulated conflict and set rules on industrial action. This supports the claim that labour disputes were channelled into collective bargaining.",
+        "claim_year": 1938,
+        "text": "Swedish labour disputes were later channelled into collective bargaining by the 1938 Saltsjöbaden Agreement."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Stockholm's city council today has 101 members.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Council",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The municipality is governed by a Municipal assembly (kommunfullmäktige) with 101 members.",
+        "reason": "The article states in the present tense that Stockholm's municipal assembly has 101 members, which matches the claim that the council has 101 members today. That is later than the 1926 newspaper date.",
+        "claim_year": 2026,
+        "text": "Stockholm's city council today has 101 members."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.8,
+        "y": 20.5,
+        "w": 80.2,
+        "h": 60.5,
+        "reason": "Row of four portrait photographs (Gauffin, Grünewald, Hjortzberg, Dahlskog) above the caption; the box spans from the left edge of the first portrait to the right edge of the close-up, where the fourth is cut off, and from the top of the heads to the bottom rule under the photos."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26630 nr 327, 34 pages, viewer id None",
+      "map: read pages [3, 26, 4, 8, 2, 10]",
+      "read p3: 12 items, 1 with photo",
+      "read p26: 19 items, 1 with photo",
+      "read p4: 23 items, 4 with photo",
+      "read p8: 12 items, 4 with photo",
+      "read p2: 21 items, 2 with photo",
+      "read p10: 20 items, 8 with photo",
+      "post 1: Artists split over changing Forseth's Mälardrottning | photo yes | hindsight rewritten from article",
+      "post 2: Bear at Skansen tears off a small girl's hand | photo no | hindsight rewritten from article",
+      "post 3: Masked man tries to rob bank messenger at Jönköping station | photo no | hindsight kept",
+      "post 4: Malmö corset factory strike turns violent | photo no | hindsight kept",
+      "post 5: Editorial: municipal multi-tasking \"can no longer be tolerated\" | photo no | hindsight kept"
+    ]
+  }
+}
