@@ -1,0 +1,309 @@
+{
+  "date": "1926-12-03",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 329,
+    "price": "15 öre",
+    "tidningar_id": "sb47rq841bwwtzx",
+    "dark_id": "dark-26626"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Facsimile of the handwritten musical manuscript of Hör oss, Svea"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-8",
+      "headline": "Wennerberg's \"Hör oss, Svea\" manuscript saved from export to America",
+      "dateline": "Stockholm",
+      "text": "Singers collected money through Svenska flaggans dag and the Swedish Singers' Association to buy the original manuscript. It goes to the library of the Royal Academy of Music, and a facsimile is printed.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Facsimile of the handwritten musical manuscript of Hör oss, Svea"
+      },
+      "hindsight": {
+        "text": "Svenska flaggans dag, 6 June, became Sweden's National Day in 1983 and a public holiday in 2005.",
+        "wiki": "https://en.wikipedia.org/wiki/National_Day_of_Sweden"
+      },
+      "page": 3,
+      "position": "right and bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "Police chief promises thorough inquiry into Skansen's bear cages",
+      "dateline": "Stockholm",
+      "text": "After the accident, the Nordic Museum's board is to be consulted, and the press wants better protection. Zoos in Copenhagen, Berlin and London are cited, and London's Regent's Park pit is built in Hagenbeck style.",
+      "hindsight": {
+        "text": "In July 1956, forty-five rhesus monkeys escaped from Hagenbeck's zoo and ran wild in Hamburg.",
+        "wiki": "https://en.wikipedia.org/wiki/Tierpark_Hagenbeck"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-4",
+      "headline": "Catastrophe for the Radicals in the Danish election",
+      "dateline": "Copenhagen",
+      "text": "All other parties gain votes, Stauning is expected to fall, and a Left and Conservative majority is considered certain. Grey weather, a subdued turnout and crowds on Rådhusplatsen mark election night.",
+      "hindsight": {
+        "text": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "Match trust may run the French monopoly",
+      "dateline": "Business",
+      "text": "Talks between Swedish Match and French interests have gone on for about two years, and French match workers oppose the plan. In Paris, Poincaré refuses to discuss it, and the Chamber votes 392 to 135 to postpone a debate.",
+      "hindsight": {
+        "text": "Ivar Kreuger's match empire collapsed after he died in Paris in 1932.",
+        "wiki": "https://en.wikipedia.org/wiki/Ivar_Kreuger"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: \"A demand\" for safety at Skansen",
+      "dateline": "Editorial",
+      "text": "After a five-year-old girl lost a hand to a bear, the paper says protective barriers would cost only a few hundred kronor. \"The latest accident must also be the last.\"",
+      "hindsight": {
+        "text": "Skansen became an independent organisation in 1963.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Loco master confesses.",
+        "text": "A Jönköping railwayman admits planning to rob the bank messenger, with a wig, disguise and a formalin squirt; \"courage failed him at the decisive moment.\"",
+        "page": 3
+      },
+      {
+        "lead": "Gentleman thieves arrested.",
+        "text": "Two respected Aalborg citizens, a currency exchange owner and a wholesaler, are held for stealing leather, watches and more.",
+        "page": 12
+      },
+      {
+        "lead": "Chaplin's wife leaves.",
+        "text": "Mrs Chaplin walks out of the Hollywood villa with her two children after a serious quarrel, less than a year after the wedding.",
+        "page": 22
+      },
+      {
+        "lead": "Terrier gets compartment.",
+        "text": "An Englishman has a car built with a special dog compartment so his terrier can ride along in his Hispano Suiza.",
+        "page": 10
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-03T05:40:03+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      15,
+      22,
+      10,
+      12
+    ],
+    "tokens": {
+      "input": 192685,
+      "output": 22872,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18867,
+          "output_tokens": 769
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2201
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2474
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2700
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3064
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3197
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2489
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21651,
+          "output_tokens": 3944
+        },
+        {
+          "step": "4-guard-p3-8",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1571,
+          "output_tokens": 138
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2963,
+          "output_tokens": 120
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3394,
+          "output_tokens": 674
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3306,
+          "output_tokens": 118
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 14851,
+          "output_tokens": 226
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2158,
+          "output_tokens": 758
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-8",
+        "claim": "Svenska flaggans dag, 6 June, became Sweden's National Day in 1983 and a public holiday in 2005.",
+        "wiki": "https://en.wikipedia.org/wiki/National_Day_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "It was officially named the Swedish National Day by the Swedish parliament in 1983, and became a public holiday in 2005.",
+        "reason": "The article states that the day, previously celebrated only as Swedish Flag Day, was named National Day in 1983 and became a public holiday in 2005. Both events are after the 1926 newspaper date.",
+        "claim_year": 2005,
+        "text": "Svenska flaggans dag, 6 June, became Sweden's National Day in 1983 and a public holiday in 2005."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Carl Hagenbeck pioneered barless, moated enclosures that became the model for modern zoo design.",
+        "wiki": "https://en.wikipedia.org/wiki/Tierpark_Hagenbeck",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In July 1956, forty five rhesus monkeys escaped from the zoo and ran wild in Hamburg.",
+        "reason": "The article says Hagenbeck created panorama exhibits with hidden moats in the 1890s and built his moated zoo in 1907, and that it was the first to use open enclosures with moats. Those events all came before the 1926 newspaper date, so they are not hindsight. The article also never says the design became the model for modern zoo design; it says only that the design was a popular success.",
+        "claim_year": 1907,
+        "text": "In July 1956, forty-five rhesus monkeys escaped from Hagenbeck's zoo and ran wild in Hamburg.",
+        "year": 1956
+      },
+      {
+        "story_id": "p3-4",
+        "claim": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He served as prime minister from 1924 to 1926 and again from 1929 until his death in 1942.",
+        "reason": "The article states directly that Stauning served as prime minister again from 1929 until his death in 1942, which is after the 1926 newspaper date and matches the claim.",
+        "claim_year": 1929,
+        "text": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942."
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "Ivar Kreuger's match empire collapsed after he died in Paris in 1932.",
+        "wiki": "https://en.wikipedia.org/wiki/Ivar_Kreuger",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Kreuger's death precipitated the Kreuger Crash which hit investors and companies worldwide, but particularly hard in the United States and Sweden.",
+        "reason": "The article says Kreuger was found dead in his Paris flat in March 1932, and that his financial empire collapsed in the Kreuger Crash that followed his death. Both events came after December 1926. The claim says the whole match empire collapsed, but the article notes Swedish Match recovered shortly after the crash. Even so, the collapse of the empire (Kreuger & Toll went bankrupt, IMCO did not survive) is stated.",
+        "claim_year": 1932,
+        "text": "Ivar Kreuger's match empire collapsed after he died in Paris in 1932."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Skansen, the world's first open-air museum, still keeps brown bears among its Nordic animals today.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Skansen was originally a part of the Nordic Museum, but became an independent organisation in 1963.",
+        "reason": "The article says the open-air zoo contains the brown bear, but it calls Skansen only the oldest open-air museum and zoo in Sweden. It never says it is the world's first open-air museum, so the claim as worded is not fully stated.",
+        "claim_year": 2026,
+        "text": "Skansen became an independent organisation in 1963.",
+        "year": 1963
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-8",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.5,
+        "y": 20.5,
+        "w": 62,
+        "h": 68.5,
+        "reason": "The facsimile of the handwritten musical score sits between the two rules under the top text and above the blank area at the bottom. Its edges run from about x=237 to x=988 and y=288 to y=1200 in pixels."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26626 nr 329, 22 pages, viewer id sb47rq841bwwtzx",
+      "map: read pages [3, 4, 15, 22, 10, 12]",
+      "read p3: 12 items, 2 with photo",
+      "read p4: 15 items, 4 with photo",
+      "read p15: 19 items, 1 with photo",
+      "read p22: 20 items, 3 with photo",
+      "read p10: 22 items, 7 with photo",
+      "read p12: 14 items, 3 with photo",
+      "post 1: Wennerberg's \"Hör oss, Svea\" manuscript saved from export to America | photo yes | hindsight kept",
+      "post 2: Police chief promises thorough inquiry into Skansen's bear cages | photo no | hindsight rewritten from article",
+      "post 3: Catastrophe for the Radicals in the Danish election | photo no | hindsight kept",
+      "post 4: Match trust may run the French monopoly | photo no | hindsight kept",
+      "post 5: Editorial: \"A demand\" for safety at Skansen | photo no | hindsight rewritten from article"
+    ]
+  }
+}
