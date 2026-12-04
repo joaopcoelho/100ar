@@ -1,0 +1,310 @@
+{
+  "date": "1926-12-04",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 330,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26628"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Stylised drawing of the head of the \"Mälardrottningen\" with wavy hair, captioned 'Mälardrottningens huvud'."
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-2",
+      "headline": "Stockholm City Hall's Golden Hall mosaic: the \"Queen of Mälaren\" back story",
+      "dateline": "Stockholm",
+      "text": "The property committee releases its minutes and the review committee issues an explanation of how the mosaic decoration came about. Artist Forseth does not want to alter the \"queen\".",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Stylised drawing of the head of the \"Mälardrottningen\" with wavy hair, captioned 'Mälardrottningens huvud'."
+      },
+      "hindsight": {
+        "text": "The Blue Hall is the dining hall where banquets are held after the annual Nobel Prize award ceremony.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Hall"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-11",
+      "headline": "Danish government resigns after Conservative election win",
+      "dateline": "Copenhagen",
+      "text": "The Conservatives and moderate Liberals gain while the Radicals and Social Democrats lose seats. Stauning hands in his resignation, and landowner Madsen-Mygdal is widely expected to be asked to form a government.",
+      "hindsight": {
+        "text": "Madsen-Mygdal lost his parliamentary support in 1929, and new elections brought the Social Democrats and Radical Liberals to power.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal"
+      },
+      "page": 3,
+      "position": "bottom right",
+      "hot": true
+    },
+    {
+      "id": "p12-1",
+      "headline": "Amundsen and Ellsworth quit the Norwegian Aeronautical Association over Nobile",
+      "dateline": "Oslo",
+      "text": "They resign in protest at General Nobile's lecture tour in America. The association puts all the papers on the table and says Amundsen broke his contract by refusing to sign the polar flight book.",
+      "hindsight": {
+        "text": "Amundsen disappeared in June 1928 while flying to search for Nobile's crashed airship Italia.",
+        "wiki": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+      },
+      "page": 12,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p9-4",
+      "headline": "Finland's Social Democrats to form a government under Tanner",
+      "dateline": "Helsinki",
+      "text": "After Kallio's resignation, Väinö Tanner is asked by the president to form a government. The Swedish group may take part, and the programme is said to keep military appropriations unchanged.",
+      "hindsight": {
+        "text": "Tanner's minority socialist government passed a series of important social reforms while in office.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner"
+      },
+      "page": 9,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p5-1",
+      "headline": "Press review: Dagens Nyheter wants Denmark's quick vote count; NWT mourns for Finland's Swedes",
+      "dateline": "Editorial",
+      "text": "Dagens Nyheter would like Denmark's fast election-count practice adopted in Sweden. Nya Wermlands Tidningen views Finland's treatment of its Swedish minority \"with sorrow and sadness\".",
+      "hindsight": {
+        "text": "Swedish remains one of Finland's two national languages today.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_language_in_Finland"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Loaded Browning found.",
+        "text": "Locomotive master Rundgren, held after an attempted robbery in Jönköping, had a car fitted out for a long journey and a loaded pistol in his desk drawer.",
+        "page": 3
+      },
+      {
+        "lead": "Coffin-bearer monopoly.",
+        "text": "The undertakers' union forbids members to carry coffins at a Stockholm funeral where the family wanted to arrange the carrying itself.",
+        "page": 3
+      },
+      {
+        "lead": "Bananas cure rickets.",
+        "text": "A Malmö mother writes that her sickly small daughter, with lung catarrh, rickets and whooping cough, recovered fully on Jamaica bananas.",
+        "page": 5
+      },
+      {
+        "lead": "Coffee-time gas death.",
+        "text": "Tram conductor Albert Nilsson, found dead at Markvardsgatan 4, was poisoned by stove gas while apparently making coffee.",
+        "page": 12
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-04T06:47:05+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      24,
+      16,
+      12,
+      5,
+      9
+    ],
+    "tokens": {
+      "input": 192193,
+      "output": 20754,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20517,
+          "output_tokens": 934
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2108
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2989
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2832
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2016
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2547
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2824
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20537,
+          "output_tokens": 3398
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2711,
+          "output_tokens": 219
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2710,
+          "output_tokens": 133
+        },
+        {
+          "step": "4-guard-p3-11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1509,
+          "output_tokens": 224
+        },
+        {
+          "step": "4-guard-p12-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 9133,
+          "output_tokens": 156
+        },
+        {
+          "step": "4-guard-p9-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3099,
+          "output_tokens": 209
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7360,
+          "output_tokens": 165
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-2",
+        "claim": "The Golden Hall now hosts the dancing after the Nobel Prize banquet.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Its walls are in fact without blue decorations; the name derives from Östberg's first draft, and is notable as the dining hall where banquets are held after the annual Nobel Prize award ceremony.",
+        "reason": "The article says the Blue Hall is the dining hall for the Nobel Prize banquets. It never says the Golden Hall hosts dancing after the banquet. It only says the Golden Hall is named after its mosaics.",
+        "claim_year": 2026,
+        "text": "The Blue Hall is the dining hall where banquets are held after the annual Nobel Prize award ceremony.",
+        "year": 2026
+      },
+      {
+        "story_id": "p3-11",
+        "claim": "Madsen-Mygdal became prime minister later in December 1926 and served until 1929.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Having lost his parliamentary support on this important issue, new elections were held, and the Social Democrats and the Danish Social Liberal Party came into power.",
+        "reason": "The article says he served as prime minister from 1926 to 1929 and lost parliamentary support in 1929, but it gives no month or date for when he took office. It does not state that he became prime minister later in December 1926, so the claim is only partly supported.",
+        "claim_year": 1926,
+        "text": "Madsen-Mygdal lost his parliamentary support in 1929, and new elections brought the Social Democrats and Radical Liberals to power.",
+        "year": 1929
+      },
+      {
+        "story_id": "p12-1",
+        "claim": "Amundsen disappeared in June 1928 while flying to search for Nobile's crashed airship Italia.",
+        "wiki": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Amundsen disappeared in June 1928 while flying on a rescue mission for the airship Italia in the Arctic.",
+        "reason": "The article states that Amundsen disappeared in June 1928 while flying on a rescue mission for the airship Italia, which is after the December 1926 newspaper date. It also says the Italia had crashed while returning from the North Pole and that the plane never returned.",
+        "claim_year": 1928,
+        "text": "Amundsen disappeared in June 1928 while flying to search for Nobile's crashed airship Italia."
+      },
+      {
+        "story_id": "p9-4",
+        "claim": "Tanner's minority government took office in December 1926 and fell in December 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Tanner's minority socialist government passed a series of important social reforms during its time in office, which included a liberal amnesty law, reduced duties on imported foods, and pension and health insurance laws.",
+        "reason": "The article says Tanner was Prime Minister in 1926–1927 and that his minority socialist government passed reforms during its time in office. It never says the government took office in December 1926 or fell in December 1927, so those months are not stated.",
+        "claim_year": 1927,
+        "text": "Tanner's minority socialist government passed a series of important social reforms while in office.",
+        "year": 1927
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "Swedish remains one of Finland's two national languages today.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_language_in_Finland",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Finnish is a Finnic language which is part of the broader Uralic language family. It is one of the two national languages along Swedish; its official status is granted by Section 17 of the Constitution of Finland.",
+        "reason": "The article states that Finnish is one of the two national languages along with Swedish, with official status under the current Constitution, and that Swedish holds co-official status. This supports Swedish remaining a national language of Finland today.",
+        "claim_year": 2026,
+        "text": "Swedish remains one of Finland's two national languages today."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.5,
+        "y": 18.9,
+        "w": 60.5,
+        "h": 58.6,
+        "reason": "The framed drawing of the Mälardrottningen head, bounded by its dark border, from about x=259 to 1105 and y=203 to 832 in a 1400x1073 image. The caption below, the headline and the neighbouring columns are excluded."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26628 nr 330, 24 pages, viewer id None",
+      "map: read pages [3, 24, 16, 12, 5, 9]",
+      "read p3: 11 items, 3 with photo",
+      "read p24: 19 items, 3 with photo",
+      "read p16: 18 items, 2 with photo",
+      "read p12: 11 items, 1 with photo",
+      "read p5: 16 items, 0 with photo",
+      "read p9: 16 items, 4 with photo",
+      "post 1: Stockholm City Hall's Golden Hall mosaic: the \"Queen of Mälaren\" back story | photo yes | hindsight rewritten from article",
+      "post 2: Danish government resigns after Conservative election win | photo no | hindsight rewritten from article",
+      "post 3: Amundsen and Ellsworth quit the Norwegian Aeronautical Association over Nobile | photo no | hindsight kept",
+      "post 4: Finland's Social Democrats to form a government under Tanner | photo no | hindsight rewritten from article",
+      "post 5: Press review: Dagens Nyheter wants Denmark's quick vote count; NWT mourns for Finland's Swedes | photo no | hindsight kept"
+    ]
+  }
+}
