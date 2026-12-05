@@ -1,0 +1,314 @@
+{
+  "date": "1926-12-05",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 331,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26633"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Photos from the Hamlet production: a full-length portrait of Hamlet in costume and a scene on stairs with Hamlet holding a skull, Ophelia seated and two courtiers behind."
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-5",
+      "headline": "Hamlet premiere at the Konserthusteatern is a great success",
+      "dateline": "Stockholm",
+      "text": "Ingolf Schanche's Hamlet and a simple staging around a fixed stair structure win praise, as do Knut Ström's costumes. The critic calls it \"a great step forward\".",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Photos from the Hamlet production: a full-length portrait of Hamlet in costume and a scene on stairs with Hamlet holding a skull, Ophelia seated and two courtiers behind."
+      },
+      "hindsight": {
+        "text": "Hamlet remains one of Shakespeare's most frequently performed plays.",
+        "wiki": "https://en.wikipedia.org/wiki/Hamlet"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "Långbro foreman Svensson suspended for three months",
+      "dateline": "Stockholm",
+      "text": "The hospital board finds \"errors and negligence on five occasions\" and also claims just over 2,000 kr in compensation. Svensson appeals to the health board.",
+      "hindsight": {
+        "text": "Sweden's Regeringsrätten, to which the board takes its side of the case, was renamed the Supreme Administrative Court in 2011.",
+        "wiki": "https://en.wikipedia.org/wiki/Supreme_Administrative_Court_of_Sweden"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "Can communists sit on parish councils?",
+      "dateline": "Stockholm",
+      "text": "Churchmen are asked whether paragraph 25, requiring candidates to be \"känd för gudsfruktan och nit\", is a dead letter. Dr Widner calls their election \"up the walls\", and Kyrkoherde Nilsson says their own conscience should forbid them from accepting.",
+      "hindsight": {
+        "text": "The Church of Sweden was separated from the Swedish state in 2000.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden"
+      },
+      "page": 3,
+      "position": "top right, right column",
+      "hot": true
+    },
+    {
+      "id": "p3-9",
+      "headline": "Berlin chemists say they made helium from hydrogen",
+      "dateline": "Science",
+      "text": "Fritz Paneth and Kurt Peters report measurable helium from hydrogen with palladium as catalyst. If confirmed, it is among the strangest experiments ever, though the philosopher's stone remains out of reach.",
+      "hindsight": {
+        "text": "Paneth later withdrew the claim, acknowledging that the helium had come from outside air.",
+        "wiki": "https://en.wikipedia.org/wiki/Friedrich_Adolf_Paneth"
+      },
+      "page": 3,
+      "position": "bottom centre-left",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Gustav Cassel on socialism as \"the greatest charlatanry of our time\"",
+      "dateline": "Editorial",
+      "text": "Cassel argues that a socialist society under unified leadership is \"merely a thought-image\". Socialism is popular, he says, because it spares people from facing economic necessities, much like patent medicines.",
+      "hindsight": {
+        "text": "The Social Democrats led the Swedish government continuously from 1936 to 1976.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Social_Democratic_Party"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 10,
+    "items": [
+      {
+        "lead": "Inventor defrauded.",
+        "text": "Shoemaker Lennqvist says merchant Charles Harry Smith cheated him of about 6,000 kr over his patented shoe last; police prosecute, Smith denies it.",
+        "page": 10
+      },
+      {
+        "lead": "Watchmakers' boycott.",
+        "text": "The watchmakers' guild threatens boycotts against colleagues who sell below list prices, though it also keeps out clock-botchers.",
+        "page": 32
+      },
+      {
+        "lead": "Calf dies in minutes.",
+        "text": "Foot-and-mouth hits Smedsta farm in Södermanland, where a calf is dead within five minutes and the county vet rushes out.",
+        "page": 32
+      },
+      {
+        "lead": "Tonic for bobbed hair.",
+        "text": "Capillo is advertised as \"the ideal remedy for shingled hair\", in Extra Fet, Fet and Torr.",
+        "page": 32
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-05T15:04:05+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      32,
+      22,
+      16,
+      10
+    ],
+    "tokens": {
+      "input": 243223,
+      "output": 21347,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 40317,
+          "output_tokens": 1624
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2517
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2650
+        },
+        {
+          "step": "2-read-p32",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 3541
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2414
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1662
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2132
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19796,
+          "output_tokens": 2646
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21777,
+          "output_tokens": 129
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2849,
+          "output_tokens": 115
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2368,
+          "output_tokens": 211
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8334,
+          "output_tokens": 134
+        },
+        {
+          "step": "4-guard-p3-9",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2172,
+          "output_tokens": 120
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 10669,
+          "output_tokens": 800
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 10669,
+          "output_tokens": 652
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-5",
+        "claim": "Hamlet remains one of Shakespeare's most frequently performed plays.",
+        "wiki": "https://en.wikipedia.org/wiki/Hamlet",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Hamlet remains one of the most frequently staged of all plays.",
+        "reason": "The article states in its 21st century section that Hamlet remains one of the most frequently staged plays, and also calls it one of the world's most frequently performed plays. This is an ongoing state after 1926, so it counts as hindsight.",
+        "claim_year": 2026,
+        "text": "Hamlet remains one of Shakespeare's most frequently performed plays."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Sweden's Regeringsrätten, to which the board takes its side of the case, was renamed the Supreme Administrative Court in 2011.",
+        "wiki": "https://en.wikipedia.org/wiki/Supreme_Administrative_Court_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Supreme Administrative Court of Sweden (Swedish: Högsta förvaltningsdomstolen, before 2011 Regeringsrätten, acronym RR or RegR) is the supreme court and the third and final tier for administrative court cases in Sweden, and is located in Stockholm.",
+        "reason": "The article states that the court was called Regeringsrätten before 2011 and is now Högsta förvaltningsdomstolen (Supreme Administrative Court). That supports the renaming in 2011, which is after the 1926 newspaper date.",
+        "claim_year": 2011,
+        "text": "Sweden's Regeringsrätten, to which the board takes its side of the case, was renamed the Supreme Administrative Court in 2011."
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "The Church of Sweden was separated from the Swedish state in 2000.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 2000, the Church of Sweden ceased to be the state church, but it maintains strong ties with communities, particularly in relation to rites of passage.",
+        "reason": "The article states that the Church of Sweden ceased to be the state church in 2000, which is the separation from the state, and this happened after the 1926 newspaper date.",
+        "claim_year": 2000,
+        "text": "The Church of Sweden was separated from the Swedish state in 2000."
+      },
+      {
+        "story_id": "p3-9",
+        "claim": "Paneth later withdrew the claim, acknowledging that the helium had come from outside air.",
+        "wiki": "https://en.wikipedia.org/wiki/Friedrich_Adolf_Paneth",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "They later retracted the results, saying they had measured background helium from the air.",
+        "reason": "The article states that Paneth and Peters later retracted their helium-from-hydrogen results, saying they had measured background helium from the air. That matches the claim and comes after the 1926 newspaper date.",
+        "claim_year": 1927,
+        "text": "Paneth later withdrew the claim, acknowledging that the helium had come from outside air."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Sweden's Social Democrats went on to lead governments almost continuously from 1932 to 1976.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Social_Democratic_Party",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "It led the government continuously from 1936 to 1976 and all but one term from 1982 to 2006.",
+        "reason": "The article says the party led the government continuously from 1936 to 1976. It never says they led governments from 1932. The remark about losing in 1976 'the first time in 44 years' only hints at 1932 indirectly.",
+        "claim_year": 1932,
+        "text": "The Social Democrats led the Swedish government continuously from 1936 to 1976.",
+        "year": 1936
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-5",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 21.6,
+        "y": 18.2,
+        "w": 69.2,
+        "h": 64.8,
+        "reason": "The box spans both photos of the Hamlet production, the full-length portrait on the left and the stair scene on the right, sitting side by side as one picture block. It stops above the caption line and below the headline."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26633 nr 331, 48 pages, viewer id None",
+      "map: read pages [3, 4, 32, 22, 16, 10]",
+      "read p3: 13 items, 3 with photo",
+      "read p4: 17 items, 4 with photo",
+      "read p32: 24 items, 4 with photo",
+      "read p22: 15 items, 2 with photo",
+      "read p16: 9 items, 1 with photo",
+      "read p10: 12 items, 4 with photo",
+      "post 1: Hamlet premiere at the Konserthusteatern is a great success | photo yes | hindsight kept",
+      "post 2: Långbro foreman Svensson suspended for three months | photo no | hindsight kept",
+      "post 3: Can communists sit on parish councils? | photo no | hindsight kept",
+      "post 4: Berlin chemists say they made helium from hydrogen | photo no | hindsight kept",
+      "post 5: Editorial: Gustav Cassel on socialism as \"the greatest charlatanry of our time\" | photo no | hindsight rewritten from article"
+    ]
+  }
+}
