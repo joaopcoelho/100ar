@@ -1,0 +1,294 @@
+{
+  "date": "1926-12-06",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 332,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26629"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Portrait of the elderly, bearded Claude Monet wearing a hat"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Claude Monet dies at 86, Clemenceau at his bedside",
+      "dateline": "Paris",
+      "text": "The painter died on Sunday, with his friend Clemenceau present. SvD calls him Impressionism's leading force after Manet and notes the National Museum owns two of his works.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Portrait of the elderly, bearded Claude Monet wearing a hat"
+      },
+      "hindsight": {
+        "text": "Monet's Water Lilies panels, which he donated to the French state, opened to the public at the Musée de l'Orangerie in 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/Water_Lilies"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p22-5",
+      "headline": "Chamberlain upbeat on ending military control of Germany",
+      "dateline": "Geneva",
+      "text": "After talks with Briand, Chamberlain cites the Locarno spirit and expects a quick solution. Briand says France and Britain will decide, and the question may come up in Geneva.",
+      "page": 22,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p22-4",
+      "headline": "Rebels stand before Managua as Sacasa proclaims himself president",
+      "dateline": "Nicaragua",
+      "text": "Revolutionary troops have besieged the capital, and Juan Sacasa has formed a cabinet at Puerto Cabezas. He asks the US to recognise his government.",
+      "hindsight": {
+        "text": "The conflict, the Constitutionalist War, drew in US Marines and set the stage for Sandino's guerrilla war against the occupation.",
+        "wiki": "https://en.wikipedia.org/wiki/Constitutionalist_War"
+      },
+      "page": 22,
+      "position": "top centre-left",
+      "hot": false
+    },
+    {
+      "id": "p22-2",
+      "headline": "Capital of Ruanda-Urundi renamed Astrida for Belgium's crown princess",
+      "dateline": "Central Africa",
+      "text": "The Belgian-mandated territory, formerly German East Africa, gets a capital named in the princess's honour. The Belgian mandate was finalised in 1924.",
+      "hindsight": {
+        "text": "Butare, the city, has sometimes been known as Huye since January 2006.",
+        "wiki": "https://en.wikipedia.org/wiki/Huye"
+      },
+      "page": 22,
+      "position": "top left",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Finland's fourth government since 1918, with Tanner as formateur",
+      "dateline": "Editorial",
+      "text": "SvD asks whether the new Finnish government will be Social Democratic in character. It weighs a pure Social Democratic cabinet against minority rule, and the stance of the Agrarians, Progressives and Swedish People's Party.",
+      "hindsight": {
+        "text": "Väinö Tanner's minority Social Democratic government took office in December 1926 and fell within a year.",
+        "wiki": "https://en.wikipedia.org/wiki/Tanner_Cabinet"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Goda Vänner folds.",
+        "text": "A self-styled director rents Jakobsgatan premises under false pretences, runs a rowdy club, then vanishes after locking up.",
+        "page": 3
+      },
+      {
+        "lead": "Church shut after swearing.",
+        "text": "Gothenburg's Karl Johan church closes to the congregation after curses disrupt a church council vote; the priest asks forgiveness for those responsible.",
+        "page": 3
+      },
+      {
+        "lead": "Taxi goes up in flames.",
+        "text": "Stockholm cab A 242 burns out completely near Stureby before the fire brigade arrives; nobody is hurt.",
+        "page": 5
+      },
+      {
+        "lead": "Kasper is back.",
+        "text": "The puppet show returns Tuesday, with a party for small children: chocolate and whipped cream for 25 öre.",
+        "page": 5
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-06T15:14:00+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      22,
+      5,
+      6,
+      9
+    ],
+    "tokens": {
+      "input": 174751,
+      "output": 20449,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18867,
+          "output_tokens": 889
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 1849
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2375
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3428
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2763
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2607
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2163
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20530,
+          "output_tokens": 3545
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2687,
+          "output_tokens": 185
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2543,
+          "output_tokens": 99
+        },
+        {
+          "step": "4-guard-p22-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3708,
+          "output_tokens": 173
+        },
+        {
+          "step": "4-guard-p22-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1054,
+          "output_tokens": 194
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1092,
+          "output_tokens": 179
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "Monet's Water Lilies panels, which he donated to the French state, opened to the public at the Musée de l'Orangerie in 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/Water_Lilies",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The exhibit opened to the public on 16 May 1927, a few months after Monet's death.",
+        "reason": "The article states that the Orangerie exhibit of Monet's water lily murals opened to the public on 16 May 1927, after the 1926-12-06 newspaper date. It does not say Monet donated the panels to the French state, but it does say the state built the rooms at the Orangerie as a permanent home for them. The opening in 1927 is the core of the claim and is directly stated.",
+        "claim_year": 1927,
+        "text": "Monet's Water Lilies panels, which he donated to the French state, opened to the public at the Musée de l'Orangerie in 1927."
+      },
+      {
+        "story_id": "p22-5",
+        "claim": "The Allied military control commission in Germany was withdrawn in January 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/Inter-Allied_Commission_of_Control",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p22-4",
+        "claim": "The conflict, the Constitutionalist War, drew in US Marines and set the stage for Sandino's guerrilla war against the occupation.",
+        "wiki": "https://en.wikipedia.org/wiki/Constitutionalist_War",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Augusto César Sandino viewed the peace settlement as treasonous and would fight a guerrilla war against the Marines and Nicaraguan National Guard until 1933.",
+        "reason": "The article says US Marines and sailors were sent to occupy ports during the war, and that Sandino refused to accept the peace and waged a guerrilla war against the Marines and National Guard until 1933. Both events came after December 1926, so the claim is supported.",
+        "claim_year": 1927,
+        "text": "The conflict, the Constitutionalist War, drew in US Marines and set the stage for Sandino's guerrilla war against the occupation."
+      },
+      {
+        "story_id": "p22-2",
+        "claim": "The town was known as Astrida until Rwandan independence in 1962, when it became Butare.",
+        "wiki": "https://en.wikipedia.org/wiki/Huye",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Butare, Rwanda's second city and the capital of Huye District; the city itself has sometimes been known as Huye since January 2006",
+        "reason": "The article is a disambiguation page for Huye. It never mentions Astrida or Rwandan independence in 1962, and it does not say Butare replaced the name Astrida. It only says Butare has sometimes been called Huye since January 2006.",
+        "claim_year": 1962,
+        "text": "Butare, the city, has sometimes been known as Huye since January 2006.",
+        "year": 2006
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Väinö Tanner's minority Social Democratic government took office in December 1926 and fell within a year.",
+        "wiki": "https://en.wikipedia.org/wiki/Tanner_Cabinet",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Väinö Tanner's cabinet was the 14th government of Finland, which existed from 13 December 1926 to 17 December 1927. It was a minority government led by Social Democratic Prime Minister Väinö Tanner.",
+        "reason": "The article says the cabinet was a Social Democratic minority government that existed from 13 December 1926 to 17 December 1927. That is after the newspaper date of 6 December 1926 and ended within a year of taking office.",
+        "claim_year": 1926,
+        "text": "Väinö Tanner's minority Social Democratic government took office in December 1926 and fell within a year."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.8,
+        "y": 38.2,
+        "w": 62.2,
+        "h": 58.6,
+        "reason": "Halftone portrait of bearded, hatted Monet beneath the headline, above the caption/body text; edges bounded by thin gray frame."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26629 nr 332, 22 pages, viewer id None",
+      "map: read pages [3, 4, 22, 5, 6, 9]",
+      "read p3: 9 items, 3 with photo",
+      "read p4: 17 items, 2 with photo",
+      "read p22: 24 items, 1 with photo",
+      "read p5: 17 items, 4 with photo",
+      "read p6: 15 items, 4 with photo",
+      "read p9: 12 items, 4 with photo",
+      "post 1: Claude Monet dies at 86, Clemenceau at his bedside | photo yes | hindsight kept",
+      "post 2: Chamberlain upbeat on ending military control of Germany | photo no | hindsight DROPPED (article not found)",
+      "post 3: Rebels stand before Managua as Sacasa proclaims himself president | photo no | hindsight kept",
+      "post 4: Capital of Ruanda-Urundi renamed Astrida for Belgium's crown princess | photo no | hindsight rewritten from article",
+      "post 5: Editorial: Finland's fourth government since 1918, with Tanner as formateur | photo no | hindsight kept"
+    ]
+  }
+}
