@@ -1,0 +1,292 @@
+{
+  "date": "1926-12-07",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 333,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26631"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-5",
+      "headline": "Prof. Reenstierna wins French leprosy prize",
+      "dateline": "Science",
+      "text": "The French Academy of Medicine awards Professor John Reenstierna the Zambaco Prize and names him 'Lauréat'. He showed leprosy can be transferred to apes.",
+      "hindsight": {
+        "text": "Leprosy is now curable with multidrug therapy, which the WHO has supplied free of charge since 1995.",
+        "wiki": "https://en.wikipedia.org/wiki/Leprosy"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-7",
+      "headline": "Stockholm council rejects bid to dismiss police chief over machine guns",
+      "dateline": "Stockholm",
+      "text": "After a long debate the council turns down the Kilbom motion to ask the government to dismiss police chief Härleman, 51 votes to 41. Speakers argue over petition rights and the communists' Russia trip.",
+      "hindsight": {
+        "text": "Karl Kilbom was expelled from the Communist Party in 1929.",
+        "wiki": "https://en.wikipedia.org/wiki/Karl_Kilbom"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p6-1",
+      "headline": "Penal labour proposed for cocaine trafficking",
+      "dateline": "Stockholm",
+      "text": "A draft law proposes fines up to 10,000 kr and up to two years' penal labour for illegal handling of morphine, cocaine and heroin. Police and customs would get the right to search premises.",
+      "hindsight": {
+        "text": "Sweden criminalised the use of illicit drugs itself in 1988.",
+        "wiki": "https://en.wikipedia.org/wiki/Drug_policy_of_Sweden"
+      },
+      "page": 6,
+      "position": "top centre-left",
+      "hot": false
+    },
+    {
+      "id": "p3-10",
+      "headline": "Chile open to Kellogg plan for Tacna-Arica",
+      "dateline": "Washington",
+      "text": "Chile agrees in principle to consider handing the Tacna-Arica territory to Bolivia, with compensation to Chile and Peru. Chile wants the area demilitarised.",
+      "page": 3,
+      "position": "centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Stockholm's finances and the tax cut",
+      "dateline": "Editorial",
+      "text": "Taxes can fall by 25 öre per krona thanks to a higher taxable income base, but housing, traffic and hospitals loom as costs. The paper urges non-socialist voters to win a council majority.",
+      "hindsight": {
+        "text": "Large areas were annexed to the City of Stockholm in 1949.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_Municipality"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 22,
+    "items": [
+      {
+        "lead": "Wife's avenger.",
+        "text": "In Oslo a chauffeur is tried for shooting dead an agent at Grorud; he says he only meant to cripple him.",
+        "page": 22
+      },
+      {
+        "lead": "Level crossing crash.",
+        "text": "A train hits a car near Tösse station and Mr and Mrs Wilhelmsson are gravely hurt, with the blinking signal suspected of failing in snow and ice.",
+        "page": 22
+      },
+      {
+        "lead": "Release the eagles!",
+        "text": "A hunter shoots an eagle at Rutsbo and only two nests are left on Gotland, so a writer urges Skansen to free its captive eagles.",
+        "page": 9
+      },
+      {
+        "lead": "Millionaire in Öjebyn.",
+        "text": "The estate inventory of the late J. E. Hedqvist shows a net worth of 1,743,371 kr.",
+        "page": 6
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-07T17:43:14+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      6,
+      22,
+      9,
+      4,
+      15
+    ],
+    "tokens": {
+      "input": 208433,
+      "output": 22028,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18867,
+          "output_tokens": 904
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2532
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2957
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3150
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2921
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2537
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3283
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23260,
+          "output_tokens": 3001
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17458,
+          "output_tokens": 166
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3232,
+          "output_tokens": 95
+        },
+        {
+          "step": "4-guard-p3-7",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4899,
+          "output_tokens": 160
+        },
+        {
+          "step": "4-guard-p6-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 13200,
+          "output_tokens": 142
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3594,
+          "output_tokens": 180
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-5",
+        "claim": "Leprosy is now curable with multidrug therapy, which the WHO has supplied free of charge since 1995.",
+        "wiki": "https://en.wikipedia.org/wiki/Leprosy",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Between 1995 and 1999, the WHO, with the aid of the Nippon Foundation, supplied all endemic countries with free MDT in blister packs, channeled through ministries of health.",
+        "reason": "The article states that leprosy is curable with multidrug therapy and that the WHO supplied free MDT to all endemic countries starting in 1995. Both events happened after 1926, so the claim is supported as hindsight.",
+        "claim_year": 1995,
+        "text": "Leprosy is now curable with multidrug therapy, which the WHO has supplied free of charge since 1995."
+      },
+      {
+        "story_id": "p3-7",
+        "claim": "Karl Kilbom was expelled from the Communist Party in 1929.",
+        "wiki": "https://en.wikipedia.org/wiki/Karl_Kilbom",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In the fall of 1929, a Stalinist coup took place within the Swedish Communist Party, and Karl Kilbom together with the majority of the party's members were expelled by a group led by Hugo Sillén and Sven Linderot.",
+        "reason": "The article states that Kilbom was expelled from the Swedish Communist Party in the fall of 1929, which is after the newspaper date of December 1926.",
+        "claim_year": 1929,
+        "text": "Karl Kilbom was expelled from the Communist Party in 1929."
+      },
+      {
+        "story_id": "p6-1",
+        "claim": "Sweden criminalised the use of illicit drugs itself in 1988.",
+        "wiki": "https://en.wikipedia.org/wiki/Drug_policy_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1988, all use of drugs, even in very small quantities, became a criminal offense, punishable with fines, under The Narcotic Drugs Penalty Code of 1968.",
+        "reason": "The article states that in 1988 all drug use, even in very small quantities, became a criminal offense in Sweden. This is after the 1926 newspaper date.",
+        "claim_year": 1988,
+        "text": "Sweden criminalised the use of illicit drugs itself in 1988."
+      },
+      {
+        "story_id": "p3-10",
+        "claim": "The dispute ended in 1929, with Tacna going to Peru and Arica staying with Chile.",
+        "wiki": "https://en.wikipedia.org/wiki/Tacna%E2%80%93Arica_dispute",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "The Social Democrats took control of Stockholm's city council in 1934 and held it until 1976.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_Municipality",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Large areas were annexed in 1913, 1916 and 1949.",
+        "reason": "The article never mentions Social Democrats taking control of the city council in 1934 or holding it until 1976. It only says the current Commissioner of Finance, Karin Wanngård, represents the Social Democrats, and it gives no information on who held power in 1934-1976.",
+        "claim_year": 1934,
+        "text": "Large areas were annexed to the City of Stockholm in 1949.",
+        "year": 1949
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-5",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.7,
+        "y": 19.8,
+        "w": 43.7,
+        "h": 65.0,
+        "reason": "Halftone portrait of Professor John Reenstierna, captioned below; box covers only the photo, excluding caption and headline text."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post1",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26631%2Fbib13434192_19261207_11632_333_0003.jp2/pct:57.427,23.015,11.747,12.678/637,/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26631 nr 333, 22 pages, viewer id None",
+      "map: read pages [3, 6, 22, 9, 4, 15]",
+      "read p3: 13 items, 4 with photo",
+      "read p6: 18 items, 5 with photo",
+      "read p22: 21 items, 2 with photo",
+      "read p9: 18 items, 5 with photo",
+      "read p4: 20 items, 3 with photo",
+      "read p15: 19 items, 4 with photo",
+      "photo post1: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26631%2Fbib13434192_19261207_11632_333_0003.jp2/pct:57.427,23.015,11.747,12.678/637,/0/default.jpg)",
+      "post 1: Prof. Reenstierna wins French leprosy prize | photo no | hindsight kept",
+      "post 2: Stockholm council rejects bid to dismiss police chief over machine guns | photo no | hindsight kept",
+      "post 3: Penal labour proposed for cocaine trafficking | photo no | hindsight kept",
+      "post 4: Chile open to Kellogg plan for Tacna-Arica | photo no | hindsight DROPPED (article not found)",
+      "post 5: Editorial: Stockholm's finances and the tax cut | photo no | hindsight rewritten from article"
+    ]
+  }
+}
