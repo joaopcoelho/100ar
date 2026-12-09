@@ -1,0 +1,300 @@
+{
+  "date": "1926-12-09",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 335,
+    "price": "15 öre",
+    "tidningar_id": "l4x1kj2x29gjn03",
+    "dark_id": "dark-26639"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Group photograph of Prof. Hertz with wife and Prof. Franck with wife, standing together"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-9",
+      "headline": "Three Nobel laureates arrive in Stockholm",
+      "dateline": "Stockholm",
+      "text": "Professors Franck, Hertz and Zsigmondy arrive for the Nobel festivities. Hertz talks about his work on light development and noble gases with Franck.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Group photograph of Prof. Hertz with wife and Prof. Franck with wife, standing together"
+      },
+      "hindsight": {
+        "text": "In 1945 James Franck chaired the committee behind the Franck Report, which urged that the atomic bomb not be used on Japan without a prior demonstration.",
+        "wiki": "https://en.wikipedia.org/wiki/Franck_Report"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "Danish crisis: all-party government with Neergaard in prospect",
+      "dateline": "Copenhagen",
+      "text": "After long talks the parties agree to continue, and the Social Democrats ask for time until Thursday. Stauning calls Neergaard's programme too thin a basis.",
+      "hindsight": {
+        "text": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p5-1",
+      "headline": "Värmland next in the forest strike after Norrland",
+      "dateline": "Värmland",
+      "text": "The paper calls the Värmland conflict a \"pure sympathy strike\" and a bid by the socialist unions for a monopoly. Only about a fifth of forest workers are organised.",
+      "hindsight": {
+        "text": "In 1938 the Saltsjöbaden Agreement between employers and unions set the framework for Sweden's labour-market peace.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement"
+      },
+      "page": 5,
+      "position": "top left, centre",
+      "hot": false
+    },
+    {
+      "id": "p15-5",
+      "headline": "Authoress vanishes from her Berkshire home",
+      "dateline": "London",
+      "text": "Agatha Christie has disappeared and Scotland Yard mounts a large search.",
+      "page": 15,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: a great work on the history of Swedish state administration",
+      "dateline": "Editorial",
+      "text": "The 300th anniversary of the 1634 form of government in 1934 is the occasion. The administrative association seeks 125,000 kr in lottery funds, and a Riksdag official asks whether it should come before the Riksdag history.",
+      "hindsight": {
+        "text": "The Riksdag approved major amendments to the Instrument of Government in 2009, and they took effect on 1 January 2011.",
+        "wiki": "https://en.wikipedia.org/wiki/Constitution_of_Sweden"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Robber at patience.",
+        "text": "After the Jönköping robbery, locomotive master Rundgren sat silent at home while his family discussed the crime.",
+        "page": 3
+      },
+      {
+        "lead": "Two years' penal labour.",
+        "text": "A creature dealer from Malung gets two years and one month for spreading syphilis.",
+        "page": 15
+      },
+      {
+        "lead": "Tar water, daily.",
+        "text": "A 100-year-old former imperial court barber credits his long life to tar water, and a columnist urges readers to stock up before the next centenarian turns up.",
+        "page": 10
+      },
+      {
+        "lead": "Worms from the sky.",
+        "text": "A teacher at Lärkesholm in Skåne finds a 4–5 cm caterpillar and a larva lying on fresh snow.",
+        "page": 24
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-09T19:45:54+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      24,
+      10,
+      15,
+      5
+    ],
+    "tokens": {
+      "input": 182471,
+      "output": 22810,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20493,
+          "output_tokens": 963
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2336
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3245
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3444
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3963
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2006
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2514
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22415,
+          "output_tokens": 3496
+        },
+        {
+          "step": "4-guard-p3-9",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1894,
+          "output_tokens": 135
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3262,
+          "output_tokens": 137
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3286,
+          "output_tokens": 117
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2064,
+          "output_tokens": 245
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 5135,
+          "output_tokens": 209
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-9",
+        "claim": "In 1945 James Franck chaired the committee behind the Franck Report, which urged that the atomic bomb not be used on Japan without a prior demonstration.",
+        "wiki": "https://en.wikipedia.org/wiki/Franck_Report",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The report was named for James Franck, the head of the committee that produced it.",
+        "reason": "The article states Franck headed the committee that produced the June 1945 report, which recommended the bomb not be used on Japan, proposing a demonstration of the weapon beforehand instead. This matches the claim and is after the 1926 newspaper date.",
+        "claim_year": 1945,
+        "text": "In 1945 James Franck chaired the committee behind the Franck Report, which urged that the atomic bomb not be used on Japan without a prior demonstration."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942.",
+        "wiki": "https://en.wikipedia.org/wiki/Thorvald_Stauning",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He served as prime minister from 1924 to 1926 and again from 1929 until his death in 1942.",
+        "reason": "The article states directly that Stauning returned as prime minister in 1929 and served until his death in 1942, which occurred after the December 1926 newspaper date.",
+        "claim_year": 1929,
+        "text": "Stauning returned as prime minister in 1929 and led Denmark until his death in 1942."
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "In 1938 the Saltsjöbaden Agreement between employers and unions set the framework for Sweden's labour-market peace.",
+        "wiki": "https://en.wikipedia.org/wiki/Saltsj%C3%B6baden_Agreement",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Saltsjöbaden Agreement launched an era of consensus and cooperation in the Swedish labour market, the so-called \"Saltsjöbaden spirit\" (Saltsjöbadsandan), which characterised labour policy in Sweden at least until the late 1960s, when the LKAB industrial conflict marked the start of a period of confrontation and decreasing consensus.",
+        "reason": "The article states the agreement was signed in 1938 between LO and SAF and launched an era of consensus and cooperation in the Swedish labour market, which supports the claim that it set the framework for labour-market peace. 1938 is after the 1926 newspaper date.",
+        "claim_year": 1938,
+        "text": "In 1938 the Saltsjöbaden Agreement between employers and unions set the framework for Sweden's labour-market peace."
+      },
+      {
+        "story_id": "p15-5",
+        "claim": "Christie was found eleven days later at a Harrogate hotel, registered under the surname of her husband's mistress.",
+        "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_disappearance",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Sweden's current Instrument of Government took effect in 1975, replacing the 1809 text.",
+        "wiki": "https://en.wikipedia.org/wiki/Constitution_of_Sweden",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "These amendments took effect on 1 January 2011.",
+        "reason": "The article says the Instrument of Government dates from 1974, not that it took effect in 1975. It does not give an effective date of 1975 or say explicitly that it replaced the 1809 text. The closest it comes is that 'the Instrument of Government of 1974... created the Government of Sweden in its present constitutional form.'",
+        "claim_year": 1975,
+        "text": "The Riksdag approved major amendments to the Instrument of Government in 2009, and they took effect on 1 January 2011.",
+        "year": 2011
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-9",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.5,
+        "y": 19.0,
+        "w": 81.5,
+        "h": 61.5,
+        "reason": "The group photograph of Profs. Hertz and Franck with their wives sits under the headline and above the caption 'Prof. Hertz med fru. Prof. Franck med fru.' It is bordered by a thin frame and runs off the right edge of the close-up."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post2",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26639%2Fbib13434192_19261209_11632_335_0003.jp2/pct:79.73,19.07,20.27,22.03/!1098,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26639 nr 335, 24 pages, viewer id l4x1kj2x29gjn03",
+      "map: read pages [3, 4, 24, 10, 15, 5]",
+      "read p3: 12 items, 4 with photo",
+      "read p4: 18 items, 4 with photo",
+      "read p24: 22 items, 5 with photo",
+      "read p10: 25 items, 6 with photo",
+      "read p15: 11 items, 3 with photo",
+      "read p5: 15 items, 5 with photo",
+      "post 1: Three Nobel laureates arrive in Stockholm | photo yes | hindsight kept",
+      "photo post2: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26639%2Fbib13434192_19261209_11632_335_0003.jp2/pct:79.73,19.07,20.27,22.03/!1098,1400/0/default.jpg)",
+      "post 2: Danish crisis: all-party government with Neergaard in prospect | photo no | hindsight kept",
+      "post 3: Värmland next in the forest strike after Norrland | photo no | hindsight kept",
+      "post 4: Authoress vanishes from her Berkshire home | photo no | hindsight DROPPED (article not found)",
+      "post 5: Editorial: a great work on the history of Swedish state administration | photo no | hindsight rewritten from article"
+    ]
+  }
+}
