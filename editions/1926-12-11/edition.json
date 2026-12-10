@@ -1,0 +1,329 @@
+{
+  "date": "1926-12-11",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 337,
+    "price": "15 öre",
+    "tidningar_id": "h1txgfzt0l0770b",
+    "dark_id": "dark-26636"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Caricature drawing of Prof. Schück at the lectern and the five prize laureates seated"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-4",
+      "headline": "Nobel prizes presented in a solemn Concert Hall ceremony",
+      "dateline": "Stockholm",
+      "text": "Five laureates attend as the royal family looks on, with especially warm tributes to Professor Svedberg. Foundation chairman Schück says the law should free the Nobel Foundation from tax.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Caricature drawing of Prof. Schück at the lectern and the five prize laureates seated"
+      },
+      "hindsight": {
+        "text": "James Franck, who received the 1925 physics prize, resigned his Göttingen professorship in 1933 in protest at Nazi laws and later emigrated to the United States.",
+        "wiki": "https://en.wikipedia.org/wiki/James_Franck"
+      },
+      "page": 3,
+      "position": "top",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "Chamberlain, Dawes, Briand and Stresemann named peace laureates",
+      "dateline": "Oslo",
+      "text": "The 1925 prize goes to Chamberlain and Dawes, the 1926 prize to Briand and Stresemann. The paper calls them a group of personalities unique in the prize's history.",
+      "photo": {
+        "file": "img/post2.jpg",
+        "alt": "Portrait photographs of Dawes and Chamberlain, with Briand and Stresemann below"
+      },
+      "hindsight": {
+        "text": "Germany's remilitarisation of the Rhineland in 1936 broke the Locarno Treaties that the laureates had helped create.",
+        "wiki": "https://en.wikipedia.org/wiki/Locarno_Treaties"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p24-10",
+      "headline": "Madsen-Mygdal to lead a pure Venstre government in Denmark",
+      "dateline": "Copenhagen",
+      "text": "After a week of negotiations the King asks him to form the government. The Conservatives give conditional support for spending cuts, and the appointment is expected Tuesday.",
+      "hindsight": {
+        "text": "In 1929 Madsen-Mygdal lost the Conservatives' parliamentary support over military funding in the budget.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal"
+      },
+      "page": 24,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p3-3",
+      "headline": "Better protection planned at Skansen's bear pits",
+      "dateline": "Stockholm",
+      "text": "After a recent accident, with bar gaps of only about 2½ cm, the zoo committee calls it a coincidence of unlucky circumstances. It still recommends a wire-mesh net and extra protection around the polar bear pen, to be ready before Christmas.",
+      "hindsight": {
+        "text": "Skansen's zoo still keeps Nordic animals, bears among them, more than a century later.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen"
+      },
+      "page": 3,
+      "position": "centre-left",
+      "hot": false
+    },
+    {
+      "id": "p5-1",
+      "headline": "Editorial press review: how the peace laureates were chosen",
+      "dateline": "Editorial",
+      "text": "Press review column opens on the Nobel Peace Prize choices, then moves to Liberal reunification and how socialists treat one another. It quotes Nya Dagligt Allehanda, Aftonbladet and Göteborgs Handelstidning.",
+      "hindsight": {
+        "text": "Stresemann dies in October 1929, less than three years after receiving the prize.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Stresemann"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 6,
+    "items": [
+      {
+        "lead": "Estate burns down.",
+        "text": "Fire destroys all the farm buildings at Klosterorlunda near Vadstena, with 21 horses and about 70 cows lost; a short circuit is suspected.",
+        "page": 6
+      },
+      {
+        "lead": "Pastor wins libel case.",
+        "text": "The vicar of Ramsjö gets his critics fined, with a labourer paying 200 kr and a schoolteacher 600 kr, plus 1,000 kr in damages.",
+        "page": 5
+      },
+      {
+        "lead": "Dädesjö says no.",
+        "text": "The King upholds the municipality's refusal to let alcohol-free drinks be served.",
+        "page": 5
+      },
+      {
+        "lead": "No Christmas gifts.",
+        "text": "A husband and wife argue over why there will be none this year, until she mentions a bargain shop on Drottninggatan.",
+        "page": 5
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-11T00:20:54+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      5,
+      24,
+      13,
+      6,
+      17
+    ],
+    "tokens": {
+      "input": 202073,
+      "output": 21954,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20517,
+          "output_tokens": 980
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 1503
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3566
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2639
+        },
+        {
+          "step": "2-read-p13",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2208
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3155
+        },
+        {
+          "step": "2-read-p17",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3233
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21760,
+          "output_tokens": 3015
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8313,
+          "output_tokens": 178
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1924,
+          "output_tokens": 98
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7205,
+          "output_tokens": 218
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3163,
+          "output_tokens": 138
+        },
+        {
+          "step": "4-guard-p24-10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1513,
+          "output_tokens": 671
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2173,
+          "output_tokens": 207
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 11583,
+          "output_tokens": 145
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-4",
+        "claim": "James Franck, who received the 1925 physics prize, resigned his Göttingen professorship in 1933 in protest at Nazi laws and later emigrated to the United States.",
+        "wiki": "https://en.wikipedia.org/wiki/James_Franck",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "After the Nazi Party came to power in Germany in 1933, Franck resigned from his position at the University of Göttingen in protest against the dismissal of fellow colleagues.",
+        "reason": "The article states Franck resigned his Göttingen post in 1933 in protest (over the Nazi civil service law and dismissals), and that he later moved to the United States (1935, Johns Hopkins). Both events occurred after the 1926-12-11 newspaper date.",
+        "claim_year": 1933,
+        "text": "James Franck, who received the 1925 physics prize, resigned his Göttingen professorship in 1933 in protest at Nazi laws and later emigrated to the United States."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Germany's remilitarisation of the Rhineland in 1936 broke the Locarno Treaties that the laureates had helped create.",
+        "wiki": "https://en.wikipedia.org/wiki/Locarno_Treaties",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The Nazi regime under Adolf Hitler repudiated the Locarno Treaties when it sent troops across the Rhine on 7 March 1936.",
+        "reason": "The article states that Germany's 1936 move of troops into the Rhineland repudiated the Locarno Treaties, and it also says Hitler justified \"the breaking of both the Treaty of Versailles and of Locarno\". The article names Chamberlain, Briand and Stresemann as the treaties' lead negotiators and Nobel laureates. The event is after the 1926-12-11 newspaper date.",
+        "claim_year": 1936,
+        "text": "Germany's remilitarisation of the Rhineland in 1936 broke the Locarno Treaties that the laureates had helped create."
+      },
+      {
+        "story_id": "p24-10",
+        "claim": "Madsen-Mygdal stays prime minister until 1929, when the Social Democrats under Stauning take over.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "His government had the parliamentary support of the Conservative People's Party, but he lost their support in 1929 when the Conservative People's Party was not satisfied with the resources allocated to the military in the budget.",
+        "reason": "The article says he was prime minister from 1926 to 1929 and that the Social Democrats and the Danish Social Liberal Party came into power after new elections. It never mentions Stauning, so the claim that the Social Democrats took over under Stauning is not stated.",
+        "claim_year": 1929,
+        "text": "In 1929 Madsen-Mygdal lost the Conservatives' parliamentary support over military funding in the budget.",
+        "year": 1929
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Skansen's zoo still keeps Nordic animals, bears among them, more than a century later.",
+        "wiki": "https://en.wikipedia.org/wiki/Skansen",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "There is also an open-air zoo containing a wide range of Scandinavian animals including the brown bear, moose, grey seal, Eurasian lynx,  Arctic fox, otter, reindeer, harbour seal, Eurasian eagle owl, great grey owl and wolverine, as well as some non-Scandinavian animals.",
+        "reason": "The article states in the present tense that Skansen's open-air zoo contains Scandinavian animals including the brown bear, which supports the claim that it still keeps Nordic animals, bears among them, today.",
+        "claim_year": 2026,
+        "text": "Skansen's zoo still keeps Nordic animals, bears among them, more than a century later."
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "Stresemann dies in October 1929, less than three years after receiving the prize.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Stresemann",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He died of a series of strokes on 3 October 1929 at the age of 51, before he could make any further diplomatic progress towards this idea.",
+        "reason": "The article states Stresemann died on 3 October 1929 and that he shared the 1926 Nobel Peace Prize, so his death came less than three years after the prize and after the December 1926 newspaper date.",
+        "claim_year": 1929,
+        "text": "Stresemann dies in October 1929, less than three years after receiving the prize."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-4",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 22.0,
+        "y": 18.5,
+        "w": 70.0,
+        "h": 60.0,
+        "reason": "Caricature drawing spanning from Schück at the lectern on the left to the figure at the right edge; excludes the caption below and the headline above."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 10,
+        "y": 19,
+        "w": 52,
+        "h": 81,
+        "reason": "The box covers the group of four portrait photographs (Dawes and Chamberlain on top, Briand and Stresemann below) as one picture block. It excludes the headline above, the captions between the rows and the neighbouring column text. The bottom portraits are cut off by the edge of the close-up."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26636 nr 337, 24 pages, viewer id h1txgfzt0l0770b",
+      "map: read pages [3, 5, 24, 13, 6, 17]",
+      "read p3: 7 items, 4 with photo",
+      "read p5: 21 items, 1 with photo",
+      "read p24: 15 items, 2 with photo",
+      "read p13: 15 items, 1 with photo",
+      "read p6: 18 items, 5 with photo",
+      "read p17: 22 items, 1 with photo",
+      "post 1: Nobel prizes presented in a solemn Concert Hall ceremony | photo yes | hindsight kept",
+      "post 2: Chamberlain, Dawes, Briand and Stresemann named peace laureates | photo yes | hindsight kept",
+      "post 3: Madsen-Mygdal to lead a pure Venstre government in Denmark | photo no | hindsight rewritten from article",
+      "post 4: Better protection planned at Skansen's bear pits | photo no | hindsight kept",
+      "post 5: Editorial press review: how the peace laureates were chosen | photo no | hindsight kept"
+    ]
+  }
+}
