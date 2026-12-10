@@ -1,0 +1,335 @@
+{
+  "date": "1926-12-10",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 336,
+    "price": "15 öre",
+    "tidningar_id": "bvnr98sn2fhvdjk",
+    "dark_id": "dark-26634"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Wall painting in Knutby church showing Birgitta receiving a revelation during a ride, with a ladder and figures on a vaulted ceiling"
+  },
+  "lead_page": 13,
+  "posts": [
+    {
+      "id": "p13-1",
+      "headline": "Medieval Birgitta murals uncovered in Knutby church",
+      "dateline": "Uppland",
+      "text": "Henrik Cornell describes the newly found wall paintings in Knutby church, the most extensive series known in a Swedish building. They illustrate Birgitta's revelations after woodcuts from 1492 and are attributed to Albertus Pictor's school.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Wall painting in Knutby church showing Birgitta receiving a revelation during a ride, with a ladder and figures on a vaulted ceiling"
+      },
+      "hindsight": {
+        "text": "In 1999 Pope John Paul II named Birgitta one of Europe's patron saints.",
+        "wiki": "https://en.wikipedia.org/wiki/Bridget_of_Sweden"
+      },
+      "page": 13,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p3-1",
+      "headline": "Minister outlines state road policy: motorists to pay",
+      "dateline": "Stockholm",
+      "text": "Communications Minister Meurling tells the National Economic Association that road upkeep should fall on motorists as far as possible. Motor traffic's competition with the railways cannot be hindered, he says, and the railways must simplify operations.",
+      "photo": {
+        "file": "img/post2.jpg",
+        "alt": "Series of pen caricature sketches of participants in the discussion: Statsrådet Meurling at a lectern, Dahlberg, Nerell, Nyström, Åmark, Prof. Heckscher as chairman, Insulander and others."
+      },
+      "hindsight": {
+        "text": "Sweden switched from left-hand to right-hand traffic on 3 September 1967, known as Dagen H.",
+        "wiki": "https://en.wikipedia.org/wiki/Dagen_H"
+      },
+      "page": 3,
+      "position": "top left, centre-left",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "Venstre must form Denmark's new government alone",
+      "dateline": "Copenhagen",
+      "text": "The Social Democrats have made a coalition impossible, and Neergaard's unity plans came to nothing. Madsen-Mygdal is set to lead a pure Venstre government.",
+      "hindsight": {
+        "text": "Madsen-Mygdal lost the Conservative People's Party's parliamentary support in 1929 over military budget resources, and new elections followed.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p3-7",
+      "headline": "Lord Grey tipped for comeback as Lloyd George is dropped",
+      "dateline": "London",
+      "text": "The Evening Standard reports Lord Cowdray would give the Liberals a £1 million war chest on one condition: Lloyd George must go. Lord Grey is rumoured as a rival leader.",
+      "hindsight": {
+        "text": "Lloyd George remained Liberal leader until 1931.",
+        "wiki": "https://en.wikipedia.org/wiki/David_Lloyd_George"
+      },
+      "page": 3,
+      "position": "bottom centre-right",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: A new China",
+      "dateline": "Editorial",
+      "text": "The Peking government has effectively collapsed and the Cantonese regime is gaining ground. The Powers' treaty rights are shaken and Europe's position toward Asia is upended.",
+      "hindsight": {
+        "text": "In 1928 the Kuomintang's Northern Expedition took Peking and nominally reunified China.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 13,
+    "items": [
+      {
+        "lead": "Kiruna's naturopath.",
+        "text": "800 townspeople consult a Västerbotten healer; only 7 are found fully healthy and the pharmacy's sales climb.",
+        "page": 13
+      },
+      {
+        "lead": "Blockade at Margretelund.",
+        "text": "Syndicalist builders bar villa owners near Gothenburg from finishing their own water and drainage works, though the workers had been paid.",
+        "page": 16
+      },
+      {
+        "lead": "Tombola for jobless.",
+        "text": "A 1-krona ticket wins premium bonds, furniture or a motorcycle with sidecar.",
+        "page": 15
+      },
+      {
+        "lead": "Ribana underwear.",
+        "text": "A large ad shows a man in long underwear at his chest of drawers: \"Tag till vana, bär Ribana.\"",
+        "page": 15
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-10T21:38:12+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      24,
+      4,
+      15,
+      16,
+      13
+    ],
+    "tokens": {
+      "input": 221342,
+      "output": 20750,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20517,
+          "output_tokens": 961
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2034
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 2421
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3096
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2806
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3354
+        },
+        {
+          "step": "2-read-p13",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2052
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20988,
+          "output_tokens": 2855
+        },
+        {
+          "step": "4-guard-p13-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7924,
+          "output_tokens": 119
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3266,
+          "output_tokens": 138
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3276,
+          "output_tokens": 179
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2926,
+          "output_tokens": 144
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1522,
+          "output_tokens": 278
+        },
+        {
+          "step": "4-guard-p3-7",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20929,
+          "output_tokens": 139
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15722,
+          "output_tokens": 174
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p13-1",
+        "claim": "In 1999 Pope John Paul II named Birgitta one of Europe's patron saints.",
+        "wiki": "https://en.wikipedia.org/wiki/Bridget_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 1 October 1999, Pope John Paul II named Saint Bridget a patron saint of Europe.",
+        "reason": "The article states directly that in 1999 Pope John Paul II named Bridget a patron saint of Europe, which is after the 1926 newspaper date.",
+        "claim_year": 1999,
+        "text": "In 1999 Pope John Paul II named Birgitta one of Europe's patron saints."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Sweden switched from left-hand to right-hand traffic on 3 September 1967, known as Dagen H.",
+        "wiki": "https://en.wikipedia.org/wiki/Dagen_H",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Dagen H (H-day), typically known today as \"Högertrafikomläggningen\" (lit. 'the right-hand traffic reorganisation'), was on 3 September 1967, the day where Sweden would switch from driving on the left-hand side of the road to the right.",
+        "reason": "The article states that Dagen H was on 3 September 1967, when Sweden switched from left-hand to right-hand traffic. This is after the newspaper date of December 1926.",
+        "claim_year": 1967,
+        "text": "Sweden switched from left-hand to right-hand traffic on 3 September 1967, known as Dagen H."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Madsen-Mygdal's government lasted until 1929, when Stauning's Social Democrats took over.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "His government had the parliamentary support of the Conservative People's Party, but he lost their support in 1929 when the Conservative People's Party was not satisfied with the resources allocated to the military in the budget.",
+        "reason": "The article says Madsen-Mygdal was prime minister from 1926 to 1929 and that after he lost Conservative support, new elections brought the Social Democrats and the Social Liberals into power. It never names Stauning or says his Social Democrats took over, so the claim goes beyond the text. The article does support that his government ended in 1929 after losing Conservative support.",
+        "claim_year": 1929,
+        "text": "Madsen-Mygdal lost the Conservative People's Party's parliamentary support in 1929 over military budget resources, and new elections followed.",
+        "year": 1929
+      },
+      {
+        "story_id": "p3-7",
+        "claim": "Lloyd George remained Liberal leader until 1931.",
+        "wiki": "https://en.wikipedia.org/wiki/David_Lloyd_George",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "After an awkward reunion with Asquith's faction in 1923, Lloyd George led the weak Liberal Party from 1926 to 1931.",
+        "reason": "The article states that Lloyd George led the Liberal Party from 1926 to 1931, so he held the leadership until 1931. The event is after the newspaper date of December 1926.",
+        "claim_year": 1931,
+        "text": "Lloyd George remained Liberal leader until 1931."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "In 1928 the Kuomintang's Northern Expedition took Peking and nominally reunified China.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 6 June, the NRA Third Collective Army marched into Beijing, ending the Beiyang government.",
+        "reason": "The article states that in June 1928 NRA forces marched into Beijing, ending the Beiyang government. It also says Zhang Xueliang's allegiance to Nanjing in December 1928 marked the reunification of China, though the country stayed de facto divided among military leaders, which fits the claim's word 'nominally'.",
+        "claim_year": 1928,
+        "text": "In 1928 the Kuomintang's Northern Expedition took Peking and nominally reunified China."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p13-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.3,
+        "y": 19.1,
+        "w": 63.3,
+        "h": 62.1,
+        "reason": "The framed photograph of the Knutby church wall painting (Birgitta receiving a revelation during a ride, with ladders and figures on the vault) sits below the headline and above the caption line; the box covers the dark border frame only and excludes the caption and surrounding text."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 6.5,
+        "y": 19.5,
+        "w": 59.5,
+        "h": 61.5,
+        "reason": "The series of pen caricature sketches (Meurling at lectern, Dahlberg, Nerell, Nyström, Åmark, Heckscher, Insulander) sits above the headline and left of the column rule; the box covers all the sketches including their name labels and excludes the headline below."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post3",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26634%2Fbib13434192_19261210_11632_336_0003.jp2/pct:79.84,6.53,17.92,23.92/!969,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26634 nr 336, 24 pages, viewer id bvnr98sn2fhvdjk",
+      "map: read pages [3, 24, 4, 15, 16, 13]",
+      "read p3: 9 items, 4 with photo",
+      "read p24: 14 items, 3 with photo",
+      "read p4: 21 items, 1 with photo",
+      "read p15: 16 items, 3 with photo",
+      "read p16: 23 items, 3 with photo",
+      "read p13: 11 items, 2 with photo",
+      "post 1: Medieval Birgitta murals uncovered in Knutby church | photo yes | hindsight kept",
+      "post 2: Minister outlines state road policy: motorists to pay | photo yes | hindsight kept",
+      "photo post3: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26634%2Fbib13434192_19261210_11632_336_0003.jp2/pct:79.84,6.53,17.92,23.92/!969,1400/0/default.jpg)",
+      "post 3: Venstre must form Denmark's new government alone | photo no | hindsight rewritten from article",
+      "post 4: Lord Grey tipped for comeback as Lloyd George is dropped | photo no | hindsight kept",
+      "post 5: Editorial: A new China | photo no | hindsight kept"
+    ]
+  }
+}
