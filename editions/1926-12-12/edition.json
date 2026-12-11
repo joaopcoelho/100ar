@@ -1,0 +1,316 @@
+{
+  "date": "1926-12-12",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 338,
+    "price": "15 öre",
+    "tidningar_id": "vd69tsf65rcsv0x",
+    "dark_id": "dark-26675"
+  },
+  "lead_page": 24,
+  "posts": [
+    {
+      "id": "p24-5",
+      "headline": "Crime writer Agatha Christie vanishes without a trace",
+      "dateline": "London",
+      "text": "A London telegram reports that the crime writer has disappeared. Police are searching with all means but have found no trace.",
+      "hindsight": {
+        "text": "Christie was found ten days after she vanished, on 14 December 1926, staying at a hotel in Harrogate.",
+        "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie"
+      },
+      "page": 24,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p3-5",
+      "headline": "Tanner gets Finland's ministry list ready, Voionmaa to foreign office",
+      "dateline": "Helsingfors",
+      "text": "Väinö Tanner is to be prime minister and Professor Voionmaa foreign minister. Miina Sillanpää is named assistant social minister.",
+      "hindsight": {
+        "text": "Tanner's minority socialist government passed a series of important social reforms during its time in office.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p22-1",
+      "headline": "No permanent control of Germany; ending Entente control meets obstacles",
+      "dateline": "Geneva",
+      "text": "The League Council agrees on the nature of armaments control, but Poincaré blocks a decision to end the Entente's own control. The question is \"not yet ripe\".",
+      "page": 22,
+      "position": "top centre-right",
+      "hot": false
+    },
+    {
+      "id": "p3-3",
+      "headline": "Carina Ari named maître de ballet at the Paris Opera",
+      "dateline": "Paris",
+      "text": "The Swedish dancer's first task is to stage her own classical ballet, \"Rayon de lune\".",
+      "hindsight": {
+        "text": "In 1961, Carina Ari created an annual scholarship for a promising young dancer and an annual medal for those who promote dance in Sweden.",
+        "wiki": "https://en.wikipedia.org/wiki/Carina_Ari"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p11-3",
+      "headline": "Editorial: Denmark's farmer prime minister Madsen-Mygdal",
+      "dateline": "Editorial",
+      "text": "A commentary portrays the agriculture minister turned premier as a farmer who returned to politics reluctantly and leans on the Conservatives. \"Time has changed him a great deal.\"",
+      "hindsight": {
+        "text": "Madsen-Mygdal remained Denmark's prime minister until 1929.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal"
+      },
+      "page": 11,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 11,
+    "items": [
+      {
+        "lead": "Crayfish at Långbro.",
+        "text": "Criminal police put the hospital's loss on the bailiff's crayfish purchases at 798 kronor; \"You don't book them as fish, do you\".",
+        "page": 11
+      },
+      {
+        "lead": "Bakery strike.",
+        "text": "Workers at a Malmö cooperative bakery walk out to stop a foreman who drank on the job from being demoted.",
+        "page": 3
+      },
+      {
+        "lead": "Monte Carlo twice.",
+        "text": "The casino bank is broken twice in a few days, an English party taking 600,000 kronor.",
+        "page": 24
+      },
+      {
+        "lead": "Radioactive water.",
+        "text": "An ad offers radioactive water for gout, rheumatism and nerves.",
+        "page": 24
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-12T00:53:53+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      32,
+      22,
+      24,
+      11,
+      7
+    ],
+    "tokens": {
+      "input": 239070,
+      "output": 25712,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 40317,
+          "output_tokens": 1599
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2603
+        },
+        {
+          "step": "2-read-p32",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3591
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2172
+        },
+        {
+          "step": "2-read-p24",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2292
+        },
+        {
+          "step": "2-read-p11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2595
+        },
+        {
+          "step": "2-read-p07",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2157
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19996,
+          "output_tokens": 3105
+        },
+        {
+          "step": "3-compose-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20027,
+          "output_tokens": 3236
+        },
+        {
+          "step": "4-guard-p24-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21431,
+          "output_tokens": 220
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2723,
+          "output_tokens": 136
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3122,
+          "output_tokens": 197
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3019,
+          "output_tokens": 800
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3019,
+          "output_tokens": 837
+        },
+        {
+          "step": "4-guard-p11-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1496,
+          "output_tokens": 172
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p24-5",
+        "claim": "Christie was found ten days after she vanished, on 14 December 1926, staying at a hotel in Harrogate.",
+        "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 14 December 1926, she was located at the Swan Hydropathic Hotel in Harrogate, Yorkshire, 184 miles (296 km) north of her home in Sunningdale, registered as \"Mrs Tressa Neele\" (the surname of her husband's lover) from \"Capetown [sic] S.A.\" (South Africa).",
+        "reason": "The article states that she was located on 14 December 1926 at a hotel in Harrogate, after not being found for another 10 days following her disappearance on 3 December. This is after the newspaper date of 12 December 1926.",
+        "claim_year": 1926,
+        "text": "Christie was found ten days after she vanished, on 14 December 1926, staying at a hotel in Harrogate."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Tanner's Social Democratic minority cabinet lasted a year, until December 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Tanner's minority socialist government passed a series of important social reforms during its time in office, which included a liberal amnesty law, reduced duties on imported foods, and pension and health insurance laws.",
+        "reason": "The article says Tanner was Prime Minister in 1926–1927 and that his minority government passed social reforms, but it never says the cabinet lasted a year or ended in December 1927.",
+        "claim_year": 1927,
+        "text": "Tanner's minority socialist government passed a series of important social reforms during its time in office.",
+        "year": 1927
+      },
+      {
+        "story_id": "p22-1",
+        "claim": "The Inter-Allied military control commission in Germany was wound up in January 1927.",
+        "wiki": "https://en.wikipedia.org/wiki/Inter-Allied_Commission_of_Control",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Carina Ari is remembered today through the Carina Ari Medal, awarded for achievements in dance.",
+        "wiki": "https://en.wikipedia.org/wiki/Carina_Ari",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In 1961, she created an annual scholarship to be awarded to a promising young dancer, as well as an annual medal to recognize those who promote the development of dance in Sweden.",
+        "reason": "The article says she created an annual medal in 1961 to recognize those who promote dance in Sweden. It never calls it the \"Carina Ari Medal\" and never says she is remembered through it today. The only thing it says bears her name is the second foundation and the Carina Ari Library.",
+        "claim_year": 2026,
+        "text": "In 1961, Carina Ari created an annual scholarship for a promising young dancer and an annual medal for those who promote dance in Sweden.",
+        "year": 1961
+      },
+      {
+        "story_id": "p11-3",
+        "claim": "Madsen-Mygdal remained Denmark's prime minister until 1929.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Thomas Madsen-Mygdal (24 December 1876 – 23 February 1943) was a Danish politician from Venstre who served as the prime minister of Denmark from 1926 to 1929.",
+        "reason": "The article states he served as prime minister from 1926 to 1929, and that his government lost parliamentary support in 1929 leading to new elections. This is after the newspaper date of 1926-12-12, so it is hindsight.",
+        "claim_year": 1929,
+        "text": "Madsen-Mygdal remained Denmark's prime minister until 1929."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p24-5",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.8,
+        "y": 22.2,
+        "w": 27.5,
+        "h": 44.9,
+        "reason": "The halftone portrait of a woman in a cloche hat sits directly under the headline 'Den försvunna författarinnan' and above the caption 'Agathe Clarissa Christie.' The box covers the framed photo only and leaves out the caption and headline."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post1",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0024.jp2/pct:59.141,10.265,11.334,10.74/613,/0/default.jpg"
+      },
+      {
+        "what": "photo post2",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0003.jp2/pct:80.06,8.41,19.71,20.14/!1067,1400/0/default.jpg"
+      },
+      {
+        "what": "photo post4",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0003.jp2/pct:40.15,8.53,18.82,19.5/!1019,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26675 nr 338, 48 pages, viewer id vd69tsf65rcsv0x",
+      "map: read pages [3, 32, 22, 24, 11, 7]",
+      "read p3: 15 items, 3 with photo",
+      "read p32: 22 items, 4 with photo",
+      "read p22: 12 items, 3 with photo",
+      "read p24: 15 items, 3 with photo",
+      "read p11: 15 items, 3 with photo",
+      "read p7: 11 items, 5 with photo",
+      "compose attempt 1: ['post #5 must be the lead editorial']",
+      "photo post1: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0024.jp2/pct:59.141,10.265,11.334,10.74/613,/0/default.jpg)",
+      "post 1: Crime writer Agatha Christie vanishes without a trace | photo no | hindsight kept",
+      "photo post2: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0003.jp2/pct:80.06,8.41,19.71,20.14/!1067,1400/0/default.jpg)",
+      "post 2: Tanner gets Finland's ministry list ready, Voionmaa to foreign office | photo no | hindsight rewritten from article",
+      "post 3: No permanent control of Germany; ending Entente control meets obstacles | photo no | hindsight DROPPED (article not found)",
+      "photo post4: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26675%2Fbib13434192_19261212_11632_338_0003.jp2/pct:40.15,8.53,18.82,19.5/!1019,1400/0/default.jpg)",
+      "post 4: Carina Ari named maître de ballet at the Paris Opera | photo no | hindsight rewritten from article",
+      "post 5: Editorial: Denmark's farmer prime minister Madsen-Mygdal | photo no | hindsight kept"
+    ]
+  }
+}
