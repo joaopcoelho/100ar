@@ -1,0 +1,311 @@
+{
+  "date": "1926-12-13",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 339,
+    "price": null,
+    "tidningar_id": null,
+    "dark_id": "dark-26677"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Night photograph of Regeringsgatan illuminated with strings of lights forming garlands and an R emblem."
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-3",
+      "headline": "Stockholm's big Christmas window Sunday draws huge crowds",
+      "dateline": "Stockholm",
+      "text": "Buses and cars are rerouted as the main shopping streets fill up. Outside P. U. Bergström and NK, the moving displays cause a \"veritable traffic stop\".",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Night photograph of Regeringsgatan illuminated with strings of lights forming garlands and an R emblem."
+      },
+      "hindsight": {
+        "text": "In 1961–63 the NK building was extended along the Regeringsgatan facade.",
+        "wiki": "https://en.wikipedia.org/wiki/Nordiska_Kompaniet"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-7",
+      "headline": "Geneva: Allied control of Germany to end 31 January",
+      "dateline": "Geneva",
+      "text": "Agreement is reached on the Versailles military provisions except for two points. The control commission leaves Germany on 31 January 1927, and the ambassadors' conference keeps fortifications and war materiel.",
+      "hindsight": {
+        "text": "The last Anglo-French-Belgian occupation troops withdrew from Germany on 30 June 1930.",
+        "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+      },
+      "page": 3,
+      "position": "centre bottom",
+      "hot": true
+    },
+    {
+      "id": "p3-10",
+      "headline": "Uppsala students hail Nobel laureate Svedberg with torchlight procession",
+      "dateline": "Uppsala",
+      "text": "Back from the Nobel ceremonies, Professor The Svedberg is honoured with song and speeches. He thanks the students and closes with a cheer for Uppsala University.",
+      "hindsight": {
+        "text": "In 1949 Svedberg received the Franklin Medal from the Franklin Institute for his work with the ultracentrifuge.",
+        "wiki": "https://en.wikipedia.org/wiki/The_Svedberg"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-11",
+      "headline": "Madsen-Mygdal's Danish cabinet list nearly complete",
+      "dateline": "Copenhagen",
+      "text": "Candidates are no problem, and Neergaard is expected at Finance. A state loan of about 200 million kronor awaits the new minister.",
+      "hindsight": {
+        "text": "Madsen-Mygdal lost Conservative parliamentary support in 1929 over military funding in the budget, which led to new elections.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal"
+      },
+      "page": 3,
+      "position": "bottom centre-right",
+      "hot": false
+    },
+    {
+      "id": "p3-4",
+      "headline": "Letter: where has vigorous congregational singing gone?",
+      "dateline": "Editorial",
+      "text": "A reader says choirs dominate church singing in Stockholm's big churches and congregations stay silent. He suggests spreading the choir singers through the church to lead the hymns.",
+      "hindsight": {
+        "text": "The Church of Sweden separated from the Swedish state in 2000.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden"
+      },
+      "page": 3,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 17,
+    "items": [
+      {
+        "lead": "Skansen sells out.",
+        "text": "The Christmas market crowd buys nearly everything and the glögg is popular.",
+        "page": 17
+      },
+      {
+        "lead": "Joyride ends in ruin.",
+        "text": "In Gothenburg a thief ignores police stop signals and sends a stolen Ford coupé over a steep edge near Otterhällan; he is still at large.",
+        "page": 28
+      },
+      {
+        "lead": "Gale topples train.",
+        "text": "On Norway's Rjukan line an electric train overturns and burns, and sparks set a nearby farm on fire.",
+        "page": 3
+      },
+      {
+        "lead": "Sharp blades, 8 kr.",
+        "text": "The Bello machine promises \"always a sharp razor blade\" by sharpening used blades at home.",
+        "page": 15
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-13T23:06:33+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      28,
+      17,
+      15,
+      16,
+      2
+    ],
+    "tokens": {
+      "input": 207760,
+      "output": 23454,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23817,
+          "output_tokens": 1067
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2389
+        },
+        {
+          "step": "2-read-p28",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2705
+        },
+        {
+          "step": "2-read-p17",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2622
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3399
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1882
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3958
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22213,
+          "output_tokens": 3393
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2065,
+          "output_tokens": 217
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3256,
+          "output_tokens": 129
+        },
+        {
+          "step": "4-guard-p3-7",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20243,
+          "output_tokens": 756
+        },
+        {
+          "step": "4-guard-p3-10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2080,
+          "output_tokens": 538
+        },
+        {
+          "step": "4-guard-p3-11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1513,
+          "output_tokens": 258
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8304,
+          "output_tokens": 141
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-3",
+        "claim": "NK still trades from the same Hamngatan building in central Stockholm, which opened in 1915.",
+        "wiki": "https://en.wikipedia.org/wiki/Nordiska_Kompaniet",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "The building was extended in 1961–63 by architect Hans Asplund along the facade on Regeringsgatan.",
+        "reason": "The article says the purpose-built building opened on Hamngatan in 1915, but it never says NK still trades from that building today. The 1915 opening predates the 1926 newspaper, so it is not hindsight. The article does mention the neon sign being on the NK building's roof since 1964, but that does not state the store still trades there now.",
+        "claim_year": 2026,
+        "text": "In 1961–63 the NK building was extended along the Regeringsgatan facade.",
+        "year": 1963
+      },
+      {
+        "story_id": "p3-7",
+        "claim": "In 1936 Hitler remilitarised the Rhineland, in breach of the Versailles Treaty.",
+        "wiki": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "On 30 June 1930, after speeches and the lowering of flags, the last troops of the Anglo-French-Belgian occupation force withdrew from Germany.",
+        "reason": "The article says only that Ramsay MacDonald spoke \"following the German re-militarisation of the Rhineland in 1936\". It never names Hitler as the one who did it. It also does not say in that sentence that the act breached the Versailles Treaty.",
+        "claim_year": 1936,
+        "text": "The last Anglo-French-Belgian occupation troops withdrew from Germany on 30 June 1930.",
+        "year": 1930
+      },
+      {
+        "story_id": "p3-10",
+        "claim": "Svedberg's pioneering ultracentrifuge work on proteins and colloids helped shape modern biochemistry.",
+        "wiki": "https://en.wikipedia.org/wiki/The_Svedberg",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "From the Franklin Institute, Svedberg was given the Franklin Medal in 1949 for his work with the ultracentrifuge.",
+        "reason": "The article says Svedberg developed analytical ultracentrifugation and showed it could distinguish pure proteins. It never says his work helped shape modern biochemistry, so the claim goes beyond the text.",
+        "claim_year": 2026,
+        "text": "In 1949 Svedberg received the Franklin Medal from the Franklin Institute for his work with the ultracentrifuge.",
+        "year": 1949
+      },
+      {
+        "story_id": "p3-11",
+        "claim": "Madsen-Mygdal's Venstre government lasted until 1929, when Stauning's Social Democrats took over.",
+        "wiki": "https://en.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "His government had the parliamentary support of the Conservative People's Party, but he lost their support in 1929 when the Conservative People's Party was not satisfied with the resources allocated to the military in the budget.",
+        "reason": "The article says Madsen-Mygdal was prime minister from 1926 to 1929 and that after he lost Conservative support, new elections brought the Social Democrats and the Danish Social Liberal Party to power. It never says Stauning or that the Social Democrats alone took over, so the claim goes beyond the text.",
+        "claim_year": 1929,
+        "text": "Madsen-Mygdal lost Conservative parliamentary support in 1929 over military funding in the budget, which led to new elections.",
+        "year": 1929
+      },
+      {
+        "story_id": "p3-4",
+        "claim": "The Church of Sweden separated from the Swedish state in 2000.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 2000, the Church of Sweden ceased to be the state church, but it maintains strong ties with communities, particularly in relation to rites of passage.",
+        "reason": "The article states that in 2000 the Church of Sweden ceased to be the state church, which matches the claim of separation from the state in 2000, an event after the 1926 newspaper date.",
+        "claim_year": 2000,
+        "text": "The Church of Sweden separated from the Swedish state in 2000."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-3",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 16.8,
+        "y": 19.2,
+        "w": 64.4,
+        "h": 73.5,
+        "reason": "The framed night photograph of Regeringsgatan with light garlands and the R emblem, captioned 'Regeringsgatan i eldskrud'. The box covers the picture's dark frame and excludes the caption below and the headline text above."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26677 nr 339, 28 pages, viewer id None",
+      "map: read pages [3, 28, 17, 15, 16, 2]",
+      "read p3: 13 items, 2 with photo",
+      "read p28: 17 items, 3 with photo",
+      "read p17: 16 items, 4 with photo",
+      "read p15: 21 items, 5 with photo",
+      "read p16: 10 items, 2 with photo",
+      "read p2: 24 items, 3 with photo",
+      "post 1: Stockholm's big Christmas window Sunday draws huge crowds | photo yes | hindsight rewritten from article",
+      "post 2: Geneva: Allied control of Germany to end 31 January | photo no | hindsight rewritten from article",
+      "post 3: Uppsala students hail Nobel laureate Svedberg with torchlight procession | photo no | hindsight rewritten from article",
+      "post 4: Madsen-Mygdal's Danish cabinet list nearly complete | photo no | hindsight rewritten from article",
+      "post 5: Letter: where has vigorous congregational singing gone? | photo no | hindsight kept"
+    ]
+  }
+}
