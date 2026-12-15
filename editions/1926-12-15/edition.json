@@ -1,0 +1,324 @@
+{
+  "date": "1926-12-15",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 341,
+    "price": null,
+    "tidningar_id": null,
+    "dark_id": "dark-26679"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Interior of Bladåker church with the altar at the far end and pews along the aisle"
+  },
+  "lead_page": 15,
+  "posts": [
+    {
+      "id": "p15-1",
+      "headline": "Bladåker church to be inaugurated on Sunday",
+      "dateline": "Roslagen",
+      "text": "Bladåker is the third church architect Ä. Noreen has restored this autumn. The small medieval church now has heating, remodelled pews and uncovered 1600s wall paintings.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Interior of Bladåker church with the altar at the far end and pews along the aisle"
+      },
+      "page": 15,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p15-3",
+      "headline": "Prince of Wales walks into an East End pub",
+      "dateline": "London",
+      "text": "He enters The Bricklayers' Arms in Stepney Green, orders a beer and drinks it to the crowd's cheers. \"He is a Stepney boy.\"",
+      "hindsight": {
+        "text": "Edward abdicated as king in December 1936, less than a year after taking the throne.",
+        "wiki": "https://en.wikipedia.org/wiki/Edward_VIII"
+      },
+      "page": 15,
+      "position": "centre",
+      "hot": false
+    },
+    {
+      "id": "p30-1",
+      "headline": "Swedish sculptors on their new works and plans",
+      "dateline": "Culture",
+      "text": "Ivar Johnsson is finishing a polychrome wooden altarpiece for Degeberga church and sketching a frieze for the City Library entrance. Olof Ahlberg is working on an altar sculpture for Rödö church.",
+      "photo": {
+        "file": "img/post3.jpg",
+        "alt": "Line-drawn sketch of Ivar Johnsson's frieze for the City Library entrance, showing classical figures and warriors"
+      },
+      "hindsight": {
+        "text": "Gunnar Asplund's Stockholm City Library opened in 1928.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_Public_Library"
+      },
+      "page": 30,
+      "position": "top centre, across columns",
+      "hot": true
+    },
+    {
+      "id": "p15-4",
+      "headline": "London counts over 100,000 street accidents a year",
+      "dateline": "London",
+      "text": "About 1,000 are fatal, mostly caused by cars. The County Council wants a conference with all parties, pedestrians included, after introducing roundabouts and one-way traffic.",
+      "hindsight": {
+        "text": "Britain introduced the Belisha beacon at pedestrian crossings in 1934.",
+        "wiki": "https://en.wikipedia.org/wiki/Belisha_beacon"
+      },
+      "page": 15,
+      "position": "bottom centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: road workers' unions stake a new monopoly claim",
+      "dateline": "Editorial",
+      "text": "On the communications minister's road programme, the paper notes that the unions now claim road work as union territory.",
+      "hindsight": {
+        "text": "Sweden switched from left-hand to right-hand traffic in 1967, on Dagen H.",
+        "wiki": "https://en.wikipedia.org/wiki/Dagen_H"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 19,
+    "items": [
+      {
+        "lead": "Jackpot workers keep working.",
+        "text": "Two Aneby cement foundry workers win the 200,000 kr premium bond prize and carry on with their shift.",
+        "page": 19
+      },
+      {
+        "lead": "Kerosene stove fatality.",
+        "text": "In Borås, 81-year-old August Sandberg is fatally burned when he tries to light a stove with kerosene.",
+        "page": 19
+      },
+      {
+        "lead": "Hundred-krone bus fare.",
+        "text": "A Swede on a Copenhagen omnibus mistakes the conductor's request for a five-øre extra fare and hands him a 100-krone note.",
+        "page": 10
+      },
+      {
+        "lead": "Rejuven.",
+        "text": "A pharmacy tonic is advertised against hardening of the arteries, fatigue, mental weakness and old-age symptoms.",
+        "page": 30
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-15T03:28:26+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      30,
+      4,
+      19,
+      15,
+      16,
+      10
+    ],
+    "tokens": {
+      "input": 202290,
+      "output": 21958,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 25419,
+          "output_tokens": 1100
+        },
+        {
+          "step": "2-read-p30",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 3167
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2428
+        },
+        {
+          "step": "2-read-p19",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2172
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2300
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2793
+        },
+        {
+          "step": "2-read-p10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20306,
+          "output_tokens": 3070
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20692,
+          "output_tokens": 3873
+        },
+        {
+          "step": "4-guard-p15-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1372,
+          "output_tokens": 110
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2571,
+          "output_tokens": 126
+        },
+        {
+          "step": "4-guard-p15-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 16246,
+          "output_tokens": 201
+        },
+        {
+          "step": "4-guard-p30-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2289,
+          "output_tokens": 152
+        },
+        {
+          "step": "5-photo-post3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2896,
+          "output_tokens": 119
+        },
+        {
+          "step": "4-guard-p15-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3633,
+          "output_tokens": 164
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3249,
+          "output_tokens": 183
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p15-1",
+        "claim": "Bladåker Church, a medieval church in Roslagen, is still in use today.",
+        "wiki": "https://en.wikipedia.org/wiki/Bladåker_Church",
+        "kept": false,
+        "rewritten": false,
+        "supported": false,
+        "quote": "",
+        "reason": "The article describes Bladåker Church as a Lutheran church in the Archdiocese of Uppsala and gives its history and architecture, but it never says the church is still in use today. Present-tense descriptions of the building do not state continued use.",
+        "claim_year": 2026,
+        "rewrite_rejected": null
+      },
+      {
+        "story_id": "p15-3",
+        "claim": "Edward abdicated as king in December 1936, less than a year after taking the throne.",
+        "wiki": "https://en.wikipedia.org/wiki/Edward_VIII",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Edward VIII (Edward Albert Christian George Andrew Patrick David; 23 June 1894 – 28 May 1972), later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year.",
+        "reason": "The article states Edward became king on 20 January 1936 and abdicated in December of the same year, so less than a year after taking the throne. This happened in 1936, after the 1926 newspaper date.",
+        "claim_year": 1936,
+        "text": "Edward abdicated as king in December 1936, less than a year after taking the throne."
+      },
+      {
+        "story_id": "p30-1",
+        "claim": "Gunnar Asplund's Stockholm City Library opened in 1928.",
+        "wiki": "https://en.wikipedia.org/wiki/Stockholm_Public_Library",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Officially opened on 31 March 1928 in the presence of Prince Eugen, due to financial constraints the library was still missing its west wing which was only added in 1932 to complete the approximately square base around the rotunda of the main reading room.",
+        "reason": "The article states the library was officially opened on 31 March 1928, which is after the newspaper date of December 1926 and matches the claim.",
+        "claim_year": 1928,
+        "text": "Gunnar Asplund's Stockholm City Library opened in 1928."
+      },
+      {
+        "story_id": "p15-4",
+        "claim": "Britain introduced the Belisha beacon at pedestrian crossings in 1934.",
+        "wiki": "https://en.wikipedia.org/wiki/Belisha_beacon",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The beacons were named after Leslie Hore-Belisha (1893–1957), the Minister of Transport who, in 1934, added beacons to pedestrian crossings, marked by large metal studs in the road surface.",
+        "reason": "The article states that in 1934 Hore-Belisha, as Minister of Transport, added beacons to pedestrian crossings in the UK. This is after the 1926 newspaper date.",
+        "claim_year": 1934,
+        "text": "Britain introduced the Belisha beacon at pedestrian crossings in 1934."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Sweden switched from left-hand to right-hand traffic in 1967, on Dagen H.",
+        "wiki": "https://en.wikipedia.org/wiki/Dagen_H",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Dagen H (H-day), typically known today as \"Högertrafikomläggningen\" (lit. 'the right-hand traffic reorganisation'), was on 3 September 1967, the day where Sweden would switch from driving on the left-hand side of the road to the right.",
+        "reason": "The article states that Dagen H took place on 3 September 1967, when Sweden switched from left-hand to right-hand traffic. This is after the newspaper date of 1926-12-15.",
+        "claim_year": 1967,
+        "text": "Sweden switched from left-hand to right-hand traffic in 1967, on Dagen H."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p15-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.5,
+        "y": 19.3,
+        "w": 64,
+        "h": 69.5,
+        "reason": "The photo of the church interior, with the altar and chandelier at the far end and pews along the aisle, sits under the headline and above the caption 'Interiör från kyrkan med altaret i fonden'. The box covers only the framed picture."
+      },
+      {
+        "slug": "post3",
+        "story_id": "p30-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.6,
+        "y": 19.0,
+        "w": 81.4,
+        "h": 64.5,
+        "reason": "Line-drawn sketch of the frieze showing classical figures and warriors, bounded by its dark frame; the caption below and the headline above are excluded, and it is cut off at the right edge of the close-up."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26679 nr 341, 30 pages, viewer id None",
+      "map: read pages [30, 4, 19, 15, 16, 10]",
+      "read p30: 17 items, 3 with photo",
+      "read p4: 14 items, 0 with photo",
+      "read p19: 14 items, 2 with photo",
+      "read p15: 12 items, 4 with photo",
+      "read p16: 15 items, 4 with photo",
+      "read p10: 16 items, 6 with photo",
+      "post 1: Bladåker church to be inaugurated on Sunday | photo yes | hindsight DROPPED (The article describes Bladåker Church as a Lutheran church in the Archdiocese of Uppsala and gives its history and architecture, but it never says the church is still in use today. Present-tense descriptions of the building do not state continued use.)",
+      "post 2: Prince of Wales walks into an East End pub | photo no | hindsight kept",
+      "post 3: Swedish sculptors on their new works and plans | photo yes | hindsight kept",
+      "post 4: London counts over 100,000 street accidents a year | photo no | hindsight kept",
+      "post 5: Editorial: road workers' unions stake a new monopoly claim | photo no | hindsight kept"
+    ]
+  }
+}
