@@ -1,0 +1,315 @@
+{
+  "date": "1926-12-16",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 342,
+    "price": null,
+    "tidningar_id": "bvnr98wn0qcz6rk",
+    "dark_id": "dark-26681"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Drawn portrait of Prince Wilhelm"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-4",
+      "headline": "Prince Wilhelm's America trip to be covered in letters for SvD",
+      "dateline": "Stockholm",
+      "text": "Svenska Dagbladet has secured travel letters from Prince Wilhelm's American journey. He leaves right after Christmas, begins a three-month lecture tour in mid-January and hopes to avoid official festivities.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Drawn portrait of Prince Wilhelm"
+      },
+      "hindsight": {
+        "text": "Prince Wilhelm died in his sleep in Flen in 1965, just before his 81st birthday.",
+        "wiki": "https://en.wikipedia.org/wiki/Prince_Wilhelm,_Duke_of_S%C3%B6dermanland"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p26-7",
+      "headline": "Agatha Christie found after eleven days",
+      "dateline": "Harrogate",
+      "text": "The novelist is found at a Yorkshire hotel, registered under a false name, and her husband Colonel Christie collects her. The Surrey police now face questions about the cost of the search.",
+      "page": 26,
+      "position": "centre right",
+      "hot": false
+    },
+    {
+      "id": "p6-1",
+      "headline": "Finnish opposition tries to force a no-confidence vote",
+      "dateline": "Helsingfors",
+      "text": "The coalition party's interpellation asks whether Tanner's government enjoys the Diet's confidence. The Swedish-side group has stressed that a skerry-defence bill was hastily prepared.",
+      "hindsight": {
+        "text": "Tanner's minority government fell in 1927, and he later served as Finland's foreign minister during the Winter War.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner"
+      },
+      "page": 6,
+      "position": "centre left",
+      "hot": false
+    },
+    {
+      "id": "p3-3",
+      "headline": "Police and traffic chief on tram drivers: high demands, 'normal' accident rate",
+      "dateline": "Stockholm",
+      "text": "Trams have priority because they are bound to rails, but drivers must show consideration to other road users. The traffic chief calls the accident rate normal.",
+      "photo": {
+        "file": "img/post4.jpg",
+        "alt": "Portrait of second police superintendent Gustaf Bäckman"
+      },
+      "hindsight": {
+        "text": "Stockholm's tram network was largely closed down in 1967, the year Sweden switched to right-hand traffic.",
+        "wiki": "https://en.wikipedia.org/wiki/Trams_in_Stockholm"
+      },
+      "page": 3,
+      "position": "centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: the state auditors' report, 'Räfst och rättarting'",
+      "dateline": "Editorial",
+      "text": "The auditing took three months this year, and the criticism concerns matters of principle: neglected state land, car inspection, state loans and pharmacy prices. New chairman J. B. Johansson is praised, and for the first time since 1913 there are no reservations.",
+      "hindsight": {
+        "text": "Parliament's separate state auditors were replaced in 2003 by the Swedish National Audit Office, Riksrevisionen.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_National_Audit_Office"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 9,
+    "items": [
+      {
+        "lead": "School strike.",
+        "text": "Over a quarter of Falsterbo's folk school pupils stay home because parents think their teacher cannot keep discipline.",
+        "page": 9
+      },
+      {
+        "lead": "Lamp trouble.",
+        "text": "Some 200 railway office staff at Stora kontoret sign a petition against the new indirect lighting, and an eye doctor will investigate.",
+        "page": 9
+      },
+      {
+        "lead": "Copenhagen embezzler.",
+        "text": "Wholesaler Peder Noe, 57 and previously convicted, confesses to taking at least 278,000 kr and cannot say where it went.",
+        "page": 6
+      },
+      {
+        "lead": "Fashion at Berns.",
+        "text": "Lejamagasinet marks its jubilee with a couple of hundred outfits, as young models parade between the tables to hit tunes.",
+        "page": 26
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-16T01:59:19+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      26,
+      20,
+      9,
+      6
+    ],
+    "tokens": {
+      "input": 184923,
+      "output": 23286,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22167,
+          "output_tokens": 981
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2144
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3206
+        },
+        {
+          "step": "2-read-p26",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2819
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3663
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 3367
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2511
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23160,
+          "output_tokens": 3028
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2677,
+          "output_tokens": 249
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2629,
+          "output_tokens": 137
+        },
+        {
+          "step": "4-guard-p6-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3146,
+          "output_tokens": 693
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2201,
+          "output_tokens": 151
+        },
+        {
+          "step": "5-photo-post4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2572,
+          "output_tokens": 114
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2101,
+          "output_tokens": 223
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-4",
+        "claim": "Prince Wilhelm later made documentary films and published travel books, and lived until 1965.",
+        "wiki": "https://en.wikipedia.org/wiki/Prince_Wilhelm,_Duke_of_S%C3%B6dermanland",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Wilhelm suffered from emphysema caused by several years of chain smoking and died in his sleep, from a heart attack, in Flen, just 12 days before his 81st birthday.",
+        "reason": "The article says Wilhelm died in 1965 and wrote several books, but it does not mention documentary films. It also does not describe the books as travel books. The claim as a whole is therefore not stated. Most of the book and photography material is also undated, so it does not show what came after December 1926. His death in 1965 is the only clearly later fact.",
+        "claim_year": 1965,
+        "text": "Prince Wilhelm died in his sleep in Flen in 1965, just before his 81st birthday.",
+        "year": 1965
+      },
+      {
+        "story_id": "p26-7",
+        "claim": "Christie never publicly explained the disappearance.",
+        "wiki": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_disappearance",
+        "kept": false,
+        "rewritten": false,
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p6-1",
+        "claim": "Tanner's minority government fell in 1927, and he later served as Finland's foreign minister during the Winter War.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4in%C3%B6_Tanner",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Väinö Tanner served as Prime Minister (1926–1927), Minister of Finance (1937–1939), Minister of Foreign Affairs (1939–1940), and after the Winter War Minister of Trade and Industry (1941–1942) and Minister of Finance (1942–1944).",
+        "reason": "The article gives Tanner's premiership as ending in 1927 and says he was Minister of Foreign Affairs in 1939–1940, and \"In the Winter War Väinö Tanner was the foreign minister.\" It does not use the word \"fell\", but the 1927 end of his term fits the claim.",
+        "claim_year": 1939,
+        "text": "Tanner's minority government fell in 1927, and he later served as Finland's foreign minister during the Winter War."
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Stockholm's tram network was largely closed down in 1967, the year Sweden switched to right-hand traffic.",
+        "wiki": "https://en.wikipedia.org/wiki/Trams_in_Stockholm",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In September 1967, in conjunction with the Swedish switch from left-hand to right-hand traffic, the last parts of the once large inner city street running tram network were closed.",
+        "reason": "The article states that the inner city tram network was closed in September 1967 alongside the switch to right-hand traffic, and that most tram lines were closed by then. This is after the 1926 newspaper date.",
+        "claim_year": 1967,
+        "text": "Stockholm's tram network was largely closed down in 1967, the year Sweden switched to right-hand traffic."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Parliament's separate state auditors were replaced in 2003 by the Swedish National Audit Office, Riksrevisionen.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_National_Audit_Office",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 15 December 2000, the Riksdag decided to merge both the Auditor General of the National Swedish Accounting and Audit Bureau and the Parliamentary (Riksdag) Auditors into the present-day Swedish National Audit Office, which took effect on 1 July 2003.",
+        "reason": "The article says the Parliamentary (Riksdag) Auditors were merged into the Swedish National Audit Office, which took effect on 1 July 2003. This supports the claim that the separate state auditors were replaced in 2003, though \"merged\" is slightly different from \"replaced\".",
+        "claim_year": 2003,
+        "text": "Parliament's separate state auditors were replaced in 2003 by the Swedish National Audit Office, Riksrevisionen."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-4",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.0,
+        "y": 18.7,
+        "w": 67.0,
+        "h": 81.3,
+        "reason": "The framed drawn portrait of Prince Wilhelm, under the headline 'Officiella festligheter komma att undvikas'. The box runs from the top-left of the frame border to the right border and extends past the bottom of the close-up, where the picture is cut off."
+      },
+      {
+        "slug": "post4",
+        "story_id": "p3-3",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.5,
+        "y": 19.0,
+        "w": 57.0,
+        "h": 61.2,
+        "reason": "Halftone portrait of Andre polisintendenten Gustaf Bäckman, bounded by the dark bottom rule at about y=1130 of 1400; the caption below is excluded."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26681 nr 342, 26 pages, viewer id bvnr98wn0qcz6rk",
+      "map: read pages [3, 4, 26, 20, 9, 6]",
+      "read p3: 11 items, 5 with photo",
+      "read p4: 18 items, 3 with photo",
+      "read p26: 19 items, 3 with photo",
+      "read p20: 21 items, 3 with photo",
+      "read p9: 22 items, 4 with photo",
+      "read p6: 14 items, 4 with photo",
+      "post 1: Prince Wilhelm's America trip to be covered in letters for SvD | photo yes | hindsight rewritten from article",
+      "post 2: Agatha Christie found after eleven days | photo no | hindsight DROPPED (article not found)",
+      "post 3: Finnish opposition tries to force a no-confidence vote | photo no | hindsight kept",
+      "post 4: Police and traffic chief on tram drivers: high demands, 'normal' accident rate | photo yes | hindsight kept",
+      "post 5: Editorial: the state auditors' report, 'Räfst och rättarting' | photo no | hindsight kept"
+    ]
+  }
+}
