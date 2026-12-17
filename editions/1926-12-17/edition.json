@@ -1,0 +1,337 @@
+{
+  "date": "1926-12-17",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 343,
+    "price": "15 öre",
+    "tidningar_id": null,
+    "dark_id": "dark-26680"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Stone relief by Carl Fagerberg for the Odd Fellow house on Västra Trädgårdsgatan, showing a figure bending over a reclining figure"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Milles' fountains for Linköping and Göteborg due by midsummer",
+      "dateline": "Stockholm",
+      "text": "Professor Milles hopes to finish both fountains by midsummer. First he prepares his big Tate Gallery exhibition in London, opening 1 February.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Stone relief by Carl Fagerberg for the Odd Fellow house on Västra Trädgårdsgatan, showing a figure bending over a reclining figure"
+      },
+      "hindsight": {
+        "text": "In 1931 Milles was brought to Cranbrook Educational Community in Michigan to serve as sculptor in residence.",
+        "wiki": "https://en.wikipedia.org/wiki/Carl_Milles"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-12",
+      "headline": "Greta Garbo offered 5,000 dollars a week",
+      "dateline": "Hollywood",
+      "text": "Garbo refuses to stay longer with Metro-Goldwyn and has an offer she cannot sign until her contract ends. Rumour has her marrying Mauritz Stiller, who is at Paramount on 3,500 dollars a week.",
+      "photo": {
+        "file": "img/post2.jpg",
+        "alt": "Portrait of Greta Garbo"
+      },
+      "hindsight": {
+        "text": "Garbo's last feature film was Two-Faced Woman in 1941.",
+        "wiki": "https://en.wikipedia.org/wiki/Greta_Garbo"
+      },
+      "page": 3,
+      "position": "bottom right",
+      "hot": true
+    },
+    {
+      "id": "p3-11",
+      "headline": "Lloyd George puts his war chest at the Liberals' disposal",
+      "dateline": "London",
+      "text": "The party committee accepts his political fund, this time without conditions, by 19 votes to 14. The Asquith wing's minority says the party has sold itself.",
+      "hindsight": {
+        "text": "In the 1929 general election the Liberals, under Lloyd George, campaigned on a public works programme called \"We Can Conquer Unemployment\".",
+        "wiki": "https://en.wikipedia.org/wiki/1929_United_Kingdom_general_election"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": true
+    },
+    {
+      "id": "p3-13",
+      "headline": "Shanghai may fall to the Cantonese forces",
+      "dateline": "London",
+      "text": "Official and business circles in London are anxious. Foreigners' lives are not threatened, but their property is.",
+      "hindsight": {
+        "text": "In April 1927 Chiang Kai-shek's forces turned on their Communist allies in Shanghai, killing thousands.",
+        "wiki": "https://en.wikipedia.org/wiki/Shanghai_massacre_of_1927"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Europe's backwardness is overstated",
+      "dateline": "Editorial",
+      "text": "A League of Nations memorandum shows world population up 5% and raw-material output up 16-18% since 1913. Europe's fear of overproduction is called short-sighted.",
+      "hindsight": {
+        "text": "Within three years the Great Depression hit, and European industrial output and trade fell sharply.",
+        "wiki": "https://en.wikipedia.org/wiki/Great_Depression"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 20,
+    "items": [
+      {
+        "lead": "Hotel strike assault.",
+        "text": "Waiter Börje Rothoff gets one month in prison and 50 kr in damages for attacking a strike-breaking watchman at Central Station.",
+        "page": 20
+      },
+      {
+        "lead": "Fire at Kiel.",
+        "text": "A drunken petty officer, refused shore leave, tries to set fire to the ammunition store of the battleship Schleswig-Holstein.",
+        "page": 20
+      },
+      {
+        "lead": "Christmas money arrives.",
+        "text": "Malmö's central post office takes in 5,000 registered letters and 8,000 postal orders from America, worth about half a million kronor.",
+        "page": 20
+      },
+      {
+        "lead": "Luxury telegrams to Germany.",
+        "text": "Greeting telegrams can now go from Sweden to Germany for a 50 öre surcharge, most of it going to the anti-tuberculosis association.",
+        "page": 4
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-17T12:30:43+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      19,
+      9,
+      2,
+      20
+    ],
+    "tokens": {
+      "input": 245148,
+      "output": 25776,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23769,
+          "output_tokens": 1058
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2905
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3716
+        },
+        {
+          "step": "2-read-p19",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2940
+        },
+        {
+          "step": "2-read-p09",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1999
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2803
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3836
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23516,
+          "output_tokens": 3323
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 5199,
+          "output_tokens": 278
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2148,
+          "output_tokens": 167
+        },
+        {
+          "step": "4-guard-p3-12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17322,
+          "output_tokens": 800
+        },
+        {
+          "step": "4-guard-p3-12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17322,
+          "output_tokens": 839
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2527,
+          "output_tokens": 115
+        },
+        {
+          "step": "4-guard-p3-11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2287,
+          "output_tokens": 229
+        },
+        {
+          "step": "4-guard-p3-13",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7502,
+          "output_tokens": 253
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 19633,
+          "output_tokens": 515
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "Milles moved to the United States in 1931 to head the sculpture department at Cranbrook Academy of Art in Michigan.",
+        "wiki": "https://en.wikipedia.org/wiki/Carl_Milles",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In 1931, American publisher George Gough Booth brought Milles to Cranbrook Educational Community, in Bloomfield Hills, Michigan, to serve as his sculptor in residence.",
+        "reason": "The article says that in 1931 George Gough Booth brought Milles to Cranbrook Educational Community in Bloomfield Hills, Michigan, as sculptor in residence. It does not say he headed the sculpture department at Cranbrook Academy of Art, so the claim's role is not stated. The move is dated 1931, after the newspaper date, but the specific claim is not supported.",
+        "claim_year": 1931,
+        "text": "In 1931 Milles was brought to Cranbrook Educational Community in Michigan to serve as sculptor in residence.",
+        "year": 1931
+      },
+      {
+        "story_id": "p3-12",
+        "claim": "Garbo never married, and retired from films in 1941.",
+        "wiki": "https://en.wikipedia.org/wiki/Greta_Garbo",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Two-Faced Woman (1941), which received poor reviews, was the last of her 28 feature films.",
+        "reason": "The article says Garbo never married, but it does not say she retired in 1941. It says Two-Faced Woman (1941) was her last film and that she did not intend to retire at first. She still signed a deal in 1942 and a contract in 1948, and she made screen tests in 1949 before the project fell through.",
+        "claim_year": 1941,
+        "text": "Garbo's last feature film was Two-Faced Woman in 1941.",
+        "year": 1941
+      },
+      {
+        "story_id": "p3-11",
+        "claim": "The Liberals fought the 1929 general election on Lloyd George's pledge to conquer unemployment and won 59 seats.",
+        "wiki": "https://en.wikipedia.org/wiki/1929_United_Kingdom_general_election",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "The Liberals campaigned on a comprehensive programme of public works under the title \"We Can Conquer Unemployment\".",
+        "reason": "The article says the Liberals campaigned on a public works programme titled \"We Can Conquer Unemployment\" in the 1929 election, but it never states that they won 59 seats (the results tables are empty). The seat count is therefore unsupported, and the claim as a whole fails.",
+        "claim_year": 1929,
+        "text": "In the 1929 general election the Liberals, under Lloyd George, campaigned on a public works programme called \"We Can Conquer Unemployment\".",
+        "year": 1929
+      },
+      {
+        "story_id": "p3-13",
+        "claim": "In April 1927 Chiang Kai-shek's forces turned on their Communist allies in Shanghai, killing thousands.",
+        "wiki": "https://en.wikipedia.org/wiki/Shanghai_massacre_of_1927",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The death toll in Shanghai was never precisely established. Some sources stated that over 1,000 Communists and KMT leftists were arrested, with some 300 were executed and more than 5,000 went missing; while others stated up to 5,000 to 10,000 Communists and leftists were killed within the following weeks.",
+        "reason": "The article describes the 12 April 1927 violent suppression of Communists in Shanghai by Chiang Kai-shek's forces, with some sources putting the killed at 5,000 to 10,000, and says the KMT-CCP alliance was the First United Front. This supports the claim of Chiang's forces turning on Communist allies and killing thousands in April 1927.",
+        "claim_year": 1927,
+        "text": "In April 1927 Chiang Kai-shek's forces turned on their Communist allies in Shanghai, killing thousands."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Within three years the Great Depression hit, and European industrial output and trade fell sharply.",
+        "wiki": "https://en.wikipedia.org/wiki/Great_Depression",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The period was marked by high rates of unemployment and poverty, drastic reductions in industrial production and international trade, and widespread bank and business failures around the world.",
+        "reason": "The article dates the Great Depression to 1929, within three years of December 1926. It describes drastic falls in industrial production and international trade worldwide, and it cites European examples such as Germany's industrial output decline and Britain's fall to 83% of its 1929 level.",
+        "claim_year": 1929,
+        "text": "Within three years the Great Depression hit, and European industrial output and trade fell sharply."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 8.0,
+        "y": 18.0,
+        "w": 63.5,
+        "h": 63.0,
+        "reason": "The relief photograph of Carl Fagerberg's Odd Fellow house relief sits above its caption 'Relief av Carl Fagerberg för Odd Fellowordens hus vid Västra Trädgårdsgatan'. Edges run from about x=113 to 998 px and y=133 to 600 px in the 1400x741 close-up."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-12",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 22.0,
+        "y": 17.5,
+        "w": 60.5,
+        "h": 61.0,
+        "reason": "The halftone portrait of Greta Garbo sits under the subheading and above the caption 'Greta Garbo.' The box covers the photo and its thin border, and leaves out the caption and text."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26680 nr 343, 28 pages, viewer id None",
+      "map: read pages [3, 4, 19, 9, 2, 20]",
+      "read p3: 15 items, 6 with photo",
+      "read p4: 22 items, 2 with photo",
+      "read p19: 14 items, 5 with photo",
+      "read p9: 11 items, 2 with photo",
+      "read p2: 17 items, 1 with photo",
+      "read p20: 23 items, 5 with photo",
+      "post 1: Milles' fountains for Linköping and Göteborg due by midsummer | photo yes | hindsight rewritten from article",
+      "post 2: Greta Garbo offered 5,000 dollars a week | photo yes | hindsight rewritten from article",
+      "post 3: Lloyd George puts his war chest at the Liberals' disposal | photo no | hindsight rewritten from article",
+      "post 4: Shanghai may fall to the Cantonese forces | photo no | hindsight kept",
+      "post 5: Editorial: Europe's backwardness is overstated | photo no | hindsight kept"
+    ]
+  }
+}
