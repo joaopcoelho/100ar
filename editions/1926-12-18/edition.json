@@ -1,0 +1,342 @@
+{
+  "date": "1926-12-18",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 344,
+    "price": "15 öre",
+    "tidningar_id": "cwpsb9xp20ck9vz",
+    "dark_id": "dark-26682"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Drawing of the City Hall tower seen from Tegelbacken, with a modern building in the foreground (Alternative III)"
+  },
+  "lead_page": 15,
+  "posts": [
+    {
+      "id": "p15-1",
+      "headline": "Three proposals for a central bridge between Norrmalm and Södermalm",
+      "dateline": "Stockholm",
+      "text": "The city planning board shows press models at the City Hall by city architect Hallman, engineer Lundborg and Professor Hörnell. No cost estimates are published yet.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Drawing of the City Hall tower seen from Tegelbacken, with a modern building in the foreground (Alternative III)"
+      },
+      "hindsight": {
+        "text": "The southern part of Centralbron was completed and inaugurated on June 16, 1959.",
+        "wiki": "https://en.wikipedia.org/wiki/Centralbron"
+      },
+      "page": 15,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p3-1",
+      "headline": "Fascist revolt in Lithuania, Smetona takes power",
+      "dateline": "Kovno",
+      "text": "The government is reported overthrown at 3 a.m. and the Slezevicius ministers are arrested. Martial law is proclaimed and troops are reported near the Polish border; \"No bloodshed has yet occurred\".",
+      "hindsight": {
+        "text": "In 1935, the Smetona government outlawed all other political parties.",
+        "wiki": "https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "Marx-Stresemann cabinet falls in the Reichstag",
+      "dateline": "Berlin",
+      "text": "The Reichstag backs the Social Democrats' no-confidence motion 249 to 171, with the German Nationalists joining in. Hindenburg asks the cabinet to carry on until a new one is formed.",
+      "hindsight": {
+        "text": "Marx formed a new cabinet in January 1927, this time including the German Nationalists.",
+        "wiki": "https://en.wikipedia.org/wiki/Fourth_Marx_cabinet"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-3",
+      "headline": "Atlasstaden, Stockholm's most modern quarter",
+      "dateline": "Stockholm",
+      "text": "A new town grows on the old Rörstrand and Atlas factory grounds, and 33 of 48 plots are sold. The district is planned for 4–5 thousand inhabitants in flats of 3–5 rooms.",
+      "hindsight": {
+        "text": "Kungsholmen, where the Atlas quarters rose, is today a central residential district of Stockholm.",
+        "wiki": "https://en.wikipedia.org/wiki/Kungsholmen"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": false
+    },
+    {
+      "id": "p18-1",
+      "headline": "Letter: village church singing \"considerably worse\" than in town",
+      "dateline": "Editorial",
+      "text": "A countryside reader says organists play the psalm melodies while the congregation stays silent. He blames how organist, cantor and teacher posts are organised and urges efforts to rouse congregational singing.",
+      "hindsight": {
+        "text": "The Church of Sweden adopted a new national hymnal in 1937.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden"
+      },
+      "page": 18,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Necklace on Stureplan.",
+        "text": "A pearl necklace worth 40,000 kr vanishes for a week, then returns; a worker had picked it up without thinking and pocketed it.",
+        "page": 3
+      },
+      {
+        "lead": "Rolf's scenery burns.",
+        "text": "Ernst Rolf's revue scenery goes up in smoke on the train from Gävle near Tierp, about 20,000 kr of damage, with the 1 January premiere in Finland ahead.",
+        "page": 3
+      },
+      {
+        "lead": "Prank in Paris.",
+        "text": "A hoax call summons theatre people and authors to minister Herriot at 6 pm, hoping for orders; Tristan Bernard is first suspected of the joke.",
+        "page": 19
+      },
+      {
+        "lead": "Naturopath denies blame.",
+        "text": "Karl Emil Altheen says he gave a clerk who later died only a laxative and a bath; the medical board will be consulted before any prosecution.",
+        "page": 18
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-18T14:13:40+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      28,
+      19,
+      20,
+      18,
+      15
+    ],
+    "tokens": {
+      "input": 201437,
+      "output": 24489,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23769,
+          "output_tokens": 1019
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2414
+        },
+        {
+          "step": "2-read-p28",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2835
+        },
+        {
+          "step": "2-read-p19",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3647
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3064
+        },
+        {
+          "step": "2-read-p18",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3667
+        },
+        {
+          "step": "2-read-p15",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2317
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23203,
+          "output_tokens": 3534
+        },
+        {
+          "step": "4-guard-p15-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3305,
+          "output_tokens": 237
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2807,
+          "output_tokens": 137
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6947,
+          "output_tokens": 574
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3068,
+          "output_tokens": 136
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3398,
+          "output_tokens": 197
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2685,
+          "output_tokens": 574
+        },
+        {
+          "step": "4-guard-p18-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8335,
+          "output_tokens": 137
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p15-1",
+        "claim": "Centralbron opened in 1928 as a link across central Stockholm.",
+        "wiki": "https://en.wikipedia.org/wiki/Centralbron",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "The entire structure was completed and inaugurated June 16, 1959 and the name 'Centralbron' made official by a naming committee that assumed a Österbron (\"The Eastern Bridge\") would be built, thus making Centralbron a truly 'central' bridge.",
+        "reason": "The article does not say Centralbron opened in 1928. It says the general plan was elaborated in 1928, and the southern bridge was completed and inaugurated on June 16, 1959. The northern bridge followed in 1967.",
+        "claim_year": 1928,
+        "text": "The southern part of Centralbron was completed and inaugurated on June 16, 1959.",
+        "year": 1959
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Smetona ruled Lithuania as an authoritarian president until the Soviet occupation of 1940.",
+        "wiki": "https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d%27%C3%A9tat",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In 1935, the Smetona government outlawed all other political parties.",
+        "reason": "The article says the dictatorship lasted 14 years and mentions a later Soviet occupation. It never states that Smetona ruled as president until the 1940 occupation, so the claim is only inferred.",
+        "claim_year": 1940,
+        "text": "In 1935, the Smetona government outlawed all other political parties.",
+        "year": 1935
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "Marx formed a new cabinet in January 1927, this time including the German Nationalists.",
+        "wiki": "https://en.wikipedia.org/wiki/Fourth_Marx_cabinet",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 29 January 1927, it replaced the third Marx cabinet, which had resigned after information concerning clandestine operations by Germany's armed forces, the Reichswehr, had come to light.",
+        "reason": "The article says the fourth Marx cabinet, headed by Marx, took office on 29 January 1927. It names the DNVP among the parties that agreed to Marx's conditions and joined the coalition, so the new cabinet included the German Nationalists. The date is after the newspaper date of 1926-12-18.",
+        "claim_year": 1927,
+        "text": "Marx formed a new cabinet in January 1927, this time including the German Nationalists."
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Kungsholmen, where the Atlas quarters rose, is today a central residential district of Stockholm.",
+        "wiki": "https://en.wikipedia.org/wiki/Kungsholmen",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Kungsholmen is an island in Lake Mälaren in Sweden, part of central Stockholm, Sweden.",
+        "reason": "The article says Kungsholmen is part of central Stockholm. It also says the old industrial district was replaced by housing and public institutions, and gives a population of 71,542 in 2020, so it is a central residential area today. The article does not mention Atlas.",
+        "claim_year": 2026,
+        "text": "Kungsholmen, where the Atlas quarters rose, is today a central residential district of Stockholm."
+      },
+      {
+        "story_id": "p18-1",
+        "claim": "The Church of Sweden adopted a new national hymnal in 1937.",
+        "wiki": "https://en.wikipedia.org/wiki/Church_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Official hymnals of the Church of Sweden (Swedish: Den svenska psalmboken) were adopted in 1695, 1819, 1937 and 1986.",
+        "reason": "The article lists 1937 as a year in which an official hymnal of the Church of Sweden was adopted, which is after the 1926 newspaper date.",
+        "claim_year": 1937,
+        "text": "The Church of Sweden adopted a new national hymnal in 1937."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p15-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.8,
+        "y": 19.7,
+        "w": 44.0,
+        "h": 67.0,
+        "reason": "The framed drawing of the City Hall tower from Tegelbacken with the modern building in the foreground, captioned 'Alternativ III: Stadshustornet från Tegelbacken'. The box covers the frame only, excluding the caption below and the headline above."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.8,
+        "y": 22.5,
+        "w": 37.2,
+        "h": 64.2,
+        "reason": "Halftone portrait of Dr A. Smetona, a man with moustache and goatee in suit and tie, captioned 'Dr A. Smetona.' The box covers the photo only, from the top of his hair to the black bottom border, excluding the caption below."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post2",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:17.374,28.605,10.666,11.72/578,/0/default.jpg"
+      },
+      {
+        "what": "photo post3",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:67.3,24.5,16.13,18.26/!874,1365/0/default.jpg"
+      },
+      {
+        "what": "photo post4",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:39.42,21.12,19.71,19.5/!1068,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26682 nr 344, 28 pages, viewer id cwpsb9xp20ck9vz",
+      "map: read pages [3, 28, 19, 20, 18, 15]",
+      "read p3: 11 items, 5 with photo",
+      "read p28: 17 items, 2 with photo",
+      "read p19: 22 items, 6 with photo",
+      "read p20: 19 items, 4 with photo",
+      "read p18: 23 items, 4 with photo",
+      "read p15: 13 items, 5 with photo",
+      "post 1: Three proposals for a central bridge between Norrmalm and Södermalm | photo yes | hindsight rewritten from article",
+      "photo post2: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:17.374,28.605,10.666,11.72/578,/0/default.jpg)",
+      "post 2: Fascist revolt in Lithuania, Smetona takes power | photo no | hindsight rewritten from article",
+      "photo post3: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:67.3,24.5,16.13,18.26/!874,1365/0/default.jpg)",
+      "post 3: Marx-Stresemann cabinet falls in the Reichstag | photo no | hindsight kept",
+      "photo post4: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26682%2Fbib13434192_19261218_11632_344_0003.jp2/pct:39.42,21.12,19.71,19.5/!1068,1400/0/default.jpg)",
+      "post 4: Atlasstaden, Stockholm's most modern quarter | photo no | hindsight kept",
+      "post 5: Letter: village church singing \"considerably worse\" than in town | photo no | hindsight kept"
+    ]
+  }
+}
