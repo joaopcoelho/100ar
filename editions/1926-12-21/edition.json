@@ -1,0 +1,308 @@
+{
+  "date": "1926-12-21",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 347,
+    "price": "15 öre",
+    "tidningar_id": "p714nm910jplzp8",
+    "dark_id": "dark-26687"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Caricature drawing of the Academy's festive session, with members seated in rows, labelled with names such as Prof. Larsson, Österling, Statsr. Ribbing, Selma Lagerlöf, Hammarskjöld, Karlfeldt, Heidenstam, Hedberg and Schück"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Swedish Academy marks Nobel's memory at annual festival",
+      "dateline": "Stockholm",
+      "text": "On the Academy's 140th anniversary and the 30th anniversary of Alfred Nobel's death, Prof. Schück speaks on the Academy's history and on Nobel. Otto von Friesen receives the year's Academy prize.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Caricature drawing of the Academy's festive session, with members seated in rows, labelled with names such as Prof. Larsson, Österling, Statsr. Ribbing, Selma Lagerlöf, Hammarskjöld, Karlfeldt, Heidenstam, Hedberg and Schück"
+      },
+      "hindsight": {
+        "text": "The Swedish Academy still selects the Nobel laureate in literature every year.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Academy"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-5",
+      "headline": "Swedish art exhibition a hit in Budapest",
+      "dateline": "Stockholm",
+      "text": "Commissioner Anshelm Schultzberg reports a public and critical success, with Regent Horthy at the opening. Zorn, Liljefors and Prince Eugen draw the most interest, and Vienna is next.",
+      "hindsight": {
+        "text": "Horthy remained Hungary's regent until October 1944, when the Germans forced him out.",
+        "wiki": "https://en.wikipedia.org/wiki/Mikl%C3%B3s_Horthy"
+      },
+      "page": 3,
+      "position": "top right",
+      "hot": true
+    },
+    {
+      "id": "p3-11",
+      "headline": "Stolen Condé diamond found inside an apple",
+      "dateline": "Paris",
+      "text": "A hotel cleaning woman notices a hard core in an apple, and it turns out to be the diamond taken from Chantilly on 12 October. The police have traced the thieves.",
+      "hindsight": {
+        "text": "The Condé Diamond, a pink diamond, is still kept at the Château de Chantilly.",
+        "wiki": "https://en.wikipedia.org/wiki/Cond%C3%A9_Diamond"
+      },
+      "page": 3,
+      "position": "bottom right",
+      "hot": true
+    },
+    {
+      "id": "p3-9",
+      "headline": "Stresemann: Germany holds its foreign policy course",
+      "dateline": "Hamburg",
+      "text": "The foreign minister says sharp party conflicts at home cannot disturb German foreign policy, which rests on a clear majority of the German people.",
+      "hindsight": {
+        "text": "Stresemann died in October 1929, aged 51.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Stresemann"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: build the Smedsudden bridge first",
+      "dateline": "Editorial",
+      "text": "None of the proposed central bridge alternatives can win public support, and the city should not burden itself with enormous costs. Let the Smedsudden bridge come first, and the central bridge be discussed afterwards.",
+      "hindsight": {
+        "text": "Västerbron, built at a different location from Smedsudden, was inaugurated on 20 November 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4sterbron"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Empire pudding.",
+        "text": "Ingredients from across the Empire are mixed at the Overseas League, and the huge plum pudding goes to Sandringham for the royal Christmas.",
+        "page": 3
+      },
+      {
+        "lead": "Gas mystery.",
+        "text": "Chambermaid Elly Andersen is found half unconscious in the kitchen of Hotel Norrland; the stove is faultless and the police are baffled.",
+        "page": 6
+      },
+      {
+        "lead": "Bookshop thefts.",
+        "text": "Two chauffeurs and three warehouse workers are arrested for stealing about 5,000 kr of books from Nordiska bokhandeln.",
+        "page": 3
+      },
+      {
+        "lead": "Dress warmly.",
+        "text": "Julotta returns to Seglora church at Skansen, heated only by photogen stoves, with tickets limited to two per person.",
+        "page": 6
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-21T13:38:43+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      16,
+      6,
+      21,
+      26
+    ],
+    "tokens": {
+      "input": 216411,
+      "output": 23008,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22167,
+          "output_tokens": 1038
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2531
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 3176
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2203
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2922
+        },
+        {
+          "step": "2-read-p21",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2941
+        },
+        {
+          "step": "2-read-p26",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3119
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22503,
+          "output_tokens": 3625
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6559,
+          "output_tokens": 202
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2045,
+          "output_tokens": 148
+        },
+        {
+          "step": "4-guard-p3-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21940,
+          "output_tokens": 172
+        },
+        {
+          "step": "4-guard-p3-11",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1224,
+          "output_tokens": 172
+        },
+        {
+          "step": "4-guard-p3-9",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 11555,
+          "output_tokens": 105
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3800,
+          "output_tokens": 654
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "The Swedish Academy still selects the Nobel laureate in literature every year.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Academy",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Since 1901, the Swedish Academy has annually decided who will be the laureate for the Nobel Prize in Literature, awarded in memory of the donor Alfred Nobel.",
+        "reason": "The article states that the Academy has annually decided the Nobel literature laureate since 1901 and, in its opening, that it is the body that chooses the laureates for the annual prize; this continues to the present day (e.g., the 2018 postponement was followed by two laureates in 2019). The claim is an ongoing state, so 2026 applies.",
+        "claim_year": 2026,
+        "text": "The Swedish Academy still selects the Nobel laureate in literature every year."
+      },
+      {
+        "story_id": "p3-5",
+        "claim": "Horthy remained Hungary's regent until October 1944, when the Germans forced him out.",
+        "wiki": "https://en.wikipedia.org/wiki/Mikl%C3%B3s_Horthy",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He was forced to resign, placed under arrest by the Germans and taken to Bavaria, while the Arrow Cross Party ruled Hungary.",
+        "reason": "The article gives his regency as 1 March 1920 to 15 October 1944. It says he was forced to resign and arrested by the Germans in October 1944, after announcing an armistice with the Soviets. This is after the 1926 newspaper date, so it counts as hindsight.",
+        "claim_year": 1944,
+        "text": "Horthy remained Hungary's regent until October 1944, when the Germans forced him out."
+      },
+      {
+        "story_id": "p3-11",
+        "claim": "The Condé Diamond, a pink diamond, is still kept at the Château de Chantilly.",
+        "wiki": "https://en.wikipedia.org/wiki/Cond%C3%A9_Diamond",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Stolen in 1926 and later recovered, it is now exhibited, with other historical gems, in the Condé Museum, housed in the Castle itself.",
+        "reason": "The article says the diamond is now exhibited in the Condé Museum, housed in the Castle at Chantilly, after being stolen in 1926 and recovered. This is a present-day state that follows the 1926 newspaper date, and the article also describes it as a pink diamond.",
+        "claim_year": 2026,
+        "text": "The Condé Diamond, a pink diamond, is still kept at the Château de Chantilly."
+      },
+      {
+        "story_id": "p3-9",
+        "claim": "Stresemann died in October 1929, aged 51.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Stresemann",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "He died in October 1929 after a series of strokes at the age of 51.",
+        "reason": "The article states directly that Stresemann died in October 1929 after a series of strokes, aged 51. This is later than the newspaper date of December 1926.",
+        "claim_year": 1929,
+        "text": "Stresemann died in October 1929, aged 51."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "The Smedsudden bridge was built as Västerbron and opened in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4sterbron",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Its inauguration on 20 November 1935 made it the second stationary connection between the southern and northern parts of the city, saving the citizens the effort of a ferry ride, which had previously been required, or the congested detour through Gamla Stan.",
+        "reason": "The article says a Smedsudden location (between Långholmen and Smedsudden) was only one alternative considered, and that Västerbron was instead built at the present location, landing on Rålambshovsparken. It does not say the Smedsudden bridge became Västerbron.",
+        "claim_year": 1935,
+        "text": "Västerbron, built at a different location from Smedsudden, was inaugurated on 20 November 1935.",
+        "year": 1935
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 4.5,
+        "y": 18.5,
+        "w": 95.5,
+        "h": 81.5,
+        "reason": "The caricature drawing of the Academy's festive session spans from the left labels (PROF LARSSON, ÖSTERLING) across Selma Lagerlöf and on to the right edge, with the drawing continuing below the visible area. The box excludes the masthead above and the headline text below at the left."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26687 nr 347, 26 pages, viewer id p714nm910jplzp8",
+      "map: read pages [3, 4, 16, 6, 21, 26]",
+      "read p3: 13 items, 1 with photo",
+      "read p4: 21 items, 3 with photo",
+      "read p16: 14 items, 1 with photo",
+      "read p6: 16 items, 2 with photo",
+      "read p21: 18 items, 5 with photo",
+      "read p26: 21 items, 5 with photo",
+      "post 1: Swedish Academy marks Nobel's memory at annual festival | photo yes | hindsight kept",
+      "post 2: Swedish art exhibition a hit in Budapest | photo no | hindsight kept",
+      "post 3: Stolen Condé diamond found inside an apple | photo no | hindsight kept",
+      "post 4: Stresemann: Germany holds its foreign policy course | photo no | hindsight kept",
+      "post 5: Editorial: build the Smedsudden bridge first | photo no | hindsight rewritten from article"
+    ]
+  }
+}
