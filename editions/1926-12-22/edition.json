@@ -1,0 +1,315 @@
+{
+  "date": "1926-12-22",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 348,
+    "price": "15 öre",
+    "tidningar_id": "m5z2lk6z21wgpmt",
+    "dark_id": "dark-26685"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Row of portraits: Ludvig Nordström, Nils Widner, Nathan Söderblom, Selma Lagerlöf, (continuing) H. E. Hallberg, M. Ehrenpreis and Victor Almquist"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Ludvig Nordström proposes a silent minute on Christmas Eve",
+      "dateline": "Stockholm",
+      "text": "The author wants all of Sweden to spend one minute thinking of fellow human beings, workers and the war dead. \"Christianity is one thing: faith in life.\"",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Row of portraits: Ludvig Nordström, Nils Widner, Nathan Söderblom, Selma Lagerlöf, (continuing) H. E. Hallberg, M. Ehrenpreis and Victor Almquist"
+      },
+      "hindsight": {
+        "text": "Archbishop Nathan Söderblom, one of those endorsing the idea, was awarded the Nobel Peace Prize in 1930.",
+        "wiki": "https://en.wikipedia.org/wiki/Nathan_Söderblom"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "Riksantikvarien back from a 16-city museum tour",
+      "dateline": "Culture",
+      "text": "Professor Curman has studied new museum buildings in five countries ahead of a new State Historical Museum. Foreign museums, he says, work with far larger resources.",
+      "hindsight": {
+        "text": "The museum's first comprehensive exhibition, Ten thousand years in Sweden, opened in 1943.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_History_Museum"
+      },
+      "page": 3,
+      "position": "left",
+      "hot": true
+    },
+    {
+      "id": "p3-4",
+      "headline": "Karlskrona men build a phone that answers for you",
+      "dateline": "Science",
+      "text": "Consul Karl Vogel and J. G. Larsson have made an apparatus that records calls while the subscriber is out and replays them on return. Patents are being sought in several countries.",
+      "hindsight": {
+        "text": "Answering machines only became a common household item in the 1980s.",
+        "wiki": "https://en.wikipedia.org/wiki/Answering_machine"
+      },
+      "page": 3,
+      "position": "top centre right",
+      "hot": true
+    },
+    {
+      "id": "p3-6",
+      "headline": "Swedish neutrality in 1914: new British documents published",
+      "dateline": "Foreign",
+      "text": "The first volume of the British documents on the outbreak of war includes telegrams discussing a possible British occupation of a Swedish port. Sweden's foreign minister calls it impossible to fight for tsarism.",
+      "page": 3,
+      "position": "bottom centre",
+      "hot": false
+    },
+    {
+      "id": "p5-5",
+      "headline": "Press review: Stockholm's central bridge proposal splits the papers",
+      "dateline": "Editorial",
+      "text": "Social-Demokraten backs Hörnell's plan and Dagens Nyheter is getting doubts. Stockholms-Tidningen and Stockholms Dagblad prefer a bridge from Långholmen to Smedsudden.",
+      "hindsight": {
+        "text": "Västerbron, linking Långholmen and Södermalm, opened in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/Västerbron"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 8,
+    "items": [
+      {
+        "lead": "Brehmer loses another.",
+        "text": "The smuggler's motor racer Chamrock sinks off Skagen, crew rescued, his fourth loss in a short time.",
+        "page": 8
+      },
+      {
+        "lead": "Bogö must pay.",
+        "text": "A Danish-American Florida land-boom millionaire donated a power plant to her native island and was made queen, then refused to pay the bill.",
+        "page": 19
+      },
+      {
+        "lead": "Menagerie still open.",
+        "text": "Brazil Jack's wild-animal show in Jakobsgatan carries on a month after the animal protection consultant reported it to police.",
+        "page": 8
+      },
+      {
+        "lead": "No liquor errands.",
+        "text": "In Malmö, Spritbolaget bans errand-men from buying spirits on behalf of the public.",
+        "page": 8
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-22T13:29:02+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      8,
+      18,
+      26,
+      19,
+      5
+    ],
+    "tokens": {
+      "input": 198729,
+      "output": 22675,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22167,
+          "output_tokens": 974
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 1995
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 4787
+        },
+        {
+          "step": "2-read-p18",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2360
+        },
+        {
+          "step": "2-read-p26",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 2952
+        },
+        {
+          "step": "2-read-p19",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21002,
+          "output_tokens": 2775
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2772
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23327,
+          "output_tokens": 3074
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2464,
+          "output_tokens": 148
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1828,
+          "output_tokens": 152
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4978,
+          "output_tokens": 200
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4672,
+          "output_tokens": 156
+        },
+        {
+          "step": "4-guard-p3-6",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 10528,
+          "output_tokens": 150
+        },
+        {
+          "step": "4-guard-p5-5",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3800,
+          "output_tokens": 180
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "Archbishop Nathan Söderblom, one of those endorsing the idea, was awarded the Nobel Peace Prize in 1930.",
+        "wiki": "https://en.wikipedia.org/wiki/Nathan_Söderblom",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1930 he was awarded the Nobel Peace Prize.",
+        "reason": "The article states Söderblom was awarded the Nobel Peace Prize in 1930, which is after the newspaper date of December 1926. The article does not mention his endorsement of the silent-minute idea, but the claim's hindsight part is the 1930 award, and that is stated directly.",
+        "claim_year": 1930,
+        "text": "Archbishop Nathan Söderblom, one of those endorsing the idea, was awarded the Nobel Peace Prize in 1930."
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "The Swedish History Museum's purpose-built building on Narvavägen opened in 1943.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_History_Museum",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "The first comprehensive exhibition in the museum opened on 17 April 1943.",
+        "reason": "The article does not say the building opened in 1943 or mention Narvavägen. It says the first comprehensive exhibition opened on 17 April 1943, and the building was constructed in 1934–39 and designed 1935–1940. That is an exhibition opening, not a building opening.",
+        "claim_year": 1943,
+        "text": "The museum's first comprehensive exhibition, Ten thousand years in Sweden, opened in 1943.",
+        "year": 1943
+      },
+      {
+        "story_id": "p3-4",
+        "claim": "Answering machines only became a common household item in the 1980s.",
+        "wiki": "https://en.wikipedia.org/wiki/Answering_machine",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Answering machines became more widely used after the restructuring of AT&T in 1984, which was when the machines became affordable and sales reached one million units per year in the US.",
+        "reason": "The article says answering machines became more widely used and affordable after 1984, with sales reaching one million units a year in the US. This matches the claim that they became common household items in the 1980s, and it is after the 1926 newspaper date.",
+        "claim_year": 1984,
+        "text": "Answering machines only became a common household item in the 1980s."
+      },
+      {
+        "story_id": "p3-6",
+        "claim": "Sweden stayed neutral throughout the First World War.",
+        "wiki": "https://en.wikipedia.org/wiki/Sweden_during_World_War_I",
+        "kept": false,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Sweden, following its long-standing policy of neutrality in place since the end of the Napoleonic Wars, remained neutral throughout World War I from 28 July 1914 to 11 November 1918.",
+        "reason": "before the paper's date (1918)",
+        "claim_year": 1918,
+        "rewrite_rejected": null
+      },
+      {
+        "story_id": "p5-5",
+        "claim": "Västerbron, linking Långholmen and Södermalm, opened in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/Västerbron",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Its inauguration on 20 November 1935 made it the second stationary connection between the southern and northern parts of the city, saving the citizens the effort of a ferry ride, which had previously been required, or the congested detour through Gamla Stan.",
+        "reason": "The article states Västerbron was inaugurated on 20 November 1935, and describes it as connecting southern and northern Stockholm via Långholmen/Södermalm. This is after the 1926 newspaper date.",
+        "claim_year": 1935,
+        "text": "Västerbron, linking Långholmen and Södermalm, opened in 1935."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 3.5,
+        "y": 18.5,
+        "w": 90.5,
+        "h": 53,
+        "reason": "The row of portraits runs from Ludvig Nordström on the left through Ehrenpreis on the right, above the captions. It is cropped at the right edge where Almquist's portrait is cut off, so the box covers the visible portraits (Nordström to Ehrenpreis) and excludes the captions and headlines."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post2",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26685%2Fbib13434192_19261222_11632_348_0003.jp2/pct:0,33.48,25.09,18.88/!1349,1400/0/default.jpg"
+      },
+      {
+        "what": "photo post4",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26685%2Fbib13434192_19261222_11632_348_0003.jp2/pct:25.98,56.89,19.71,20.14/!1060,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26685 nr 348, 26 pages, viewer id m5z2lk6z21wgpmt",
+      "map: read pages [3, 8, 18, 26, 19, 5]",
+      "read p3: 9 items, 4 with photo",
+      "read p8: 30 items, 6 with photo",
+      "read p18: 14 items, 2 with photo",
+      "read p26: 19 items, 2 with photo",
+      "read p19: 18 items, 3 with photo",
+      "read p5: 19 items, 3 with photo",
+      "post 1: Ludvig Nordström proposes a silent minute on Christmas Eve | photo yes | hindsight kept",
+      "photo post2: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26685%2Fbib13434192_19261222_11632_348_0003.jp2/pct:0,33.48,25.09,18.88/!1349,1400/0/default.jpg)",
+      "post 2: Riksantikvarien back from a 16-city museum tour | photo no | hindsight rewritten from article",
+      "post 3: Karlskrona men build a phone that answers for you | photo no | hindsight kept",
+      "photo post4: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26685%2Fbib13434192_19261222_11632_348_0003.jp2/pct:25.98,56.89,19.71,20.14/!1060,1400/0/default.jpg)",
+      "post 4: Swedish neutrality in 1914: new British documents published | photo no | hindsight DROPPED (before the paper's date (1918))",
+      "post 5: Press review: Stockholm's central bridge proposal splits the papers | photo no | hindsight kept"
+    ]
+  }
+}
