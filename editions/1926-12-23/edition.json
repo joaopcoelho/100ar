@@ -1,0 +1,302 @@
+{
+  "date": "1926-12-23",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 349,
+    "price": "15 öre",
+    "tidningar_id": "k3w0jh4w4c74sd8",
+    "dark_id": "dark-26684"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Portrait photo of boxer Jim Maloney, smiling, bare shoulders"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-3",
+      "headline": "Harry Persson loses to Jim Maloney on points in New York",
+      "dateline": "New York",
+      "text": "Persson is groggy at the end of the bout and narrowly avoids a knockout, his third defeat in the U.S.A. If he loses, he says, he will head home to Sweden immediately.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Portrait photo of boxer Jim Maloney, smiling, bare shoulders"
+      },
+      "hindsight": {
+        "text": "The Madison Square Garden that hosted the fight was replaced by a new arena in 1968.",
+        "wiki": "https://en.wikipedia.org/wiki/Madison_Square_Garden_(1925)"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p22-1",
+      "headline": "Landau court-martial verdict threatens Franco-German understanding",
+      "dateline": "Berlin",
+      "text": "The whole German press protests the verdict in the Rouzier case, and ambassador von Hoesch is instructed to act in Paris. L'Oeuvre writes that the verdict \"has felled France\".",
+      "hindsight": {
+        "text": "The Allied occupation of the Rhineland, which included Landau, ended in 1930, five years ahead of schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "page": 22,
+      "position": "top left, down the left columns",
+      "hot": true
+    },
+    {
+      "id": "p3-1",
+      "headline": "Five proposals now on the table for Stockholm's Centralbron",
+      "dateline": "Stockholm",
+      "text": "The railway board proposes two new bridges, and the city now has \"a free hand\" to follow its plan or architect Höög's. Höög wants a street bridge from Klara strand and an overbuilding for the railway on Riddarholmen.",
+      "photo": {
+        "file": "img/post3.jpg",
+        "alt": "Architect A. J. Höög's drawn plan and elevation of the central bridge proposal around Riddarholmen, with railway and station"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": false
+    },
+    {
+      "id": "p3-7",
+      "headline": "Fleet committee done: a coastal fleet with four Sverige-type armoured ships",
+      "dateline": "Stockholm",
+      "text": "The report has no cruisers but strong destroyers, submarines, torpedo boats and a hangar cruiser for twelve aircraft. Ten years is estimated at 105.39 million kronor.",
+      "page": 3,
+      "position": "bottom",
+      "hot": false
+    },
+    {
+      "id": "p5-1",
+      "headline": "Editorial: \"Power with responsibility\" on defence above party politics",
+      "dateline": "Editorial",
+      "text": "After sixty years of bitter defence disputes, the paper wants the issue lifted above party. It backs the naval committee's replacement shipbuilding and hopes the Social Democrats will take responsibility too.",
+      "hindsight": {
+        "text": "Sweden remained neutral and out of combat throughout the Second World War.",
+        "wiki": "https://en.wikipedia.org/wiki/Sweden_during_World_War_II"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 8,
+    "items": [
+      {
+        "lead": "Delsbo prosecutor case.",
+        "text": "In Hudiksvall, Per Westerlund gets 4 years 1 month of penal labour for the October assault on district prosecutor Görtz (p. 8).",
+        "page": 8
+      },
+      {
+        "lead": "Malmö mounted police.",
+        "text": "The new Social Democratic council majority votes to investigate reducing or abolishing the city's mounted police (p. 7).",
+        "page": 7
+      },
+      {
+        "lead": "Nobel hair lotion.",
+        "text": "A Nobel laureate in colloid chemistry is quoted for Keratin hair lotion, said to give hair increased growth power (p. 5).",
+        "page": 5
+      },
+      {
+        "lead": "Snowstorm in Västervik.",
+        "text": "The train from Hultsfred arrives seven hours late and the next one only at 3 in the morning (p. 8).",
+        "page": 8
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-23T13:03:05+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      22,
+      5,
+      3,
+      16,
+      8,
+      7
+    ],
+    "tokens": {
+      "input": 202204,
+      "output": 20883,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 18867,
+          "output_tokens": 850
+        },
+        {
+          "step": "2-read-p22",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 2514
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2425
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 1979
+        },
+        {
+          "step": "2-read-p16",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2976
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3324
+        },
+        {
+          "step": "2-read-p07",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2718
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21556,
+          "output_tokens": 3029
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6937,
+          "output_tokens": 153
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2992,
+          "output_tokens": 130
+        },
+        {
+          "step": "4-guard-p22-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8461,
+          "output_tokens": 194
+        },
+        {
+          "step": "5-photo-post3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1837,
+          "output_tokens": 124
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17284,
+          "output_tokens": 467
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-3",
+        "claim": "The Madison Square Garden that hosted the fight was replaced by a new arena in 1968.",
+        "wiki": "https://en.wikipedia.org/wiki/Madison_Square_Garden_(1925)",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1968 it was demolished and its role and name passed to the fourth Madison Square Garden, which stands at the site of the original Penn Station.",
+        "reason": "The article states that MSG III (built 1925, which would have hosted the December 1926 fight) was closed and demolished in 1968, and its role and name passed to the fourth Garden. This is after the 1926 newspaper date.",
+        "claim_year": 1968,
+        "text": "The Madison Square Garden that hosted the fight was replaced by a new arena in 1968."
+      },
+      {
+        "story_id": "p22-1",
+        "claim": "The Allied occupation of the Rhineland, which included Landau, ended in 1930, five years ahead of schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "After a \"final\" agreement on reparations was reached in the 1929 Young Plan, the occupation of the Rhineland ended on 30 June 1930, five years earlier than originally set down in the Treaty of Versailles.",
+        "reason": "The article states the occupation ended on 30 June 1930, five years earlier than the Treaty of Versailles schedule. The French zone, which included the Palatinate where Landau lies, was the last to be vacated in 1930. This is after the 1926 newspaper date.",
+        "claim_year": 1930,
+        "text": "The Allied occupation of the Rhineland, which included Landau, ended in 1930, five years ahead of schedule."
+      },
+      {
+        "story_id": "p3-1",
+        "claim": "Centralbron opened in 1928 as a combined street and rail bridge in central Stockholm.",
+        "wiki": "https://en.wikipedia.org/wiki/Centralbron",
+        "kept": false,
+        "rewritten": false,
+        "error": "GET failed after 3 tries: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&formatversion=2&titles=Centralbron: HTTP Error 429: Too Many Requests",
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p3-7",
+        "claim": "Sweden's aircraft-carrying cruiser HSwMS Gotland entered service in 1934.",
+        "wiki": "https://en.wikipedia.org/wiki/HSwMS_Gotland_(1933)",
+        "kept": false,
+        "rewritten": false,
+        "error": "GET failed after 3 tries: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&formatversion=2&titles=HSwMS_Gotland_%281933%29: HTTP Error 429: Too Many ",
+        "reason": "article not found"
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "Sweden remained neutral and out of combat throughout the Second World War.",
+        "wiki": "https://en.wikipedia.org/wiki/Sweden_during_World_War_II",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Sweden maintained its policy of neutrality during World War II.",
+        "reason": "The article states that Sweden kept its official neutrality throughout the war and was not directly attacked. It also notes that Swedish volunteers fought individually, but the state itself stayed out of combat. The events happened after the 1926 newspaper date.",
+        "claim_year": 1945,
+        "text": "Sweden remained neutral and out of combat throughout the Second World War."
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-3",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.8,
+        "y": 18.4,
+        "w": 61.4,
+        "h": 60.9,
+        "reason": "The portrait of Jim Maloney runs from the top of his hair at about y=258 down to the dark base bar at about y=1110, and from x=245 to x=1000. The caption 'Jim Maloney.' sits below and is excluded."
+      },
+      {
+        "slug": "post3",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 5.5,
+        "y": 19.5,
+        "w": 49.5,
+        "h": 80.5,
+        "reason": "The drawn plan and elevation of Höög's central bridge proposal around Riddarholmen occupies the left column below the heading; the box covers the drawings and the map, and excludes the headline above and the neighbouring text column."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26684 nr 349, 22 pages, viewer id k3w0jh4w4c74sd8",
+      "map: read pages [22, 5, 3, 16, 8, 7]",
+      "read p22: 15 items, 3 with photo",
+      "read p5: 17 items, 1 with photo",
+      "read p3: 11 items, 3 with photo",
+      "read p16: 19 items, 3 with photo",
+      "read p8: 20 items, 3 with photo",
+      "read p7: 17 items, 2 with photo",
+      "post 1: Harry Persson loses to Jim Maloney on points in New York | photo yes | hindsight kept",
+      "post 2: Landau court-martial verdict threatens Franco-German understanding | photo no | hindsight kept",
+      "post 3: Five proposals now on the table for Stockholm's Centralbron | photo yes | hindsight DROPPED (article not found)",
+      "post 4: Fleet committee done: a coastal fleet with four Sverige-type armoured ships | photo no | hindsight DROPPED (article not found)",
+      "post 5: Editorial: \"Power with responsibility\" on defence above party politics | photo no | hindsight kept"
+    ]
+  }
+}
