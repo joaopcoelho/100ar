@@ -1,0 +1,315 @@
+{
+  "date": "1926-12-24",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 350,
+    "price": "15 öre",
+    "tidningar_id": "vd69tsg632q75hm",
+    "dark_id": "dark-26690"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Interior of the Riddarsalen (knights' hall) at Läckö castle with coffered ceiling and empty wall panels"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Karlberg's Thirty Years' War paintings may return to Läckö",
+      "dateline": "Stockholm",
+      "text": "The Board of Public Building plans to bring some twenty battle scenes and general portraits back to the knights' hall at Läckö, whose \"empty wall panels\" Architect Noreen has matched to the paintings. The State Antiquary backs the move, while the head of the War College, Colonel Uggla, is firmly opposed.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Interior of the Riddarsalen (knights' hall) at Läckö castle with coffered ceiling and empty wall panels"
+      },
+      "hindsight": {
+        "text": "Karlberg Palace still houses the Swedish military academy today.",
+        "wiki": "https://en.wikipedia.org/wiki/Karlberg_Palace"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p28-3",
+      "headline": "Germersheim verdict: Berlin asks only for pardons",
+      "dateline": "Berlin",
+      "text": "After the French court-martial in Landau, Germany seeks only mercy for the convicted Germans. The verdict is seen as a political act by the French military and a danger to the Locarno policy.",
+      "hindsight": {
+        "text": "Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "page": 28,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p3-10",
+      "headline": "Lindhagen: Smedsudden bridge matters far more than the central bridge",
+      "dateline": "Stockholm",
+      "text": "The mayor calls the central bridge plan half-measures and says the \"hypnosis\" of Slussen hinders sound development. He wants a western bridge, a general plan and a ferry between Tegelviken and Djurgården.",
+      "hindsight": {
+        "text": "Västerbron, the western bridge in Stockholm, was inaugurated on 20 November 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4sterbron"
+      },
+      "page": 3,
+      "position": "centre right",
+      "hot": true
+    },
+    {
+      "id": "p28-1",
+      "headline": "Vandervelde: England can count on the powers on China",
+      "dateline": "Brussels",
+      "text": "Answering an interpellation in the Belgian Chamber, the foreign minister says he opposed military intervention. He calls the British memorandum marked by goodwill toward China's national aspirations.",
+      "hindsight": {
+        "text": "The Kuomintang's Northern Expedition ended in 1928 with the nominal reunification of China under its government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition"
+      },
+      "page": 28,
+      "position": "top left",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Svensk vinterjul",
+      "dateline": "Editorial",
+      "text": "A Christmas Eve leader on the classic Swedish winter Christmas of snow, sleigh bells and home against the dark. It recalls the folk saga of the animals speaking on Christmas night and notes that the modern Christmas has become a commercial market.",
+      "hindsight": {
+        "text": "Swedish television has shown the Disney Christmas special every Christmas Eve since 1960.",
+        "wiki": "https://en.wikipedia.org/wiki/From_All_of_Us_to_All_of_You"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Fryxellsgatan drama.",
+        "text": "Mrs Esther Thisell petitions the chief constable to reopen the shooting case, insisting no third person was present.",
+        "page": 3
+      },
+      {
+        "lead": "Lift shaft fall.",
+        "text": "In Gothenburg, Mrs Anna Viktoria Andersson, 52, falls down the shaft at Södra Vägen 38 while preparing to clean the lift cage and dies in hospital hours later.",
+        "page": 3
+      },
+      {
+        "lead": "Liquorice boxing.",
+        "text": "A KUL liquorice cartoon shows a title fight and the caption \"Our Harry will surely take the title\".",
+        "page": 6
+      },
+      {
+        "lead": "Doctors dear too.",
+        "text": "A pharmacy owner writes that doctors also make medicine dearer and that the public could save by avoiding the prescription requirement.",
+        "page": 3
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-24T13:11:04+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      28,
+      2,
+      6,
+      5
+    ],
+    "tokens": {
+      "input": 211217,
+      "output": 22218,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23817,
+          "output_tokens": 1219
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2413
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2052
+        },
+        {
+          "step": "2-read-p28",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2303
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3409
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3295
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2678
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 22075,
+          "output_tokens": 3202
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3389,
+          "output_tokens": 129
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2253,
+          "output_tokens": 109
+        },
+        {
+          "step": "4-guard-p28-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8433,
+          "output_tokens": 172
+        },
+        {
+          "step": "4-guard-p3-10",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3844,
+          "output_tokens": 588
+        },
+        {
+          "step": "4-guard-p28-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15709,
+          "output_tokens": 203
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 7775,
+          "output_tokens": 446
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "Karlberg Palace still houses the Swedish military academy today.",
+        "wiki": "https://en.wikipedia.org/wiki/Karlberg_Palace",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The palace, built in 1630, today houses the Military Academy Karlberg.",
+        "reason": "The article states that the palace today houses the Military Academy Karlberg, which is an ongoing state after 1926 (the military academy was there in 1926 too, per the War College head's involvement, and the article says it continues today).",
+        "claim_year": 2026,
+        "text": "Karlberg Palace still houses the Swedish military academy today."
+      },
+      {
+        "story_id": "p28-3",
+        "claim": "Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "After a \"final\" agreement on reparations was reached in the 1929 Young Plan, the occupation of the Rhineland ended on 30 June 1930, five years earlier than originally set down in the Treaty of Versailles.",
+        "reason": "The article states the occupation ended on 30 June 1930, five years earlier than the Treaty of Versailles schedule. This is after the newspaper date of December 1926, so it counts as hindsight.",
+        "claim_year": 1930,
+        "text": "Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule."
+      },
+      {
+        "story_id": "p3-10",
+        "claim": "Västerbron, built at Smedsudden, opened in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/V%C3%A4sterbron",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Its inauguration on 20 November 1935 made it the second stationary connection between the southern and northern parts of the city, saving the citizens the effort of a ferry ride, which had previously been required, or the congested detour through Gamla Stan.",
+        "reason": "The article confirms an inauguration on 20 November 1935, but it does not say the bridge was built at Smedsudden. It says the Smedsudden site was only an alternative that was considered, and that the northern end finally landed on Rålambshovsparken.",
+        "claim_year": 1935,
+        "text": "Västerbron, the western bridge in Stockholm, was inaugurated on 20 November 1935.",
+        "year": 1935
+      },
+      {
+        "story_id": "p28-1",
+        "claim": "The Kuomintang's Northern Expedition ended in 1928 with the nominal reunification of China under its government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "Zhang Xueliang officially declared his allegiance to the nationalist government in Nanjing on 29 December 1928, marking the formal end of the Northern Expedition, and the reunification of China.",
+        "reason": "The article says the Northern Expedition formally ended in December 1928 with Zhang Xueliang's allegiance to the Nanjing government, which it describes as the reunification of China. The article also notes that the country remained de facto divided, which fits the claim's word 'nominal'. This is after the newspaper date of December 1926.",
+        "claim_year": 1928,
+        "text": "The Kuomintang's Northern Expedition ended in 1928 with the nominal reunification of China under its government."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Since 1959 Swedish television has shown a Disney Christmas special every Christmas Eve afternoon, now a national tradition.",
+        "wiki": "https://en.wikipedia.org/wiki/From_All_of_Us_to_All_of_You",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "However, in Sweden, the program has been shown every Christmas Eve since 1960.",
+        "reason": "The article says the Swedish broadcasts began in 1960, not 1959. It also gives a 3:05 p.m. Christmas Eve slot and calls the special a Christmas tradition, but the 1959 start date is contradicted.",
+        "claim_year": 1959,
+        "text": "Swedish television has shown the Disney Christmas special every Christmas Eve since 1960.",
+        "year": 1960
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.3,
+        "y": 18.0,
+        "w": 61.8,
+        "h": 74.0,
+        "reason": "The photograph of the Riddarsalen at Läckö castle with its coffered ceiling and empty wall panels sits between the headline above and the caption below. The box excludes both."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post3",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26690%2Fbib13434192_19261224_11632_350_0003.jp2/pct:66.62,40.56,19.71,18.88/!1063,1400/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26690 nr 350, 28 pages, viewer id vd69tsg632q75hm",
+      "map: read pages [3, 4, 28, 2, 6, 5]",
+      "read p3: 13 items, 3 with photo",
+      "read p4: 14 items, 1 with photo",
+      "read p28: 14 items, 1 with photo",
+      "read p2: 23 items, 0 with photo",
+      "read p6: 18 items, 5 with photo",
+      "read p5: 17 items, 2 with photo",
+      "post 1: Karlberg's Thirty Years' War paintings may return to Läckö | photo yes | hindsight kept",
+      "post 2: Germersheim verdict: Berlin asks only for pardons | photo no | hindsight kept",
+      "photo post3: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26690%2Fbib13434192_19261224_11632_350_0003.jp2/pct:66.62,40.56,19.71,18.88/!1063,1400/0/default.jpg)",
+      "post 3: Lindhagen: Smedsudden bridge matters far more than the central bridge | photo no | hindsight rewritten from article",
+      "post 4: Vandervelde: England can count on the powers on China | photo no | hindsight kept",
+      "post 5: Editorial: Svensk vinterjul | photo no | hindsight rewritten from article"
+    ]
+  }
+}
