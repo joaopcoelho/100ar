@@ -1,0 +1,330 @@
+{
+  "date": "1926-12-27",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 351,
+    "price": "15 öre",
+    "tidningar_id": "sb47rqd42d1m5lp",
+    "dark_id": "dark-26689"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Portraits of the late Emperor Yoshihito in uniform and the new Emperor Hirohito in glasses"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-14",
+      "headline": "Emperor Yoshihito of Japan dead, funeral not before February",
+      "dateline": "Tokyo",
+      "text": "Yoshihito died at 1.25 on Christmas morning with the empress, regent Hirohito and the prime minister present. His death stalls business at the height of the year-end season, a \"heavy blow for commerce and finance\".",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Portraits of the late Emperor Yoshihito in uniform and the new Emperor Hirohito in glasses"
+      },
+      "hindsight": {
+        "text": "Hirohito succeeded him that day and reigned until 1989, the longest reign of any historical Japanese emperor.",
+        "wiki": "https://en.wikipedia.org/wiki/Hirohito"
+      },
+      "page": 3,
+      "position": "centre",
+      "hot": true
+    },
+    {
+      "id": "p20-2",
+      "headline": "President Doumergue pardons the Germans convicted at Landau",
+      "dateline": "Paris",
+      "text": "The pardon is signed \"on the occasion of the Christmas holiday\" at the urging of General Guillaumat and War Minister Painlevé. Berlin papers welcome it and hope for early evacuation of the Rhineland, while French nationalist papers say Wilhelmstrasse commanded and Paris obeyed.",
+      "hindsight": {
+        "text": "The last Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "page": 20,
+      "position": "top centre-right",
+      "hot": false
+    },
+    {
+      "id": "p20-1",
+      "headline": "Poincaré to stabilise the franc at 122 1/4 to the pound",
+      "dateline": "Business",
+      "text": "The treasury stops issuing three-month bills and cuts interest to 6 percent. The treasury and the Banque de France have been buying and selling currency at the new rate since 23 December.",
+      "hindsight": {
+        "text": "In 1929 the franc Poincaré replaced the old franc germinal, valued at 20% of the 1803 gold standard.",
+        "wiki": "https://en.wikipedia.org/wiki/French_franc"
+      },
+      "page": 20,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p3-3",
+      "headline": "Crown Prince Leopold and Princess Astrid back in Brussels",
+      "dateline": "Brussels",
+      "text": "The Duke and Duchess of Brabant arrive from Paris at 11 in the evening and nobody meets them at the station. They go straight to the royal palace, where the royal family waits, to spend Christmas together.",
+      "photo": {
+        "file": "img/post4.jpg",
+        "alt": "Crown Prince Leopold and Crown Princess Astrid on arrival in Brussels, surrounded by a crowd"
+      },
+      "hindsight": {
+        "text": "Astrid became Queen of the Belgians in 1934 and died in a car accident in Switzerland in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/Astrid_of_Sweden"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p5-1",
+      "headline": "Editorial: Gustav Cassel on how to estimate state revenue",
+      "dateline": "Editorial",
+      "text": "Cassel argues that revenue estimates should be realistic, with no deliberate safety margin, and notes that customs and sugar tax income has fallen sharply since 1923/24. He finds 147 million kr in income and wealth tax high but defensible.",
+      "hindsight": {
+        "text": "Cassel died in 1945; a 1945 obituary called him the 'dean of Swedish economists.'",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel"
+      },
+      "page": 5,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Cab shortage.",
+        "text": "Drosk station gets 35,800 orders on Christmas Eve and can fill only 3,900.",
+        "page": 3
+      },
+      {
+        "lead": "Nutcracker watch.",
+        "text": "Döderhult church council appoints watchmen for Christmas matins and will act against anyone cracking nuts during the service.",
+        "page": 8
+      },
+      {
+        "lead": "Debt repaid.",
+        "text": "A 90-year-old in Stensele saves 100 kronor from his pension and walks 8 km to repay a 30-year-old debt to an Umeå merchant; the heirs insist he keep the interest.",
+        "page": 8
+      },
+      {
+        "lead": "Losing money deliberately.",
+        "text": "Allt för Alla offers five weeks for 95 öre, a free Sven Hedin book and a Fiat as first prize in a contest.",
+        "page": 5
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-27T12:39:57+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      5,
+      20,
+      14,
+      8,
+      2
+    ],
+    "tokens": {
+      "input": 224149,
+      "output": 23967,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 17217,
+          "output_tokens": 785
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 2931
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 1847
+        },
+        {
+          "step": "2-read-p20",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 3776
+        },
+        {
+          "step": "2-read-p14",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3278
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 4576
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2190
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 24953,
+          "output_tokens": 3018
+        },
+        {
+          "step": "4-guard-p3-14",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21429,
+          "output_tokens": 161
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2504,
+          "output_tokens": 116
+        },
+        {
+          "step": "4-guard-p20-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 8437,
+          "output_tokens": 174
+        },
+        {
+          "step": "4-guard-p20-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 13474,
+          "output_tokens": 559
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 6236,
+          "output_tokens": 180
+        },
+        {
+          "step": "5-photo-post4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2581,
+          "output_tokens": 115
+        },
+        {
+          "step": "4-guard-p5-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2699,
+          "output_tokens": 261
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-14",
+        "claim": "Hirohito succeeded him that day and reigned until 1989, the longest reign of any historical Japanese emperor.",
+        "wiki": "https://en.wikipedia.org/wiki/Hirohito",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 25 December 1926, Yoshihito died and Hirohito became emperor.",
+        "reason": "The article states Hirohito became emperor on the day Yoshihito died (25 Dec 1926), that he reigned until his death in 1989, and that he is the longest reigning emperor in Japanese history (at his death he was the longest-reigning historical Japanese emperor). All parts of the claim are covered.",
+        "claim_year": 1926,
+        "text": "Hirohito succeeded him that day and reigned until 1989, the longest reign of any historical Japanese emperor."
+      },
+      {
+        "story_id": "p20-2",
+        "claim": "The last Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule.",
+        "wiki": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "After a \"final\" agreement on reparations was reached in the 1929 Young Plan, the occupation of the Rhineland ended on 30 June 1930, five years earlier than originally set down in the Treaty of Versailles.",
+        "reason": "The article states that the occupation ended on 30 June 1930, five years earlier than the Treaty of Versailles schedule, and that the last troops withdrew then. This is after the 1926 newspaper date.",
+        "claim_year": 1930,
+        "text": "The last Allied troops left the Rhineland in 1930, five years ahead of the Versailles schedule."
+      },
+      {
+        "story_id": "p20-1",
+        "claim": "The stabilisation became law in 1928 as the \"Poincaré franc\", worth about a fifth of its pre-war gold value.",
+        "wiki": "https://en.wikipedia.org/wiki/French_franc",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "In 1929, the original franc germinal of 1795 was replaced by the franc Poincaré, which was valued at 20% of the 1803 gold standard.",
+        "reason": "The article says the franc Poincaré replaced the franc germinal in 1929, valued at 20% of the 1803 gold standard. It does not say the stabilisation became law in 1928. It mentions only a return to the gold standard between 1928 and 1936, so the claimed 1928 date is not supported.",
+        "claim_year": 1928,
+        "text": "In 1929 the franc Poincaré replaced the old franc germinal, valued at 20% of the 1803 gold standard.",
+        "year": 1929
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Astrid became Queen of the Belgians in 1934 and died in a car accident in Switzerland in 1935.",
+        "wiki": "https://en.wikipedia.org/wiki/Astrid_of_Sweden",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 17 February 1934, King Albert I died in a mountain-climbing accident in Marche-les-Dames, Belgium. Leopold and Astrid became the new King and Queen of the Belgians.",
+        "reason": "The article says Astrid became Queen in 1934 when Albert I died, and describes her death on 29 August 1935 when the car she was in left the road near Lake Lucerne, Switzerland. Both events come after the 1926 newspaper date.",
+        "claim_year": 1935,
+        "text": "Astrid became Queen of the Belgians in 1934 and died in a car accident in Switzerland in 1935."
+      },
+      {
+        "story_id": "p5-1",
+        "claim": "Cassel is best remembered for developing the purchasing power parity theory of exchange rates.",
+        "wiki": "https://en.wikipedia.org/wiki/Gustav_Cassel",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "A 1945 obituary of Cassel in the American Economic Review described Cassel as the \"dean of Swedish economists.\"",
+        "reason": "The article says Cassel is 'perhaps best known through John Maynard Keynes's A Tract on Monetary Reform (1923), in which he raised the idea of purchasing power parity', and that he advised fixing exchange rates at PPP. It does not say he is best remembered for developing the theory. Anyway, this describes work from around 1920-1923, before the 1926 newspaper date, so it is not hindsight.",
+        "claim_year": 1923,
+        "text": "Cassel died in 1945; a 1945 obituary called him the 'dean of Swedish economists.'",
+        "year": 1945
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-14",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.6,
+        "y": 22.8,
+        "w": 52.4,
+        "h": 51.6,
+        "reason": "The box covers the two side-by-side portraits of Yoshihito and Hirohito, from the left edge of the left photo to the right edge of the right photo. It excludes the headline above and the caption below."
+      },
+      {
+        "slug": "post4",
+        "story_id": "p3-3",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 18.7,
+        "y": 25.3,
+        "w": 63.2,
+        "h": 61.2,
+        "reason": "The photo of the crown prince and princess in a crowd sits below the 'HEMMA IGEN.' headline and above the caption. Its box excludes the caption line and the surrounding text columns."
+      }
+    ],
+    "skipped": [],
+    "notes": [
+      "issue dark-26689 nr 351, 20 pages, viewer id sb47rqd42d1m5lp",
+      "map: read pages [3, 5, 20, 14, 8, 2]",
+      "read p3: 16 items, 4 with photo",
+      "read p5: 10 items, 2 with photo",
+      "read p20: 25 items, 2 with photo",
+      "read p14: 22 items, 2 with photo",
+      "read p8: 29 items, 8 with photo",
+      "read p2: 15 items, 0 with photo",
+      "post 1: Emperor Yoshihito of Japan dead, funeral not before February | photo yes | hindsight kept",
+      "post 2: President Doumergue pardons the Germans convicted at Landau | photo no | hindsight kept",
+      "post 3: Poincaré to stabilise the franc at 122 1/4 to the pound | photo no | hindsight rewritten from article",
+      "post 4: Crown Prince Leopold and Princess Astrid back in Brussels | photo yes | hindsight kept",
+      "post 5: Editorial: Gustav Cassel on how to estimate state revenue | photo no | hindsight rewritten from article"
+    ]
+  }
+}
