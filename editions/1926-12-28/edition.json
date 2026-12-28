@@ -1,0 +1,348 @@
+{
+  "date": "1926-12-28",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 352,
+    "price": "15 öre",
+    "tidningar_id": "n603ml802jr1g04",
+    "dark_id": "dark-26686"
+  },
+  "lead_photo": {
+    "file": "img/post1.jpg",
+    "alt": "Series of caricature drawings of radio listeners: a stout woman labelled 'Ingen jazzmusik', a man with an accordion, a dancing couple, and other figures."
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Radio listeners write to Radiotjänst, and they disagree",
+      "dateline": "Stockholm",
+      "text": "Listener letters ask for more popular music, or for no jazz at all. Most are polite, and entertainment music takes 37 percent of requests against 26 percent for talks.",
+      "photo": {
+        "file": "img/post1.jpg",
+        "alt": "Series of caricature drawings of radio listeners: a stout woman labelled 'Ingen jazzmusik', a man with an accordion, a dancing couple, and other figures."
+      },
+      "hindsight": {
+        "text": "Radiotjänst was renamed Sveriges Radio in 1957.",
+        "wiki": "https://en.wikipedia.org/wiki/Sveriges_Radio"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-2",
+      "headline": "Latvia's first socialist government off to a good start",
+      "dateline": "Riga",
+      "text": "Latvian minister Zarine, back in Stockholm, says the old bourgeois government resigned for lack of a finance minister candidate. He stresses good trade ties with Sweden.",
+      "photo": {
+        "file": "img/post2.jpg",
+        "alt": "Portrait photograph of Minister Charles Zarine in a suit and bow tie."
+      },
+      "hindsight": {
+        "text": "Latvia's parliamentary democracy ended in 1934 when Kārlis Ulmanis seized power in a coup.",
+        "wiki": "https://en.wikipedia.org/wiki/1934_Latvian_coup_d%27%C3%A9tat"
+      },
+      "page": 3,
+      "position": "top left",
+      "hot": true
+    },
+    {
+      "id": "p3-3",
+      "headline": "Stockholm's population registration in confusion",
+      "dateline": "Stockholm",
+      "text": "The new registration office cannot keep up: many moves go unregistered for weeks, and pastors' offices are flooded with inquiries. Complaints have prompted investigations.",
+      "hindsight": {
+        "text": "The Swedish Tax Agency was formed in 2004 by merging the National Tax Board and the regional tax authorities, and it administers population registration.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Tax_Agency"
+      },
+      "page": 3,
+      "position": "top left centre",
+      "hot": true
+    },
+    {
+      "id": "p6-2",
+      "headline": "Anton Kanold turns 50: from Swedish baker's boy to chocolate magnate",
+      "dateline": "Berlin",
+      "text": "Kanold left Sweden at sixteen, worked as a baker in America, and built a chocolate empire in Berlin. Sarotti burned in 1921 and was rebuilt, and 7,000 people now work in his factories.",
+      "hindsight": {
+        "text": "Sarotti, with its Sarotti-Mohr mascot, was later taken over by Nestlé.",
+        "wiki": "https://en.wikipedia.org/wiki/Sarotti"
+      },
+      "page": 6,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: sickness fund reform must start from the root",
+      "dateline": "Editorial",
+      "text": "The government's committee proposes reorganising the state-subsidised sickness funds and their 800,000 members. SvD asks whether a simpler, cheaper route would do, and warns against provisional patchwork in social insurance.",
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 6,
+    "items": [
+      {
+        "lead": "Christmas night horror.",
+        "text": "A Copenhagen craftsman begs a bed from his divorced wife, tries to strangle her, then smashes the furniture; three gas taps are found open.",
+        "page": 6
+      },
+      {
+        "lead": "Cellar firebug.",
+        "text": "Helsinki has repeated cellar fires over Christmas, and police suspect a pyromaniac who specialises in them.",
+        "page": 4
+      },
+      {
+        "lead": "Burned bond resurfaces.",
+        "text": "The 100,000-krona lottery prize unclaimed since 1924 is paid out after the 'burned' bond turns up at the national debt office.",
+        "page": 3
+      },
+      {
+        "lead": "Bookshop thieves caught.",
+        "text": "Nine people are involved in thefts from Nordiska bokhandeln's warehouses; books were carried out to cars, sold to antiquarians or pawned.",
+        "page": 5
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-28T14:58:33+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      3,
+      4,
+      6,
+      12,
+      5,
+      13
+    ],
+    "tokens": {
+      "input": 184421,
+      "output": 22365,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15567,
+          "output_tokens": 797
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 1825
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 2631
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 3365
+        },
+        {
+          "step": "2-read-p12",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3003
+        },
+        {
+          "step": "2-read-p05",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21001,
+          "output_tokens": 3048
+        },
+        {
+          "step": "2-read-p13",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 3662
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 23403,
+          "output_tokens": 2840
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3312,
+          "output_tokens": 102
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1865,
+          "output_tokens": 139
+        },
+        {
+          "step": "4-guard-p3-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2826,
+          "output_tokens": 236
+        },
+        {
+          "step": "5-photo-post2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2201,
+          "output_tokens": 113
+        },
+        {
+          "step": "4-guard-p3-3",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1578,
+          "output_tokens": 252
+        },
+        {
+          "step": "4-guard-p6-2",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2116,
+          "output_tokens": 148
+        },
+        {
+          "step": "5-photo-post4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2812,
+          "output_tokens": 124
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4122,
+          "output_tokens": 80
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "Radiotjänst was renamed Sveriges Radio in 1957.",
+        "wiki": "https://en.wikipedia.org/wiki/Sveriges_Radio",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "It was officially renamed Sveriges Radio in 1957.",
+        "reason": "The article states that AB Radiotjänst was officially renamed Sveriges Radio in 1957, which is after the 1926 newspaper date.",
+        "claim_year": 1957,
+        "text": "Radiotjänst was renamed Sveriges Radio in 1957."
+      },
+      {
+        "story_id": "p3-2",
+        "claim": "Latvia's parliamentary democracy ended in 1934 when Kārlis Ulmanis seized power in a coup.",
+        "wiki": "https://en.wikipedia.org/wiki/1934_Latvian_coup_d%27%C3%A9tat",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "The 1934 Latvian coup d'état (Latvian: 1934. gada 15. maija apvērsums) known in Latvia also as the 15 May Coup (15. maija apvērsums) or Ulmanis' Coup (Ulmaņa apvērsums), was a self-coup by the veteran Prime Minister Kārlis Ulmanis against the parliamentary system in Latvia.",
+        "reason": "The article states that in 1934 Ulmanis carried out a self-coup against Latvia's parliamentary system, suspending the Constitution and dissolving the Saeima. This is after the 1926 newspaper date.",
+        "claim_year": 1934,
+        "text": "Latvia's parliamentary democracy ended in 1934 when Kārlis Ulmanis seized power in a coup."
+      },
+      {
+        "story_id": "p3-3",
+        "claim": "Responsibility for population registration in Sweden moved from the Church of Sweden to the tax authority in 1991.",
+        "wiki": "https://en.wikipedia.org/wiki/Swedish_Tax_Agency",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "The agency was formed on 1 January 2004 through the merger of the Swedish National Tax Board (Riksskatteverket) and the then 10 existing regional tax authorities (skattemyndigheter).",
+        "reason": "The article says the Swedish Tax Agency administers population registration, but it never mentions the Church of Sweden or a 1991 transfer of responsibility. The only date it gives is 1 January 2004, when the agency was formed by a merger, and that is not a handover from the Church.",
+        "claim_year": 1991,
+        "text": "The Swedish Tax Agency was formed in 2004 by merging the National Tax Board and the regional tax authorities, and it administers population registration.",
+        "year": 2004
+      },
+      {
+        "story_id": "p6-2",
+        "claim": "Sarotti, with its Sarotti-Mohr mascot, was later taken over by Nestlé.",
+        "wiki": "https://en.wikipedia.org/wiki/Sarotti",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "In 1929 Nestlé became the majority stockholder in the company.",
+        "reason": "The article states Nestlé became majority stockholder of Sarotti in 1929, which is after the 1926 newspaper date; the Sarotti-Mohr is described as its mascot, created in 1918. 'Taken over' is reasonably matched by becoming majority stockholder.",
+        "claim_year": 1929,
+        "text": "Sarotti, with its Sarotti-Mohr mascot, was later taken over by Nestlé."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Sweden introduced compulsory national health insurance in 1955.",
+        "wiki": "https://en.wikipedia.org/wiki/Healthcare_in_Sweden",
+        "kept": false,
+        "rewritten": false,
+        "supported": false,
+        "quote": "",
+        "reason": "The article describes the current Swedish health system as tax-funded and universal, but it never mentions compulsory national health insurance or the year 1955.",
+        "claim_year": 1955,
+        "rewrite_rejected": null
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 20,
+        "y": 19,
+        "w": 66,
+        "h": 47,
+        "reason": "The close-up shows several caricature drawings in a row: the stout woman 'Ingen jazzmusik' and the dancing couple. Other figures sit separately at the bottom and the right edge. This box covers the woman and the couple but leaves out the captions, so it does not frame a single drawing."
+      },
+      {
+        "slug": "post2",
+        "story_id": "p3-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 19.5,
+        "y": 19.5,
+        "w": 67,
+        "h": 62.5,
+        "reason": "Portrait photo of Minister Charles Zarine in suit and bow tie, bounded above the caption 'Minister Charles Zarine.' and below the headline; the box covers the photo only."
+      },
+      {
+        "slug": "post4",
+        "story_id": "p6-2",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 20.8,
+        "y": 20.1,
+        "w": 40.5,
+        "h": 70.2,
+        "reason": "Halftone portrait of the bearded man in a suit, directly under the headline and above the caption 'Direktör Anton Kanold'. The box includes the thick black rule at the bottom of the photo and excludes the caption."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post4",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26686%2Fbib13434192_19261228_11632_352_0006.jp2/pct:20.151,10.553,10.886,16.792/586,/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26686 nr 352, 18 pages, viewer id n603ml802jr1g04",
+      "map: read pages [3, 4, 6, 12, 5, 13]",
+      "read p3: 9 items, 3 with photo",
+      "read p4: 17 items, 0 with photo",
+      "read p6: 21 items, 4 with photo",
+      "read p12: 20 items, 3 with photo",
+      "read p5: 19 items, 4 with photo",
+      "read p13: 22 items, 3 with photo",
+      "post 1: Radio listeners write to Radiotjänst, and they disagree | photo yes | hindsight kept",
+      "post 2: Latvia's first socialist government off to a good start | photo yes | hindsight kept",
+      "post 3: Stockholm's population registration in confusion | photo no | hindsight rewritten from article",
+      "photo post4: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26686%2Fbib13434192_19261228_11632_352_0006.jp2/pct:20.151,10.553,10.886,16.792/586,/0/default.jpg)",
+      "post 4: Anton Kanold turns 50: from Swedish baker's boy to chocolate magnate | photo no | hindsight kept",
+      "post 5: Editorial: sickness fund reform must start from the root | photo no | hindsight DROPPED (The article describes the current Swedish health system as tax-funded and universal, but it never mentions compulsory national health insurance or the year 1955.)"
+    ]
+  }
+}
