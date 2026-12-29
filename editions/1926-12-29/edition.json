@@ -1,0 +1,303 @@
+{
+  "date": "1926-12-29",
+  "paper": {
+    "name": "Svenska Dagbladet",
+    "issue_nr": 353,
+    "price": "15 öre",
+    "tidningar_id": "wf7bvth75jljx63",
+    "dark_id": "dark-26691"
+  },
+  "lead_page": 3,
+  "posts": [
+    {
+      "id": "p3-1",
+      "headline": "Christmas feasting in the North is fading, specialists say",
+      "dateline": "Stockholm",
+      "text": "Stomach doctors are pleased with Swedish stomachs after Christmas, as the sporting spirit replaces old feasting. Professor Holmgren notes that the male paunch has vanished, since women want to be slim.",
+      "hindsight": {
+        "text": "In 1939 the smörgåsbord became known in the US when it was offered at the New York World's Fair.",
+        "wiki": "https://en.wikipedia.org/wiki/Julbord"
+      },
+      "page": 3,
+      "position": "top centre",
+      "hot": false
+    },
+    {
+      "id": "p18-1",
+      "headline": "France holds back on Britain's China note, America likes it",
+      "dateline": "Paris",
+      "text": "The French cabinet takes a wait-and-see line on the British note recognising China's autonomy. Washington says British and American interests in China go hand in hand.",
+      "hindsight": {
+        "text": "The Northern Expedition from Canton reached Beijing in 1928 and nominally reunited China under the Nationalist government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition"
+      },
+      "page": 18,
+      "position": "top centre",
+      "hot": true
+    },
+    {
+      "id": "p3-4",
+      "headline": "Wall from the old Tre Kronor found in the castle courtyard",
+      "dateline": "Stockholm",
+      "text": "A burst water pipe on the outer courtyard leads to excavations under Professor Martin Olson. They uncover a wall over 5 metres thick by the western moat.",
+      "page": 3,
+      "position": "top centre-right",
+      "hot": false
+    },
+    {
+      "id": "p3-14",
+      "headline": "Did Zogu plan a coup in Albania?",
+      "dateline": "Belgrade",
+      "text": "Belgrade papers report that Ahmed Zogu planned to seize power and proclaim himself king. Inquiries in Paris and London suggest the plans met resistance.",
+      "hindsight": {
+        "text": "Zogu proclaimed himself King of the Albanians in 1928 and ruled as Zog I until 1939.",
+        "wiki": "https://en.wikipedia.org/wiki/Zog_I_of_Albania"
+      },
+      "page": 3,
+      "position": "bottom centre",
+      "hot": false
+    },
+    {
+      "id": "p4-1",
+      "headline": "Editorial: Stockholm Social Democrats' cash relief is \"demagogy\"",
+      "dateline": "Editorial",
+      "text": "The paper says the Social Democrats' plan to copy Malmö's cash support for the unemployed breaks the 1918 poor-relief law. It argues the move undermines state relief work and will cost taxpayers dearly.",
+      "hindsight": {
+        "text": "From January 2007, the Swedish state cut its financial support to the unemployment funds, and fees had to be raised considerably.",
+        "wiki": "https://en.wikipedia.org/wiki/Ghent_system"
+      },
+      "page": 4,
+      "position": "editorial",
+      "hot": false
+    }
+  ],
+  "other_news": {
+    "page": 3,
+    "items": [
+      {
+        "lead": "Mussolini eats fast.",
+        "text": "A London tropical medicine specialist finds the Duce in excellent health; his only fault is that he eats too fast.",
+        "page": 3
+      },
+      {
+        "lead": "Housekeeper's revenge.",
+        "text": "In Copenhagen a dismissed housekeeper turns on the gas stove to kill her employer's 1½-year-old son; the father arrives in time.",
+        "page": 6
+      },
+      {
+        "lead": "Orange piece fatal.",
+        "text": "A 67-year-old widow in Västerås dies on the way to hospital after a piece of orange lodges in her windpipe.",
+        "page": 6
+      },
+      {
+        "lead": "Palindromes pay 1,000 crowns.",
+        "text": "Vårt Hem offers 1,000 crowns in cash for the best Swedish words that read the same backwards.",
+        "page": 8
+      }
+    ]
+  },
+  "tomorrow": "",
+  "meta": {
+    "source": "generated",
+    "generated_at": "2026-12-29T14:22:24+01:00",
+    "model": "claude-sonnet-5-5",
+    "tiles": "2x3",
+    "pages_read": [
+      18,
+      4,
+      3,
+      6,
+      2,
+      8
+    ],
+    "tokens": {
+      "input": 204653,
+      "output": 26144,
+      "by_step": [
+        {
+          "step": "1-map",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15567,
+          "output_tokens": 732
+        },
+        {
+          "step": "2-read-p18",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 21003,
+          "output_tokens": 3530
+        },
+        {
+          "step": "2-read-p04",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20655,
+          "output_tokens": 3888
+        },
+        {
+          "step": "2-read-p03",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 2795
+        },
+        {
+          "step": "2-read-p06",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 3247
+        },
+        {
+          "step": "2-read-p02",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20653,
+          "output_tokens": 2670
+        },
+        {
+          "step": "2-read-p08",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 20654,
+          "output_tokens": 4040
+        },
+        {
+          "step": "3-compose-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 26808,
+          "output_tokens": 3376
+        },
+        {
+          "step": "4-guard-p3-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 4338,
+          "output_tokens": 638
+        },
+        {
+          "step": "5-photo-post1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 3197,
+          "output_tokens": 151
+        },
+        {
+          "step": "4-guard-p18-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 15744,
+          "output_tokens": 142
+        },
+        {
+          "step": "4-guard-p3-4",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 2416,
+          "output_tokens": 460
+        },
+        {
+          "step": "4-guard-p3-14",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 10778,
+          "output_tokens": 170
+        },
+        {
+          "step": "4-guard-p4-1",
+          "model": "claude-sonnet-5-5",
+          "input_tokens": 1533,
+          "output_tokens": 305
+        }
+      ]
+    },
+    "guard": [
+      {
+        "story_id": "p3-1",
+        "claim": "The julbord, the Swedish Christmas buffet, remains a central Christmas tradition, and restaurants now serve it from November.",
+        "wiki": "https://en.wikipedia.org/wiki/Julbord",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "Smörgåsbord became known in the US at the 1939 New York World's Fair when it was offered at the Swedish Pavilion's Three Crowns Restaurant.",
+        "reason": "The article says the julbord is central to traditional Swedish cuisine, but it says restaurants serve it from early December until just before Christmas, not from November. Only workplace julbord are held between November and January.",
+        "claim_year": 2026,
+        "text": "In 1939 the smörgåsbord became known in the US when it was offered at the New York World's Fair.",
+        "year": 1939
+      },
+      {
+        "story_id": "p18-1",
+        "claim": "The Northern Expedition from Canton reached Beijing in 1928 and nominally reunited China under the Nationalist government.",
+        "wiki": "https://en.wikipedia.org/wiki/Northern_Expedition",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 6 June, the NRA Third Collective Army marched into Beijing, ending the Beiyang government.",
+        "reason": "The article states the NRA entered Beijing in June 1928 and that the expedition ended with China's reunification under the KMT, though it also notes the country remained de facto divided among military leaders, which fits the word 'nominally'.",
+        "claim_year": 1928,
+        "text": "The Northern Expedition from Canton reached Beijing in 1928 and nominally reunited China under the Nationalist government."
+      },
+      {
+        "story_id": "p3-4",
+        "claim": "The Tre Kronor castle burned in 1697, and Stockholm Palace was built on its site, with surviving remains now shown in a museum beneath it.",
+        "wiki": "https://en.wikipedia.org/wiki/Tre_Kronor_(castle)",
+        "kept": false,
+        "rewritten": false,
+        "supported": false,
+        "quote": "",
+        "reason": "The article confirms the 1697 fire and that Stockholm Palace was built on the old foundation, but both happened long before 1926. It never says that remains of the castle are shown in a museum beneath the palace. Its only mention of a museum is an external link titled \"Museum Three Crowns\". It also gives no event dated after 1926.",
+        "claim_year": 1697,
+        "rewrite_rejected": null
+      },
+      {
+        "story_id": "p3-14",
+        "claim": "Zogu proclaimed himself King of the Albanians in 1928 and ruled as Zog I until 1939.",
+        "wiki": "https://en.wikipedia.org/wiki/Zog_I_of_Albania",
+        "kept": true,
+        "rewritten": false,
+        "supported": true,
+        "quote": "On 1 September 1928, Albania was transformed into a kingdom, and President Zogu declared himself to be Zog I, with the title King of the Albanians.",
+        "reason": "The article states Zogu declared himself Zog I, King of the Albanians, on 1 September 1928, and that he reigned as king from 1928 to 1939 (until the April 1939 Italian invasion forced him into exile). Both events happened after December 1926.",
+        "claim_year": 1928,
+        "text": "Zogu proclaimed himself King of the Albanians in 1928 and ruled as Zog I until 1939."
+      },
+      {
+        "story_id": "p4-1",
+        "claim": "Sweden later set up state-subsidised unemployment insurance run through union-linked funds, in the 1930s, on the Ghent system.",
+        "wiki": "https://en.wikipedia.org/wiki/Ghent_system",
+        "kept": true,
+        "rewritten": true,
+        "supported": false,
+        "quote": "From January 2007, the Swedish state decreased its financial support to the unemployment funds (most of them union-run, a few funds aimed for small entrepreneurs and one independent fund), with the result being that membership fees to unemployment funds had to be raised considerably, and union density declined from 77% in 2006 to 71% in 2008.",
+        "reason": "The article says Sweden's unemployment funds are union-run and state-subsidised or regulated, but it gives no date for when Sweden adopted the system. It never mentions the 1930s or the setting up of state-subsidised unemployment insurance in Sweden. The only Swedish dates are 2007, 2008, 2014 and 2015.",
+        "claim_year": 1934,
+        "text": "From January 2007, the Swedish state cut its financial support to the unemployment funds, and fees had to be raised considerably.",
+        "year": 2007
+      }
+    ],
+    "photo_checks": [
+      {
+        "slug": "post1",
+        "story_id": "p3-1",
+        "is_photo": true,
+        "matches_story": true,
+        "x": 53.5,
+        "y": 52.5,
+        "w": 25.5,
+        "h": 31.5,
+        "reason": "The picture is the Viking with the roast pig, captioned 'Dyrkare av galten Särimner', a humorous drawing tied to the story. The box covers the drawing only, from the Viking's helmet and the two men beside him down to the platter, and excludes the caption below and the neighbouring drawings."
+      }
+    ],
+    "skipped": [
+      {
+        "what": "photo post1",
+        "error": "RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26691%2Fbib13434192_19261229_11632_353_0003.jp2/pct:44.065,29.106,10.967,9.909/591,/0/default.jpg"
+      }
+    ],
+    "notes": [
+      "issue dark-26691 nr 353, 18 pages, viewer id wf7bvth75jljx63",
+      "map: read pages [18, 4, 3, 6, 2, 8]",
+      "read p18: 23 items, 1 with photo",
+      "read p4: 23 items, 2 with photo",
+      "read p3: 15 items, 3 with photo",
+      "read p6: 18 items, 3 with photo",
+      "read p2: 18 items, 1 with photo",
+      "read p8: 26 items, 7 with photo",
+      "photo post1: left out (RuntimeError: HTTP 400 for https://data.kb.se/iiif/3/dark-26691%2Fbib13434192_19261229_11632_353_0003.jp2/pct:44.065,29.106,10.967,9.909/591,/0/default.jpg)",
+      "post 1: Christmas feasting in the North is fading, specialists say | photo no | hindsight rewritten from article",
+      "post 2: France holds back on Britain's China note, America likes it | photo no | hindsight kept",
+      "post 3: Wall from the old Tre Kronor found in the castle courtyard | photo no | hindsight DROPPED (The article confirms the 1697 fire and that Stockholm Palace was built on the old foundation, but both happened long before 1926. It never says that remains of the castle are shown in a museum beneath the palace. Its only mention of a museum is an external link titled \"Museum Three Crowns\". It also gives no event dated after 1926.)",
+      "post 4: Did Zogu plan a coup in Albania? | photo no | hindsight kept",
+      "post 5: Editorial: Stockholm Social Democrats' cash relief is \"demagogy\" | photo no | hindsight rewritten from article"
+    ]
+  }
+}
